@@ -1,0 +1,161 @@
+path,value,value_hex,type
+/header[0],run,,str
+/header[1],kind,,str
+/header[2],status,,str
+/header[3],device,,str
+/header[4],cpu_h,,str
+/header[5],cpu_field,,str
+/header[6],wall_h,,str
+/header[7],inherited_or_incremental,,str
+/header[8],dir,,str
+/notes[0],Cost is reported per device and not compared across devices (the device column is the original MANIFEST field).,,str
+/notes[1],"The rule that splits inherited from incremental cost is not written; it is listed as pending (author decision 6, 2026-11-10: keep pending).",,str
+/notes[2],"status is the original value of each SUMMARY (for FAILED in the classical calibration and the D3 formal run, see the notes in the project and evaluation records).",,str
+/rows[0]/cpu_field,"cpu_seconds/3600 (lower bound: cpu_seconds_is_lower_bound, unknown_cpu_tasks=4)",,str
+/rows[0]/cpu_h,170.06152777777777,0x1.541f8091a2b3cp+7,float_hex
+/rows[0]/device,physical_cores=14,,str
+/rows[0]/dir,run archive 01,,str
+/rows[0]/inherited_or_incremental,pending author decision,,str
+/rows[0]/kind,MC2,,str
+/rows[0]/run,main/F0/M3 MC2,,str
+/rows[0]/status,FAILED,,str
+/rows[0]/wall_h,undefined,,str
+/rows[1]/cpu_field,totals.cost_cpu_hours,,str
+/rows[1]/cpu_h,40.78567274305556,0x1.46490eca86420p+5,float_hex
+/rows[1]/device,physical_cores=14,,str
+/rows[1]/dir,run archive 02,,str
+/rows[1]/inherited_or_incremental,pending author decision,,str
+/rows[1]/kind,MC2,,str
+/rows[1]/run,main e2 MC2,,str
+/rows[1]/status,COMPLETE,,str
+/rows[1]/wall_h,6.617634444444428,0x1.a787529ef1679p+2,float_hex
+/rows[2]/cpu_field,totals.cost_cpu_hours_including_parent,,str
+/rows[2]/cpu_h,7.670160590277778,0x1.eae3e93e93e94p+2,float_hex
+/rows[2]/device,AMD Ryzen 9 9950X3D 16-Core Processor,,str
+/rows[2]/dir,run archive 03,,str
+/rows[2]/inherited_or_incremental,pending author decision,,str
+/rows[2]/kind,MC2,,str
+/rows[2]/run,F0 e2 MC2,,str
+/rows[2]/status,COMPLETE,,str
+/rows[2]/wall_h,10.601141388888887,0x1.533c8cddb197ep+3,float_hex
+/rows[3]/cpu_field,totals.cost_cpu_hours_including_parent,,str
+/rows[3]/cpu_h,19.183216145833335,0x1.32ee740da740ep+4,float_hex
+/rows[3]/device,Intel(R) Core(TM) Ultra 5 225H,,str
+/rows[3]/dir,run archive 04,,str
+/rows[3]/inherited_or_incremental,pending author decision,,str
+/rows[3]/kind,MC2,,str
+/rows[3]/run,D3 MC2,,str
+/rows[3]/status,COMPLETE,,str
+/rows[3]/wall_h,2.356419444444473,0x1.2d9f2700c6148p+1,float_hex
+/rows[4]/cpu_field,totals.cost_cpu_hours_including_parent,,str
+/rows[4]/cpu_h,21.535438368055555,0x1.589127d27d27dp+4,float_hex
+/rows[4]/device,AMD Ryzen 9 9950X3D 16-Core Processor,,str
+/rows[4]/dir,run archive 05,,str
+/rows[4]/inherited_or_incremental,pending author decision,,str
+/rows[4]/kind,MC2,,str
+/rows[4]/run,Fx GRU/RNO MC2,,str
+/rows[4]/status,COMPLETE,,str
+/rows[4]/wall_h,7.806857777777776,0x1.f3a38ece050adp+2,float_hex
+/rows[5]/cpu_field,totals.cost_cpu_hours_including_parent,,str
+/rows[5]/cpu_h,14.242643229166667,0x1.c7c3bbbbbbbbcp+3,float_hex
+/rows[5]/device,AMD Ryzen 9 9950X3D 16-Core Processor,,str
+/rows[5]/dir,run archive 06,,str
+/rows[5]/inherited_or_incremental,pending author decision,,str
+/rows[5]/kind,MC2,,str
+/rows[5]/run,Fx e2 MC2,,str
+/rows[5]/status,COMPLETE,,str
+/rows[5]/wall_h,19.315876666666654,0x1.350dd4b10e71cp+4,float_hex
+/rows[6]/cpu_field,totals.cost_cpu_hours,,str
+/rows[6]/cpu_h,234.71694010416667,0x1.d56f12c5f92c6p+7,float_hex
+/rows[6]/device,physical_cores=14,,str
+/rows[6]/dir,run archive 07,,str
+/rows[6]/inherited_or_incremental,pending author decision,,str
+/rows[6]/kind,formal,,str
+/rows[6]/run,main/F0/M3 formal,,str
+/rows[6]/status,COMPLETE,,str
+/rows[6]/wall_h,24.783645833333335,0x1.8c89d0369d037p+4,float_hex
+/rows[7]/cpu_field,totals.cost_cpu_hours_including_parent,,str
+/rows[7]/cpu_h,336.5778732638889,0x1.5093ef8091a2bp+8,float_hex
+/rows[7]/device,physical_cores=14,,str
+/rows[7]/dir,run archive 08,,str
+/rows[7]/inherited_or_incremental,pending author decision,,str
+/rows[7]/kind,formal,,str
+/rows[7]/run,main e2 formal,,str
+/rows[7]/status,COMPLETE,,str
+/rows[7]/wall_h,54.359036388888875,0x1.b2df4e7862d03p+5,float_hex
+/rows[8]/cpu_field,totals.cost_cpu_hours_including_parent,,str
+/rows[8]/cpu_h,13.598845486111111,0x1.b329be02468adp+3,float_hex
+/rows[8]/device,AMD Ryzen 9 9950X3D 16-Core Processor,,str
+/rows[8]/dir,run archive 09,,str
+/rows[8]/inherited_or_incremental,pending author decision,,str
+/rows[8]/kind,formal,,str
+/rows[8]/run,F0 e2 formal,,str
+/rows[8]/status,COMPLETE,,str
+/rows[8]/wall_h,18.62665805555556,0x1.2a06ca98e62d6p+4,float_hex
+/rows[9]/cpu_field,totals.cost_cpu_hours_including_parent,,str
+/rows[9]/cpu_h,28.320651041666668,0x1.c52162fc962fdp+4,float_hex
+/rows[9]/device,Intel(R) Core(TM) Ultra 5 225H,,str
+/rows[9]/dir,run archive 10,,str
+/rows[9]/inherited_or_incremental,pending author decision,,str
+/rows[9]/kind,formal,,str
+/rows[9]/run,D3 formal,,str
+/rows[9]/status,FAILED,,str
+/rows[9]/wall_h,3.7635286111111053,0x1.e1bb4e372428fp+1,float_hex
+/rows[10]/cpu_field,totals.cost_cpu_hours,,str
+/rows[10]/cpu_h,28.303780381944446,0x1.c4dc48d159e27p+4,float_hex
+/rows[10]/device,AMD Ryzen 9 9950X3D 16-Core Processor,,str
+/rows[10]/dir,run archive 11,,str
+/rows[10]/inherited_or_incremental,pending author decision,,str
+/rows[10]/kind,formal,,str
+/rows[10]/run,"S1 phase 1 (GRU, RNO)",,str
+/rows[10]/status,COMPLETE,,str
+/rows[10]/wall_h,7.332591111111111,0x1.d5492c3a4a66dp+2,float_hex
+/rows[11]/cpu_field,totals.cost_cpu_hours,,str
+/rows[11]/cpu_h,22.380746527777777,0x1.661789abcdf01p+4,float_hex
+/rows[11]/device,AMD Ryzen 9 9950X3D 16-Core Processor,,str
+/rows[11]/dir,run archive 12,,str
+/rows[11]/inherited_or_incremental,pending author decision,,str
+/rows[11]/kind,formal,,str
+/rows[11]/run,S1 phase 2 (e2),,str
+/rows[11]/status,COMPLETE,,str
+/rows[11]/wall_h,31.531293611111114,0x1.f8802dbac4bc5p+4,float_hex
+/rows[12]/cpu_field,totals.cost_cpu_hours_including_parent,,str
+/rows[12]/cpu_h,39.707508680555556,0x1.3da8fa4fa4fa5p+5,float_hex
+/rows[12]/device,AMD Ryzen 9 9950X3D 16-Core Processor,,str
+/rows[12]/dir,run archive 13,,str
+/rows[12]/inherited_or_incremental,pending author decision,,str
+/rows[12]/kind,formal,,str
+/rows[12]/run,Fx GRU/RNO formal,,str
+/rows[12]/status,COMPLETE,,str
+/rows[12]/wall_h,12.265381944444444,0x1.887e02468acf1p+3,float_hex
+/rows[13]/cpu_field,totals.cost_cpu_hours_including_parent,,str
+/rows[13]/cpu_h,30.541336805555556,0x1.e8a950c83fb73p+4,float_hex
+/rows[13]/device,AMD Ryzen 9 9950X3D 16-Core Processor,,str
+/rows[13]/dir,run archive 14,,str
+/rows[13]/inherited_or_incremental,pending author decision,,str
+/rows[13]/kind,formal,,str
+/rows[13]/run,Fx e2 formal,,str
+/rows[13]/status,COMPLETE,,str
+/rows[13]/wall_h,45.73638027777779,0x1.6de41b57d3ccdp+5,float_hex
+/rows[14]/cpu_field,cpu_seconds/3600,,str
+/rows[14]/cpu_h,90.96448350694445,0x1.6bdba1907f6e6p+6,float_hex
+/rows[14]/device,not recorded,,str
+/rows[14]/dir,run archive 15,,str
+/rows[14]/inherited_or_incremental,pending author decision,,str
+/rows[14]/kind,B_calibration,,str
+/rows[14]/run,B calibration main + F0,,str
+/rows[14]/status,FAILED,,str
+/rows[14]/wall_h,undefined,,str
+/rows[15]/cpu_field,cpu_hours,,str
+/rows[15]/cpu_h,10.685277777777777,0x1.55edcba987654p+3,float_hex
+/rows[15]/device,not recorded,,str
+/rows[15]/dir,run archive 16,,str
+/rows[15]/inherited_or_incremental,pending author decision,,str
+/rows[15]/kind,B_calibration,,str
+/rows[15]/run,B calibration Fx,,str
+/rows[15]/status,FAILED,,str
+/rows[15]/wall_h,11.379479722222442,0x1.6c24b2a88e190p+3,float_hex
+/schema,PRE_OPENING_R5R6_TABLE_V1,,str
+/status,DRAFT (to be sealed after author confirmation),,str
+/table,TABLE_R6,,str
+/title,"Table R6 Cost: CPU h, wall clock, inherited and incremental",,str

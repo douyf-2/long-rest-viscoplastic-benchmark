@@ -1,0 +1,1395 @@
+path,value,value_hex,type
+/appendix/cited_by,"SHA256, not copied (POSTHOC_EPOCH_CAP_V1, post hoc description)",,str
+/appendix/nature,post hoc description (POSTHOC_EPOCH_CAP_V1),,str
+/appendix/path,the archived epoch-cap table,,str
+/appendix/sections/controls/fields[0],task,,str
+/appendix/sections/controls/fields[1],family,,str
+/appendix/sections/controls/fields[2],model,,str
+/appendix/sections/controls/fields[3],N,,str
+/appendix/sections/controls/fields[4],seed,,str
+/appendix/sections/controls/fields[5],best_epoch,,str
+/appendix/sections/controls/fields[6],stop_epoch,,str
+/appendix/sections/controls/rows,51,,int
+/appendix/sections/included/fields[0],task,,str
+/appendix/sections/included/fields[1],family,,str
+/appendix/sections/included/fields[2],model,,str
+/appendix/sections/included/fields[3],N,,str
+/appendix/sections/included/fields[4],seed,,str
+/appendix/sections/included/fields[5],best_epoch,,str
+/appendix/sections/included/fields[6],stop_epoch,,str
+/appendix/sections/included/rows,24,,int
+/appendix/sha256,2ad48599c761e91574783203ebd65dd3696c901589f4f28407eb26f69216b118,,str
+/header[0],family,,str
+/header[1],model,,str
+/header[2],N,,str
+/header[3],tasks,,str
+/header[4],early_stop,,str
+/header[5],epoch_cap,,str
+/header[6],cap_label,,str
+/header[7],other_status,,str
+/header[8],failures,,str
+/header[9],truncated,,str
+/header[10],valid_starts,,str
+/header[11],runs,,str
+/notes[0],"Each cell is marked \""cap k/5 (still decreasing j)\""; \""still decreasing\"" is a post hoc description (POSTHOC_EPOCH_CAP_V1) and changes no decision.",,str
+/notes[1],"Attached table (referenced by SHA, not copied here): task-level included (24 rows) and controls (51 rows), with best_epoch and stop_epoch, in the archived epoch-cap table (SHA256 2ad48599c761e91574783203ebd65dd3696c901589f4f28407eb26f69216b118).",,str
+/notes[2],"Tasks that ran the full 3000 epochs are \""not converged within budget\""; valid_starts of the classical models is k/12 (author decision D3) and is not used to filter units.",,str
+/posthoc/nature,post hoc description (POSTHOC_EPOCH_CAP_V1),,str
+/posthoc/path,the archived epoch-cap table,,str
+/posthoc/sha256,2ad48599c761e91574783203ebd65dd3696c901589f4f28407eb26f69216b118,,str
+/rows[0]/N,4,,int
+/rows[0]/cap_label,cap 0/5,,str
+/rows[0]/early_stop,5,,int
+/rows[0]/epoch_cap,0,,int
+/rows[0]/failures,—,,str
+/rows[0]/family,F0,,str
+/rows[0]/model,D3,,str
+/rows[0]/other_status,—,,str
+/rows[0]/runs,D3 formal,,str
+/rows[0]/tasks,5,,int
+/rows[0]/truncated,—,,str
+/rows[0]/valid_starts,—,,str
+/rows[1]/N,8,,int
+/rows[1]/cap_label,cap 0/5,,str
+/rows[1]/early_stop,5,,int
+/rows[1]/epoch_cap,0,,int
+/rows[1]/failures,—,,str
+/rows[1]/family,F0,,str
+/rows[1]/model,D3,,str
+/rows[1]/other_status,—,,str
+/rows[1]/runs,D3 formal,,str
+/rows[1]/tasks,5,,int
+/rows[1]/truncated,—,,str
+/rows[1]/valid_starts,—,,str
+/rows[2]/N,16,,int
+/rows[2]/cap_label,cap 0/5,,str
+/rows[2]/early_stop,5,,int
+/rows[2]/epoch_cap,0,,int
+/rows[2]/failures,—,,str
+/rows[2]/family,F0,,str
+/rows[2]/model,D3,,str
+/rows[2]/other_status,—,,str
+/rows[2]/runs,D3 formal,,str
+/rows[2]/tasks,5,,int
+/rows[2]/truncated,—,,str
+/rows[2]/valid_starts,—,,str
+/rows[3]/N,32,,int
+/rows[3]/cap_label,cap 0/5,,str
+/rows[3]/early_stop,5,,int
+/rows[3]/epoch_cap,0,,int
+/rows[3]/failures,—,,str
+/rows[3]/family,F0,,str
+/rows[3]/model,D3,,str
+/rows[3]/other_status,—,,str
+/rows[3]/runs,D3 formal,,str
+/rows[3]/tasks,5,,int
+/rows[3]/truncated,—,,str
+/rows[3]/valid_starts,—,,str
+/rows[4]/N,64,,int
+/rows[4]/cap_label,cap 0/5,,str
+/rows[4]/early_stop,5,,int
+/rows[4]/epoch_cap,0,,int
+/rows[4]/failures,—,,str
+/rows[4]/family,F0,,str
+/rows[4]/model,D3,,str
+/rows[4]/other_status,—,,str
+/rows[4]/runs,D3 formal,,str
+/rows[4]/tasks,5,,int
+/rows[4]/truncated,—,,str
+/rows[4]/valid_starts,—,,str
+/rows[5]/N,4,,int
+/rows[5]/cap_label,cap 0/5,,str
+/rows[5]/early_stop,5,,int
+/rows[5]/epoch_cap,0,,int
+/rows[5]/failures,—,,str
+/rows[5]/family,F0,,str
+/rows[5]/model,GRU,,str
+/rows[5]/other_status,—,,str
+/rows[5]/runs,main/F0/M3 formal,,str
+/rows[5]/tasks,5,,int
+/rows[5]/truncated,—,,str
+/rows[5]/valid_starts,—,,str
+/rows[6]/N,8,,int
+/rows[6]/cap_label,cap 0/5,,str
+/rows[6]/early_stop,5,,int
+/rows[6]/epoch_cap,0,,int
+/rows[6]/failures,—,,str
+/rows[6]/family,F0,,str
+/rows[6]/model,GRU,,str
+/rows[6]/other_status,—,,str
+/rows[6]/runs,main/F0/M3 formal,,str
+/rows[6]/tasks,5,,int
+/rows[6]/truncated,—,,str
+/rows[6]/valid_starts,—,,str
+/rows[7]/N,16,,int
+/rows[7]/cap_label,cap 0/5,,str
+/rows[7]/early_stop,5,,int
+/rows[7]/epoch_cap,0,,int
+/rows[7]/failures,—,,str
+/rows[7]/family,F0,,str
+/rows[7]/model,GRU,,str
+/rows[7]/other_status,—,,str
+/rows[7]/runs,main/F0/M3 formal,,str
+/rows[7]/tasks,5,,int
+/rows[7]/truncated,—,,str
+/rows[7]/valid_starts,—,,str
+/rows[8]/N,32,,int
+/rows[8]/cap_label,cap 0/5,,str
+/rows[8]/early_stop,5,,int
+/rows[8]/epoch_cap,0,,int
+/rows[8]/failures,—,,str
+/rows[8]/family,F0,,str
+/rows[8]/model,GRU,,str
+/rows[8]/other_status,—,,str
+/rows[8]/runs,main/F0/M3 formal,,str
+/rows[8]/tasks,5,,int
+/rows[8]/truncated,—,,str
+/rows[8]/valid_starts,—,,str
+/rows[9]/N,64,,int
+/rows[9]/cap_label,cap 0/5,,str
+/rows[9]/early_stop,5,,int
+/rows[9]/epoch_cap,0,,int
+/rows[9]/failures,—,,str
+/rows[9]/family,F0,,str
+/rows[9]/model,GRU,,str
+/rows[9]/other_status,—,,str
+/rows[9]/runs,main/F0/M3 formal,,str
+/rows[9]/tasks,5,,int
+/rows[9]/truncated,—,,str
+/rows[9]/valid_starts,—,,str
+/rows[10]/N,4,,int
+/rows[10]/cap_label,cap 0/5,,str
+/rows[10]/early_stop,5,,int
+/rows[10]/epoch_cap,0,,int
+/rows[10]/failures,—,,str
+/rows[10]/family,F0,,str
+/rows[10]/model,RNO,,str
+/rows[10]/other_status,—,,str
+/rows[10]/runs,main/F0/M3 formal,,str
+/rows[10]/tasks,5,,int
+/rows[10]/truncated,—,,str
+/rows[10]/valid_starts,—,,str
+/rows[11]/N,8,,int
+/rows[11]/cap_label,cap 0/5,,str
+/rows[11]/early_stop,5,,int
+/rows[11]/epoch_cap,0,,int
+/rows[11]/failures,—,,str
+/rows[11]/family,F0,,str
+/rows[11]/model,RNO,,str
+/rows[11]/other_status,—,,str
+/rows[11]/runs,main/F0/M3 formal,,str
+/rows[11]/tasks,5,,int
+/rows[11]/truncated,—,,str
+/rows[11]/valid_starts,—,,str
+/rows[12]/N,16,,int
+/rows[12]/cap_label,cap 0/5,,str
+/rows[12]/early_stop,5,,int
+/rows[12]/epoch_cap,0,,int
+/rows[12]/failures,—,,str
+/rows[12]/family,F0,,str
+/rows[12]/model,RNO,,str
+/rows[12]/other_status,—,,str
+/rows[12]/runs,main/F0/M3 formal,,str
+/rows[12]/tasks,5,,int
+/rows[12]/truncated,—,,str
+/rows[12]/valid_starts,—,,str
+/rows[13]/N,32,,int
+/rows[13]/cap_label,cap 0/5,,str
+/rows[13]/early_stop,5,,int
+/rows[13]/epoch_cap,0,,int
+/rows[13]/failures,—,,str
+/rows[13]/family,F0,,str
+/rows[13]/model,RNO,,str
+/rows[13]/other_status,—,,str
+/rows[13]/runs,main/F0/M3 formal,,str
+/rows[13]/tasks,5,,int
+/rows[13]/truncated,—,,str
+/rows[13]/valid_starts,—,,str
+/rows[14]/N,64,,int
+/rows[14]/cap_label,cap 0/5,,str
+/rows[14]/early_stop,5,,int
+/rows[14]/epoch_cap,0,,int
+/rows[14]/failures,—,,str
+/rows[14]/family,F0,,str
+/rows[14]/model,RNO,,str
+/rows[14]/other_status,—,,str
+/rows[14]/runs,main/F0/M3 formal,,str
+/rows[14]/tasks,5,,int
+/rows[14]/truncated,—,,str
+/rows[14]/valid_starts,—,,str
+/rows[15]/N,4,,int
+/rows[15]/cap_label,cap 0/5,,str
+/rows[15]/early_stop,5,,int
+/rows[15]/epoch_cap,0,,int
+/rows[15]/failures,—,,str
+/rows[15]/family,F0,,str
+/rows[15]/model,e2,,str
+/rows[15]/other_status,—,,str
+/rows[15]/runs,F0 e2 formal,,str
+/rows[15]/tasks,5,,int
+/rows[15]/truncated,—,,str
+/rows[15]/valid_starts,—,,str
+/rows[16]/N,8,,int
+/rows[16]/cap_label,cap 0/5,,str
+/rows[16]/early_stop,5,,int
+/rows[16]/epoch_cap,0,,int
+/rows[16]/failures,—,,str
+/rows[16]/family,F0,,str
+/rows[16]/model,e2,,str
+/rows[16]/other_status,—,,str
+/rows[16]/runs,F0 e2 formal,,str
+/rows[16]/tasks,5,,int
+/rows[16]/truncated,—,,str
+/rows[16]/valid_starts,—,,str
+/rows[17]/N,16,,int
+/rows[17]/cap_label,cap 2/5 (still decreasing 2),,str
+/rows[17]/early_stop,3,,int
+/rows[17]/epoch_cap,2,,int
+/rows[17]/failures,—,,str
+/rows[17]/family,F0,,str
+/rows[17]/model,e2,,str
+/rows[17]/other_status,—,,str
+/rows[17]/runs,F0 e2 formal,,str
+/rows[17]/tasks,5,,int
+/rows[17]/truncated,—,,str
+/rows[17]/valid_starts,—,,str
+/rows[18]/N,32,,int
+/rows[18]/cap_label,cap 0/5,,str
+/rows[18]/early_stop,5,,int
+/rows[18]/epoch_cap,0,,int
+/rows[18]/failures,—,,str
+/rows[18]/family,F0,,str
+/rows[18]/model,e2,,str
+/rows[18]/other_status,—,,str
+/rows[18]/runs,F0 e2 formal,,str
+/rows[18]/tasks,5,,int
+/rows[18]/truncated,—,,str
+/rows[18]/valid_starts,—,,str
+/rows[19]/N,64,,int
+/rows[19]/cap_label,cap 0/5,,str
+/rows[19]/early_stop,5,,int
+/rows[19]/epoch_cap,0,,int
+/rows[19]/failures,—,,str
+/rows[19]/family,F0,,str
+/rows[19]/model,e2,,str
+/rows[19]/other_status,—,,str
+/rows[19]/runs,F0 e2 formal,,str
+/rows[19]/tasks,5,,int
+/rows[19]/truncated,—,,str
+/rows[19]/valid_starts,—,,str
+/rows[20]/N,4,,int
+/rows[20]/cap_label,cap 0/5,,str
+/rows[20]/early_stop,5,,int
+/rows[20]/epoch_cap,0,,int
+/rows[20]/failures,—,,str
+/rows[20]/family,Fx,,str
+/rows[20]/model,D3,,str
+/rows[20]/other_status,—,,str
+/rows[20]/runs,D3 formal,,str
+/rows[20]/tasks,5,,int
+/rows[20]/truncated,—,,str
+/rows[20]/valid_starts,—,,str
+/rows[21]/N,8,,int
+/rows[21]/cap_label,cap 0/5,,str
+/rows[21]/early_stop,5,,int
+/rows[21]/epoch_cap,0,,int
+/rows[21]/failures,—,,str
+/rows[21]/family,Fx,,str
+/rows[21]/model,D3,,str
+/rows[21]/other_status,—,,str
+/rows[21]/runs,D3 formal,,str
+/rows[21]/tasks,5,,int
+/rows[21]/truncated,—,,str
+/rows[21]/valid_starts,—,,str
+/rows[22]/N,16,,int
+/rows[22]/cap_label,cap 0/5,,str
+/rows[22]/early_stop,5,,int
+/rows[22]/epoch_cap,0,,int
+/rows[22]/failures,—,,str
+/rows[22]/family,Fx,,str
+/rows[22]/model,D3,,str
+/rows[22]/other_status,—,,str
+/rows[22]/runs,D3 formal,,str
+/rows[22]/tasks,5,,int
+/rows[22]/truncated,—,,str
+/rows[22]/valid_starts,—,,str
+/rows[23]/N,32,,int
+/rows[23]/cap_label,cap 0/5,,str
+/rows[23]/early_stop,5,,int
+/rows[23]/epoch_cap,0,,int
+/rows[23]/failures,—,,str
+/rows[23]/family,Fx,,str
+/rows[23]/model,D3,,str
+/rows[23]/other_status,—,,str
+/rows[23]/runs,D3 formal,,str
+/rows[23]/tasks,5,,int
+/rows[23]/truncated,—,,str
+/rows[23]/valid_starts,—,,str
+/rows[24]/N,64,,int
+/rows[24]/cap_label,cap 0/5,,str
+/rows[24]/early_stop,4,,int
+/rows[24]/epoch_cap,0,,int
+/rows[24]/failures,N64_seed20_c11 software_failure,,str
+/rows[24]/family,Fx,,str
+/rows[24]/model,D3,,str
+/rows[24]/other_status,software_failure=1,,str
+/rows[24]/runs,D3 formal,,str
+/rows[24]/tasks,5,,int
+/rows[24]/truncated,—,,str
+/rows[24]/valid_starts,—,,str
+/rows[25]/N,4,,int
+/rows[25]/cap_label,cap 0/5,,str
+/rows[25]/early_stop,5,,int
+/rows[25]/epoch_cap,0,,int
+/rows[25]/failures,—,,str
+/rows[25]/family,Fx,,str
+/rows[25]/model,GRU,,str
+/rows[25]/other_status,—,,str
+/rows[25]/runs,Fx GRU/RNO formal,,str
+/rows[25]/tasks,5,,int
+/rows[25]/truncated,—,,str
+/rows[25]/valid_starts,—,,str
+/rows[26]/N,8,,int
+/rows[26]/cap_label,cap 0/5,,str
+/rows[26]/early_stop,5,,int
+/rows[26]/epoch_cap,0,,int
+/rows[26]/failures,—,,str
+/rows[26]/family,Fx,,str
+/rows[26]/model,GRU,,str
+/rows[26]/other_status,—,,str
+/rows[26]/runs,Fx GRU/RNO formal,,str
+/rows[26]/tasks,5,,int
+/rows[26]/truncated,—,,str
+/rows[26]/valid_starts,—,,str
+/rows[27]/N,16,,int
+/rows[27]/cap_label,cap 1/5 (still decreasing 1),,str
+/rows[27]/early_stop,4,,int
+/rows[27]/epoch_cap,1,,int
+/rows[27]/failures,—,,str
+/rows[27]/family,Fx,,str
+/rows[27]/model,GRU,,str
+/rows[27]/other_status,—,,str
+/rows[27]/runs,Fx GRU/RNO formal,,str
+/rows[27]/tasks,5,,int
+/rows[27]/truncated,—,,str
+/rows[27]/valid_starts,—,,str
+/rows[28]/N,32,,int
+/rows[28]/cap_label,cap 1/5 (still decreasing 1),,str
+/rows[28]/early_stop,4,,int
+/rows[28]/epoch_cap,1,,int
+/rows[28]/failures,—,,str
+/rows[28]/family,Fx,,str
+/rows[28]/model,GRU,,str
+/rows[28]/other_status,—,,str
+/rows[28]/runs,Fx GRU/RNO formal,,str
+/rows[28]/tasks,5,,int
+/rows[28]/truncated,—,,str
+/rows[28]/valid_starts,—,,str
+/rows[29]/N,64,,int
+/rows[29]/cap_label,cap 0/5,,str
+/rows[29]/early_stop,5,,int
+/rows[29]/epoch_cap,0,,int
+/rows[29]/failures,—,,str
+/rows[29]/family,Fx,,str
+/rows[29]/model,GRU,,str
+/rows[29]/other_status,—,,str
+/rows[29]/runs,Fx GRU/RNO formal,,str
+/rows[29]/tasks,5,,int
+/rows[29]/truncated,—,,str
+/rows[29]/valid_starts,—,,str
+/rows[30]/N,4,,int
+/rows[30]/cap_label,cap 0/5,,str
+/rows[30]/early_stop,5,,int
+/rows[30]/epoch_cap,0,,int
+/rows[30]/failures,—,,str
+/rows[30]/family,Fx,,str
+/rows[30]/model,RNO,,str
+/rows[30]/other_status,—,,str
+/rows[30]/runs,Fx GRU/RNO formal,,str
+/rows[30]/tasks,5,,int
+/rows[30]/truncated,—,,str
+/rows[30]/valid_starts,—,,str
+/rows[31]/N,8,,int
+/rows[31]/cap_label,cap 0/5,,str
+/rows[31]/early_stop,5,,int
+/rows[31]/epoch_cap,0,,int
+/rows[31]/failures,—,,str
+/rows[31]/family,Fx,,str
+/rows[31]/model,RNO,,str
+/rows[31]/other_status,—,,str
+/rows[31]/runs,Fx GRU/RNO formal,,str
+/rows[31]/tasks,5,,int
+/rows[31]/truncated,—,,str
+/rows[31]/valid_starts,—,,str
+/rows[32]/N,16,,int
+/rows[32]/cap_label,cap 0/5,,str
+/rows[32]/early_stop,5,,int
+/rows[32]/epoch_cap,0,,int
+/rows[32]/failures,—,,str
+/rows[32]/family,Fx,,str
+/rows[32]/model,RNO,,str
+/rows[32]/other_status,—,,str
+/rows[32]/runs,Fx GRU/RNO formal,,str
+/rows[32]/tasks,5,,int
+/rows[32]/truncated,—,,str
+/rows[32]/valid_starts,—,,str
+/rows[33]/N,32,,int
+/rows[33]/cap_label,cap 0/5,,str
+/rows[33]/early_stop,5,,int
+/rows[33]/epoch_cap,0,,int
+/rows[33]/failures,—,,str
+/rows[33]/family,Fx,,str
+/rows[33]/model,RNO,,str
+/rows[33]/other_status,—,,str
+/rows[33]/runs,Fx GRU/RNO formal,,str
+/rows[33]/tasks,5,,int
+/rows[33]/truncated,—,,str
+/rows[33]/valid_starts,—,,str
+/rows[34]/N,64,,int
+/rows[34]/cap_label,cap 0/5,,str
+/rows[34]/early_stop,5,,int
+/rows[34]/epoch_cap,0,,int
+/rows[34]/failures,—,,str
+/rows[34]/family,Fx,,str
+/rows[34]/model,RNO,,str
+/rows[34]/other_status,—,,str
+/rows[34]/runs,Fx GRU/RNO formal,,str
+/rows[34]/tasks,5,,int
+/rows[34]/truncated,—,,str
+/rows[34]/valid_starts,—,,str
+/rows[35]/N,4,,int
+/rows[35]/cap_label,cap 0/5,,str
+/rows[35]/early_stop,5,,int
+/rows[35]/epoch_cap,0,,int
+/rows[35]/failures,—,,str
+/rows[35]/family,Fx,,str
+/rows[35]/model,e2,,str
+/rows[35]/other_status,—,,str
+/rows[35]/runs,Fx e2 formal,,str
+/rows[35]/tasks,5,,int
+/rows[35]/truncated,—,,str
+/rows[35]/valid_starts,—,,str
+/rows[36]/N,8,,int
+/rows[36]/cap_label,cap 0/5,,str
+/rows[36]/early_stop,5,,int
+/rows[36]/epoch_cap,0,,int
+/rows[36]/failures,—,,str
+/rows[36]/family,Fx,,str
+/rows[36]/model,e2,,str
+/rows[36]/other_status,—,,str
+/rows[36]/runs,Fx e2 formal,,str
+/rows[36]/tasks,5,,int
+/rows[36]/truncated,—,,str
+/rows[36]/valid_starts,—,,str
+/rows[37]/N,16,,int
+/rows[37]/cap_label,cap 1/5 (still decreasing 1),,str
+/rows[37]/early_stop,4,,int
+/rows[37]/epoch_cap,1,,int
+/rows[37]/failures,—,,str
+/rows[37]/family,Fx,,str
+/rows[37]/model,e2,,str
+/rows[37]/other_status,—,,str
+/rows[37]/runs,Fx e2 formal,,str
+/rows[37]/tasks,5,,int
+/rows[37]/truncated,—,,str
+/rows[37]/valid_starts,—,,str
+/rows[38]/N,32,,int
+/rows[38]/cap_label,cap 3/5 (still decreasing 2),,str
+/rows[38]/early_stop,2,,int
+/rows[38]/epoch_cap,3,,int
+/rows[38]/failures,—,,str
+/rows[38]/family,Fx,,str
+/rows[38]/model,e2,,str
+/rows[38]/other_status,—,,str
+/rows[38]/runs,Fx e2 formal,,str
+/rows[38]/tasks,5,,int
+/rows[38]/truncated,—,,str
+/rows[38]/valid_starts,—,,str
+/rows[39]/N,64,,int
+/rows[39]/cap_label,cap 0/5,,str
+/rows[39]/early_stop,5,,int
+/rows[39]/epoch_cap,0,,int
+/rows[39]/failures,—,,str
+/rows[39]/family,Fx,,str
+/rows[39]/model,e2,,str
+/rows[39]/other_status,—,,str
+/rows[39]/runs,Fx e2 formal,,str
+/rows[39]/tasks,5,,int
+/rows[39]/truncated,—,,str
+/rows[39]/valid_starts,—,,str
+/rows[40]/N,4,,int
+/rows[40]/cap_label,cap 1/5 (still decreasing 0),,str
+/rows[40]/early_stop,4,,int
+/rows[40]/epoch_cap,1,,int
+/rows[40]/failures,—,,str
+/rows[40]/family,M3,,str
+/rows[40]/model,GRU,,str
+/rows[40]/other_status,—,,str
+/rows[40]/runs,main/F0/M3 formal,,str
+/rows[40]/tasks,5,,int
+/rows[40]/truncated,—,,str
+/rows[40]/valid_starts,—,,str
+/rows[41]/N,8,,int
+/rows[41]/cap_label,cap 0/5,,str
+/rows[41]/early_stop,5,,int
+/rows[41]/epoch_cap,0,,int
+/rows[41]/failures,—,,str
+/rows[41]/family,M3,,str
+/rows[41]/model,GRU,,str
+/rows[41]/other_status,—,,str
+/rows[41]/runs,main/F0/M3 formal,,str
+/rows[41]/tasks,5,,int
+/rows[41]/truncated,—,,str
+/rows[41]/valid_starts,—,,str
+/rows[42]/N,16,,int
+/rows[42]/cap_label,cap 0/5,,str
+/rows[42]/early_stop,5,,int
+/rows[42]/epoch_cap,0,,int
+/rows[42]/failures,—,,str
+/rows[42]/family,M3,,str
+/rows[42]/model,GRU,,str
+/rows[42]/other_status,—,,str
+/rows[42]/runs,main/F0/M3 formal,,str
+/rows[42]/tasks,5,,int
+/rows[42]/truncated,—,,str
+/rows[42]/valid_starts,—,,str
+/rows[43]/N,32,,int
+/rows[43]/cap_label,cap 1/5 (still decreasing 1),,str
+/rows[43]/early_stop,4,,int
+/rows[43]/epoch_cap,1,,int
+/rows[43]/failures,—,,str
+/rows[43]/family,M3,,str
+/rows[43]/model,GRU,,str
+/rows[43]/other_status,—,,str
+/rows[43]/runs,main/F0/M3 formal,,str
+/rows[43]/tasks,5,,int
+/rows[43]/truncated,—,,str
+/rows[43]/valid_starts,—,,str
+/rows[44]/N,64,,int
+/rows[44]/cap_label,cap 3/5 (still decreasing 3),,str
+/rows[44]/early_stop,2,,int
+/rows[44]/epoch_cap,3,,int
+/rows[44]/failures,—,,str
+/rows[44]/family,M3,,str
+/rows[44]/model,GRU,,str
+/rows[44]/other_status,—,,str
+/rows[44]/runs,main/F0/M3 formal,,str
+/rows[44]/tasks,5,,int
+/rows[44]/truncated,—,,str
+/rows[44]/valid_starts,—,,str
+/rows[45]/N,4,,int
+/rows[45]/cap_label,cap 0/5,,str
+/rows[45]/early_stop,5,,int
+/rows[45]/epoch_cap,0,,int
+/rows[45]/failures,—,,str
+/rows[45]/family,M3,,str
+/rows[45]/model,RNO,,str
+/rows[45]/other_status,—,,str
+/rows[45]/runs,main/F0/M3 formal,,str
+/rows[45]/tasks,5,,int
+/rows[45]/truncated,—,,str
+/rows[45]/valid_starts,—,,str
+/rows[46]/N,8,,int
+/rows[46]/cap_label,cap 0/5,,str
+/rows[46]/early_stop,5,,int
+/rows[46]/epoch_cap,0,,int
+/rows[46]/failures,—,,str
+/rows[46]/family,M3,,str
+/rows[46]/model,RNO,,str
+/rows[46]/other_status,—,,str
+/rows[46]/runs,main/F0/M3 formal,,str
+/rows[46]/tasks,5,,int
+/rows[46]/truncated,—,,str
+/rows[46]/valid_starts,—,,str
+/rows[47]/N,16,,int
+/rows[47]/cap_label,cap 0/5,,str
+/rows[47]/early_stop,5,,int
+/rows[47]/epoch_cap,0,,int
+/rows[47]/failures,—,,str
+/rows[47]/family,M3,,str
+/rows[47]/model,RNO,,str
+/rows[47]/other_status,—,,str
+/rows[47]/runs,main/F0/M3 formal,,str
+/rows[47]/tasks,5,,int
+/rows[47]/truncated,—,,str
+/rows[47]/valid_starts,—,,str
+/rows[48]/N,32,,int
+/rows[48]/cap_label,cap 1/5 (still decreasing 1),,str
+/rows[48]/early_stop,4,,int
+/rows[48]/epoch_cap,1,,int
+/rows[48]/failures,—,,str
+/rows[48]/family,M3,,str
+/rows[48]/model,RNO,,str
+/rows[48]/other_status,—,,str
+/rows[48]/runs,main/F0/M3 formal,,str
+/rows[48]/tasks,5,,int
+/rows[48]/truncated,—,,str
+/rows[48]/valid_starts,—,,str
+/rows[49]/N,64,,int
+/rows[49]/cap_label,cap 0/5,,str
+/rows[49]/early_stop,5,,int
+/rows[49]/epoch_cap,0,,int
+/rows[49]/failures,—,,str
+/rows[49]/family,M3,,str
+/rows[49]/model,RNO,,str
+/rows[49]/other_status,—,,str
+/rows[49]/runs,main/F0/M3 formal,,str
+/rows[49]/tasks,5,,int
+/rows[49]/truncated,—,,str
+/rows[49]/valid_starts,—,,str
+/rows[50]/N,4,,int
+/rows[50]/cap_label,cap 0/5,,str
+/rows[50]/early_stop,5,,int
+/rows[50]/epoch_cap,0,,int
+/rows[50]/failures,—,,str
+/rows[50]/family,S1,,str
+/rows[50]/model,GRU,,str
+/rows[50]/other_status,—,,str
+/rows[50]/runs,"S1 phase 1 (GRU, RNO)",,str
+/rows[50]/tasks,5,,int
+/rows[50]/truncated,—,,str
+/rows[50]/valid_starts,—,,str
+/rows[51]/N,8,,int
+/rows[51]/cap_label,cap 0/5,,str
+/rows[51]/early_stop,5,,int
+/rows[51]/epoch_cap,0,,int
+/rows[51]/failures,—,,str
+/rows[51]/family,S1,,str
+/rows[51]/model,GRU,,str
+/rows[51]/other_status,—,,str
+/rows[51]/runs,"S1 phase 1 (GRU, RNO)",,str
+/rows[51]/tasks,5,,int
+/rows[51]/truncated,—,,str
+/rows[51]/valid_starts,—,,str
+/rows[52]/N,16,,int
+/rows[52]/cap_label,cap 2/5 (still decreasing 2),,str
+/rows[52]/early_stop,3,,int
+/rows[52]/epoch_cap,2,,int
+/rows[52]/failures,—,,str
+/rows[52]/family,S1,,str
+/rows[52]/model,GRU,,str
+/rows[52]/other_status,—,,str
+/rows[52]/runs,"S1 phase 1 (GRU, RNO)",,str
+/rows[52]/tasks,5,,int
+/rows[52]/truncated,—,,str
+/rows[52]/valid_starts,—,,str
+/rows[53]/N,32,,int
+/rows[53]/cap_label,cap 2/5 (still decreasing 2),,str
+/rows[53]/early_stop,3,,int
+/rows[53]/epoch_cap,2,,int
+/rows[53]/failures,—,,str
+/rows[53]/family,S1,,str
+/rows[53]/model,GRU,,str
+/rows[53]/other_status,—,,str
+/rows[53]/runs,"S1 phase 1 (GRU, RNO)",,str
+/rows[53]/tasks,5,,int
+/rows[53]/truncated,—,,str
+/rows[53]/valid_starts,—,,str
+/rows[54]/N,64,,int
+/rows[54]/cap_label,cap 2/5 (still decreasing 2),,str
+/rows[54]/early_stop,3,,int
+/rows[54]/epoch_cap,2,,int
+/rows[54]/failures,—,,str
+/rows[54]/family,S1,,str
+/rows[54]/model,GRU,,str
+/rows[54]/other_status,—,,str
+/rows[54]/runs,"S1 phase 1 (GRU, RNO)",,str
+/rows[54]/tasks,5,,int
+/rows[54]/truncated,—,,str
+/rows[54]/valid_starts,—,,str
+/rows[55]/N,4,,int
+/rows[55]/cap_label,cap 0/5,,str
+/rows[55]/early_stop,5,,int
+/rows[55]/epoch_cap,0,,int
+/rows[55]/failures,—,,str
+/rows[55]/family,S1,,str
+/rows[55]/model,RNO,,str
+/rows[55]/other_status,—,,str
+/rows[55]/runs,"S1 phase 1 (GRU, RNO)",,str
+/rows[55]/tasks,5,,int
+/rows[55]/truncated,—,,str
+/rows[55]/valid_starts,—,,str
+/rows[56]/N,8,,int
+/rows[56]/cap_label,cap 0/5,,str
+/rows[56]/early_stop,5,,int
+/rows[56]/epoch_cap,0,,int
+/rows[56]/failures,—,,str
+/rows[56]/family,S1,,str
+/rows[56]/model,RNO,,str
+/rows[56]/other_status,—,,str
+/rows[56]/runs,"S1 phase 1 (GRU, RNO)",,str
+/rows[56]/tasks,5,,int
+/rows[56]/truncated,—,,str
+/rows[56]/valid_starts,—,,str
+/rows[57]/N,16,,int
+/rows[57]/cap_label,cap 0/5,,str
+/rows[57]/early_stop,5,,int
+/rows[57]/epoch_cap,0,,int
+/rows[57]/failures,—,,str
+/rows[57]/family,S1,,str
+/rows[57]/model,RNO,,str
+/rows[57]/other_status,—,,str
+/rows[57]/runs,"S1 phase 1 (GRU, RNO)",,str
+/rows[57]/tasks,5,,int
+/rows[57]/truncated,—,,str
+/rows[57]/valid_starts,—,,str
+/rows[58]/N,32,,int
+/rows[58]/cap_label,cap 0/5,,str
+/rows[58]/early_stop,5,,int
+/rows[58]/epoch_cap,0,,int
+/rows[58]/failures,—,,str
+/rows[58]/family,S1,,str
+/rows[58]/model,RNO,,str
+/rows[58]/other_status,—,,str
+/rows[58]/runs,"S1 phase 1 (GRU, RNO)",,str
+/rows[58]/tasks,5,,int
+/rows[58]/truncated,—,,str
+/rows[58]/valid_starts,—,,str
+/rows[59]/N,64,,int
+/rows[59]/cap_label,cap 0/5,,str
+/rows[59]/early_stop,5,,int
+/rows[59]/epoch_cap,0,,int
+/rows[59]/failures,—,,str
+/rows[59]/family,S1,,str
+/rows[59]/model,RNO,,str
+/rows[59]/other_status,—,,str
+/rows[59]/runs,"S1 phase 1 (GRU, RNO)",,str
+/rows[59]/tasks,5,,int
+/rows[59]/truncated,—,,str
+/rows[59]/valid_starts,—,,str
+/rows[60]/N,4,,int
+/rows[60]/cap_label,cap 0/5,,str
+/rows[60]/early_stop,5,,int
+/rows[60]/epoch_cap,0,,int
+/rows[60]/failures,—,,str
+/rows[60]/family,S1,,str
+/rows[60]/model,e2,,str
+/rows[60]/other_status,—,,str
+/rows[60]/runs,S1 phase 2 (e2),,str
+/rows[60]/tasks,5,,int
+/rows[60]/truncated,—,,str
+/rows[60]/valid_starts,—,,str
+/rows[61]/N,8,,int
+/rows[61]/cap_label,cap 0/5,,str
+/rows[61]/early_stop,5,,int
+/rows[61]/epoch_cap,0,,int
+/rows[61]/failures,—,,str
+/rows[61]/family,S1,,str
+/rows[61]/model,e2,,str
+/rows[61]/other_status,—,,str
+/rows[61]/runs,S1 phase 2 (e2),,str
+/rows[61]/tasks,5,,int
+/rows[61]/truncated,—,,str
+/rows[61]/valid_starts,—,,str
+/rows[62]/N,16,,int
+/rows[62]/cap_label,cap 0/5,,str
+/rows[62]/early_stop,5,,int
+/rows[62]/epoch_cap,0,,int
+/rows[62]/failures,—,,str
+/rows[62]/family,S1,,str
+/rows[62]/model,e2,,str
+/rows[62]/other_status,—,,str
+/rows[62]/runs,S1 phase 2 (e2),,str
+/rows[62]/tasks,5,,int
+/rows[62]/truncated,—,,str
+/rows[62]/valid_starts,—,,str
+/rows[63]/N,32,,int
+/rows[63]/cap_label,cap 1/5 (still decreasing 1),,str
+/rows[63]/early_stop,4,,int
+/rows[63]/epoch_cap,1,,int
+/rows[63]/failures,—,,str
+/rows[63]/family,S1,,str
+/rows[63]/model,e2,,str
+/rows[63]/other_status,—,,str
+/rows[63]/runs,S1 phase 2 (e2),,str
+/rows[63]/tasks,5,,int
+/rows[63]/truncated,—,,str
+/rows[63]/valid_starts,—,,str
+/rows[64]/N,64,,int
+/rows[64]/cap_label,cap 0/5,,str
+/rows[64]/early_stop,5,,int
+/rows[64]/epoch_cap,0,,int
+/rows[64]/failures,—,,str
+/rows[64]/family,S1,,str
+/rows[64]/model,e2,,str
+/rows[64]/other_status,—,,str
+/rows[64]/runs,S1 phase 2 (e2),,str
+/rows[64]/tasks,5,,int
+/rows[64]/truncated,—,,str
+/rows[64]/valid_starts,—,,str
+/rows[65]/N,4,,int
+/rows[65]/cap_label,cap 0/5,,str
+/rows[65]/early_stop,5,,int
+/rows[65]/epoch_cap,0,,int
+/rows[65]/failures,—,,str
+/rows[65]/family,main,,str
+/rows[65]/model,GRU,,str
+/rows[65]/other_status,—,,str
+/rows[65]/runs,main/F0/M3 formal,,str
+/rows[65]/tasks,5,,int
+/rows[65]/truncated,—,,str
+/rows[65]/valid_starts,—,,str
+/rows[66]/N,8,,int
+/rows[66]/cap_label,cap 1/5 (still decreasing 1),,str
+/rows[66]/early_stop,4,,int
+/rows[66]/epoch_cap,1,,int
+/rows[66]/failures,—,,str
+/rows[66]/family,main,,str
+/rows[66]/model,GRU,,str
+/rows[66]/other_status,—,,str
+/rows[66]/runs,main/F0/M3 formal,,str
+/rows[66]/tasks,5,,int
+/rows[66]/truncated,—,,str
+/rows[66]/valid_starts,—,,str
+/rows[67]/N,16,,int
+/rows[67]/cap_label,cap 0/5,,str
+/rows[67]/early_stop,5,,int
+/rows[67]/epoch_cap,0,,int
+/rows[67]/failures,—,,str
+/rows[67]/family,main,,str
+/rows[67]/model,GRU,,str
+/rows[67]/other_status,—,,str
+/rows[67]/runs,main/F0/M3 formal,,str
+/rows[67]/tasks,5,,int
+/rows[67]/truncated,—,,str
+/rows[67]/valid_starts,—,,str
+/rows[68]/N,32,,int
+/rows[68]/cap_label,cap 0/5,,str
+/rows[68]/early_stop,5,,int
+/rows[68]/epoch_cap,0,,int
+/rows[68]/failures,—,,str
+/rows[68]/family,main,,str
+/rows[68]/model,GRU,,str
+/rows[68]/other_status,—,,str
+/rows[68]/runs,main/F0/M3 formal,,str
+/rows[68]/tasks,5,,int
+/rows[68]/truncated,—,,str
+/rows[68]/valid_starts,—,,str
+/rows[69]/N,64,,int
+/rows[69]/cap_label,cap 0/5,,str
+/rows[69]/early_stop,5,,int
+/rows[69]/epoch_cap,0,,int
+/rows[69]/failures,—,,str
+/rows[69]/family,main,,str
+/rows[69]/model,GRU,,str
+/rows[69]/other_status,—,,str
+/rows[69]/runs,main/F0/M3 formal,,str
+/rows[69]/tasks,5,,int
+/rows[69]/truncated,—,,str
+/rows[69]/valid_starts,—,,str
+/rows[70]/N,4,,int
+/rows[70]/cap_label,cap 0/5,,str
+/rows[70]/early_stop,5,,int
+/rows[70]/epoch_cap,0,,int
+/rows[70]/failures,—,,str
+/rows[70]/family,main,,str
+/rows[70]/model,RNO,,str
+/rows[70]/other_status,—,,str
+/rows[70]/runs,main/F0/M3 formal,,str
+/rows[70]/tasks,5,,int
+/rows[70]/truncated,—,,str
+/rows[70]/valid_starts,—,,str
+/rows[71]/N,8,,int
+/rows[71]/cap_label,cap 0/5,,str
+/rows[71]/early_stop,5,,int
+/rows[71]/epoch_cap,0,,int
+/rows[71]/failures,—,,str
+/rows[71]/family,main,,str
+/rows[71]/model,RNO,,str
+/rows[71]/other_status,—,,str
+/rows[71]/runs,main/F0/M3 formal,,str
+/rows[71]/tasks,5,,int
+/rows[71]/truncated,—,,str
+/rows[71]/valid_starts,—,,str
+/rows[72]/N,16,,int
+/rows[72]/cap_label,cap 0/5,,str
+/rows[72]/early_stop,5,,int
+/rows[72]/epoch_cap,0,,int
+/rows[72]/failures,—,,str
+/rows[72]/family,main,,str
+/rows[72]/model,RNO,,str
+/rows[72]/other_status,—,,str
+/rows[72]/runs,main/F0/M3 formal,,str
+/rows[72]/tasks,5,,int
+/rows[72]/truncated,—,,str
+/rows[72]/valid_starts,—,,str
+/rows[73]/N,32,,int
+/rows[73]/cap_label,cap 0/5,,str
+/rows[73]/early_stop,5,,int
+/rows[73]/epoch_cap,0,,int
+/rows[73]/failures,—,,str
+/rows[73]/family,main,,str
+/rows[73]/model,RNO,,str
+/rows[73]/other_status,—,,str
+/rows[73]/runs,main/F0/M3 formal,,str
+/rows[73]/tasks,5,,int
+/rows[73]/truncated,—,,str
+/rows[73]/valid_starts,—,,str
+/rows[74]/N,64,,int
+/rows[74]/cap_label,cap 0/5,,str
+/rows[74]/early_stop,5,,int
+/rows[74]/epoch_cap,0,,int
+/rows[74]/failures,—,,str
+/rows[74]/family,main,,str
+/rows[74]/model,RNO,,str
+/rows[74]/other_status,—,,str
+/rows[74]/runs,main/F0/M3 formal,,str
+/rows[74]/tasks,5,,int
+/rows[74]/truncated,—,,str
+/rows[74]/valid_starts,—,,str
+/rows[75]/N,4,,int
+/rows[75]/cap_label,cap 0/5,,str
+/rows[75]/early_stop,5,,int
+/rows[75]/epoch_cap,0,,int
+/rows[75]/failures,—,,str
+/rows[75]/family,main,,str
+/rows[75]/model,e2,,str
+/rows[75]/other_status,—,,str
+/rows[75]/runs,main e2 formal,,str
+/rows[75]/tasks,5,,int
+/rows[75]/truncated,—,,str
+/rows[75]/valid_starts,—,,str
+/rows[76]/N,8,,int
+/rows[76]/cap_label,cap 0/5,,str
+/rows[76]/early_stop,5,,int
+/rows[76]/epoch_cap,0,,int
+/rows[76]/failures,—,,str
+/rows[76]/family,main,,str
+/rows[76]/model,e2,,str
+/rows[76]/other_status,—,,str
+/rows[76]/runs,main e2 formal,,str
+/rows[76]/tasks,5,,int
+/rows[76]/truncated,—,,str
+/rows[76]/valid_starts,—,,str
+/rows[77]/N,16,,int
+/rows[77]/cap_label,cap 0/5,,str
+/rows[77]/early_stop,5,,int
+/rows[77]/epoch_cap,0,,int
+/rows[77]/failures,—,,str
+/rows[77]/family,main,,str
+/rows[77]/model,e2,,str
+/rows[77]/other_status,—,,str
+/rows[77]/runs,main e2 formal,,str
+/rows[77]/tasks,5,,int
+/rows[77]/truncated,—,,str
+/rows[77]/valid_starts,—,,str
+/rows[78]/N,32,,int
+/rows[78]/cap_label,cap 0/5,,str
+/rows[78]/early_stop,5,,int
+/rows[78]/epoch_cap,0,,int
+/rows[78]/failures,—,,str
+/rows[78]/family,main,,str
+/rows[78]/model,e2,,str
+/rows[78]/other_status,—,,str
+/rows[78]/runs,main e2 formal,,str
+/rows[78]/tasks,5,,int
+/rows[78]/truncated,—,,str
+/rows[78]/valid_starts,—,,str
+/rows[79]/N,64,,int
+/rows[79]/cap_label,cap 2/5 (still decreasing 2),,str
+/rows[79]/early_stop,3,,int
+/rows[79]/epoch_cap,2,,int
+/rows[79]/failures,—,,str
+/rows[79]/family,main,,str
+/rows[79]/model,e2,,str
+/rows[79]/other_status,—,,str
+/rows[79]/runs,main e2 formal,,str
+/rows[79]/tasks,5,,int
+/rows[79]/truncated,—,,str
+/rows[79]/valid_starts,—,,str
+/rows[80]/N,4,,int
+/rows[80]/cap_label,cap 0/5,,str
+/rows[80]/early_stop,5,,int
+/rows[80]/epoch_cap,0,,int
+/rows[80]/failures,—,,str
+/rows[80]/family,main,,str
+/rows[80]/model,window,,str
+/rows[80]/other_status,—,,str
+/rows[80]/runs,main/F0/M3 formal,,str
+/rows[80]/tasks,5,,int
+/rows[80]/truncated,—,,str
+/rows[80]/valid_starts,—,,str
+/rows[81]/N,8,,int
+/rows[81]/cap_label,cap 0/5,,str
+/rows[81]/early_stop,5,,int
+/rows[81]/epoch_cap,0,,int
+/rows[81]/failures,—,,str
+/rows[81]/family,main,,str
+/rows[81]/model,window,,str
+/rows[81]/other_status,—,,str
+/rows[81]/runs,main/F0/M3 formal,,str
+/rows[81]/tasks,5,,int
+/rows[81]/truncated,—,,str
+/rows[81]/valid_starts,—,,str
+/rows[82]/N,16,,int
+/rows[82]/cap_label,cap 0/5,,str
+/rows[82]/early_stop,5,,int
+/rows[82]/epoch_cap,0,,int
+/rows[82]/failures,—,,str
+/rows[82]/family,main,,str
+/rows[82]/model,window,,str
+/rows[82]/other_status,—,,str
+/rows[82]/runs,main/F0/M3 formal,,str
+/rows[82]/tasks,5,,int
+/rows[82]/truncated,—,,str
+/rows[82]/valid_starts,—,,str
+/rows[83]/N,32,,int
+/rows[83]/cap_label,cap 0/5,,str
+/rows[83]/early_stop,5,,int
+/rows[83]/epoch_cap,0,,int
+/rows[83]/failures,—,,str
+/rows[83]/family,main,,str
+/rows[83]/model,window,,str
+/rows[83]/other_status,—,,str
+/rows[83]/runs,main/F0/M3 formal,,str
+/rows[83]/tasks,5,,int
+/rows[83]/truncated,—,,str
+/rows[83]/valid_starts,—,,str
+/rows[84]/N,64,,int
+/rows[84]/cap_label,cap 0/5,,str
+/rows[84]/early_stop,5,,int
+/rows[84]/epoch_cap,0,,int
+/rows[84]/failures,—,,str
+/rows[84]/family,main,,str
+/rows[84]/model,window,,str
+/rows[84]/other_status,—,,str
+/rows[84]/runs,main/F0/M3 formal,,str
+/rows[84]/tasks,5,,int
+/rows[84]/truncated,—,,str
+/rows[84]/valid_starts,—,,str
+/rows[85]/N,16,,int
+/rows[85]/cap_label,—,,str
+/rows[85]/early_stop,—,,str
+/rows[85]/epoch_cap,—,,str
+/rows[85]/failures,—,,str
+/rows[85]/family,F0,,str
+/rows[85]/model,B2,,str
+/rows[85]/other_status,selected start 4; incomplete=True,,str
+/rows[85]/runs,B calibration main + F0,,str
+/rows[85]/tasks,12,,int
+/rows[85]/truncated,—,,str
+/rows[85]/valid_starts,11/12,,str
+/rows[86]/N,32,,int
+/rows[86]/cap_label,—,,str
+/rows[86]/early_stop,—,,str
+/rows[86]/epoch_cap,—,,str
+/rows[86]/failures,—,,str
+/rows[86]/family,F0,,str
+/rows[86]/model,B2,,str
+/rows[86]/other_status,selected start 1; incomplete=True,,str
+/rows[86]/runs,B calibration main + F0,,str
+/rows[86]/tasks,12,,int
+/rows[86]/truncated,—,,str
+/rows[86]/valid_starts,9/12,,str
+/rows[87]/N,4,,int
+/rows[87]/cap_label,—,,str
+/rows[87]/early_stop,—,,str
+/rows[87]/epoch_cap,—,,str
+/rows[87]/failures,—,,str
+/rows[87]/family,F0,,str
+/rows[87]/model,B2,,str
+/rows[87]/other_status,selected start 7; incomplete=True,,str
+/rows[87]/runs,B calibration main + F0,,str
+/rows[87]/tasks,12,,int
+/rows[87]/truncated,—,,str
+/rows[87]/valid_starts,7/12,,str
+/rows[88]/N,64,,int
+/rows[88]/cap_label,—,,str
+/rows[88]/early_stop,—,,str
+/rows[88]/epoch_cap,—,,str
+/rows[88]/failures,—,,str
+/rows[88]/family,F0,,str
+/rows[88]/model,B2,,str
+/rows[88]/other_status,selected start 4; incomplete=False,,str
+/rows[88]/runs,B calibration main + F0,,str
+/rows[88]/tasks,12,,int
+/rows[88]/truncated,—,,str
+/rows[88]/valid_starts,12/12,,str
+/rows[89]/N,8,,int
+/rows[89]/cap_label,—,,str
+/rows[89]/early_stop,—,,str
+/rows[89]/epoch_cap,—,,str
+/rows[89]/failures,—,,str
+/rows[89]/family,F0,,str
+/rows[89]/model,B2,,str
+/rows[89]/other_status,selected start 12; incomplete=True,,str
+/rows[89]/runs,B calibration main + F0,,str
+/rows[89]/tasks,12,,int
+/rows[89]/truncated,—,,str
+/rows[89]/valid_starts,9/12,,str
+/rows[90]/N,16,,int
+/rows[90]/cap_label,—,,str
+/rows[90]/early_stop,—,,str
+/rows[90]/epoch_cap,—,,str
+/rows[90]/failures,—,,str
+/rows[90]/family,main,,str
+/rows[90]/model,B1,,str
+/rows[90]/other_status,selected start 4; incomplete=True,,str
+/rows[90]/runs,B calibration main + F0,,str
+/rows[90]/tasks,12,,int
+/rows[90]/truncated,—,,str
+/rows[90]/valid_starts,8/12,,str
+/rows[91]/N,32,,int
+/rows[91]/cap_label,—,,str
+/rows[91]/early_stop,—,,str
+/rows[91]/epoch_cap,—,,str
+/rows[91]/failures,—,,str
+/rows[91]/family,main,,str
+/rows[91]/model,B1,,str
+/rows[91]/other_status,selected start 9; incomplete=True,,str
+/rows[91]/runs,B calibration main + F0,,str
+/rows[91]/tasks,12,,int
+/rows[91]/truncated,—,,str
+/rows[91]/valid_starts,9/12,,str
+/rows[92]/N,4,,int
+/rows[92]/cap_label,—,,str
+/rows[92]/early_stop,—,,str
+/rows[92]/epoch_cap,—,,str
+/rows[92]/failures,—,,str
+/rows[92]/family,main,,str
+/rows[92]/model,B1,,str
+/rows[92]/other_status,selected start 11; incomplete=True,,str
+/rows[92]/runs,B calibration main + F0,,str
+/rows[92]/tasks,12,,int
+/rows[92]/truncated,—,,str
+/rows[92]/valid_starts,8/12,,str
+/rows[93]/N,64,,int
+/rows[93]/cap_label,—,,str
+/rows[93]/early_stop,—,,str
+/rows[93]/epoch_cap,—,,str
+/rows[93]/failures,—,,str
+/rows[93]/family,main,,str
+/rows[93]/model,B1,,str
+/rows[93]/other_status,selected start 9; incomplete=True,,str
+/rows[93]/runs,B calibration main + F0,,str
+/rows[93]/tasks,12,,int
+/rows[93]/truncated,—,,str
+/rows[93]/valid_starts,9/12,,str
+/rows[94]/N,8,,int
+/rows[94]/cap_label,—,,str
+/rows[94]/early_stop,—,,str
+/rows[94]/epoch_cap,—,,str
+/rows[94]/failures,—,,str
+/rows[94]/family,main,,str
+/rows[94]/model,B1,,str
+/rows[94]/other_status,selected start 1; incomplete=True,,str
+/rows[94]/runs,B calibration main + F0,,str
+/rows[94]/tasks,12,,int
+/rows[94]/truncated,—,,str
+/rows[94]/valid_starts,11/12,,str
+/rows[95]/N,16,,int
+/rows[95]/cap_label,—,,str
+/rows[95]/early_stop,—,,str
+/rows[95]/epoch_cap,—,,str
+/rows[95]/failures,—,,str
+/rows[95]/family,main,,str
+/rows[95]/model,B2,,str
+/rows[95]/other_status,selected start 8; incomplete=True,,str
+/rows[95]/runs,B calibration main + F0,,str
+/rows[95]/tasks,12,,int
+/rows[95]/truncated,—,,str
+/rows[95]/valid_starts,11/12,,str
+/rows[96]/N,32,,int
+/rows[96]/cap_label,—,,str
+/rows[96]/early_stop,—,,str
+/rows[96]/epoch_cap,—,,str
+/rows[96]/failures,—,,str
+/rows[96]/family,main,,str
+/rows[96]/model,B2,,str
+/rows[96]/other_status,selected start 11; incomplete=True,,str
+/rows[96]/runs,B calibration main + F0,,str
+/rows[96]/tasks,12,,int
+/rows[96]/truncated,—,,str
+/rows[96]/valid_starts,11/12,,str
+/rows[97]/N,4,,int
+/rows[97]/cap_label,—,,str
+/rows[97]/early_stop,—,,str
+/rows[97]/epoch_cap,—,,str
+/rows[97]/failures,—,,str
+/rows[97]/family,main,,str
+/rows[97]/model,B2,,str
+/rows[97]/other_status,selected start 11; incomplete=True,,str
+/rows[97]/runs,B calibration main + F0,,str
+/rows[97]/tasks,12,,int
+/rows[97]/truncated,—,,str
+/rows[97]/valid_starts,9/12,,str
+/rows[98]/N,64,,int
+/rows[98]/cap_label,—,,str
+/rows[98]/early_stop,—,,str
+/rows[98]/epoch_cap,—,,str
+/rows[98]/failures,—,,str
+/rows[98]/family,main,,str
+/rows[98]/model,B2,,str
+/rows[98]/other_status,selected start 9; incomplete=False,,str
+/rows[98]/runs,B calibration main + F0,,str
+/rows[98]/tasks,12,,int
+/rows[98]/truncated,—,,str
+/rows[98]/valid_starts,12/12,,str
+/rows[99]/N,8,,int
+/rows[99]/cap_label,—,,str
+/rows[99]/early_stop,—,,str
+/rows[99]/epoch_cap,—,,str
+/rows[99]/failures,—,,str
+/rows[99]/family,main,,str
+/rows[99]/model,B2,,str
+/rows[99]/other_status,selected start 5; incomplete=True,,str
+/rows[99]/runs,B calibration main + F0,,str
+/rows[99]/tasks,12,,int
+/rows[99]/truncated,—,,str
+/rows[99]/valid_starts,9/12,,str
+/rows[100]/N,16,,int
+/rows[100]/cap_label,—,,str
+/rows[100]/early_stop,—,,str
+/rows[100]/epoch_cap,—,,str
+/rows[100]/failures,—,,str
+/rows[100]/family,main,,str
+/rows[100]/model,B3,,str
+/rows[100]/other_status,selected start 9; incomplete=False,,str
+/rows[100]/runs,B calibration main + F0,,str
+/rows[100]/tasks,12,,int
+/rows[100]/truncated,—,,str
+/rows[100]/valid_starts,12/12,,str
+/rows[101]/N,32,,int
+/rows[101]/cap_label,—,,str
+/rows[101]/early_stop,—,,str
+/rows[101]/epoch_cap,—,,str
+/rows[101]/failures,—,,str
+/rows[101]/family,main,,str
+/rows[101]/model,B3,,str
+/rows[101]/other_status,selected start 3; incomplete=False,,str
+/rows[101]/runs,B calibration main + F0,,str
+/rows[101]/tasks,12,,int
+/rows[101]/truncated,—,,str
+/rows[101]/valid_starts,12/12,,str
+/rows[102]/N,4,,int
+/rows[102]/cap_label,—,,str
+/rows[102]/early_stop,—,,str
+/rows[102]/epoch_cap,—,,str
+/rows[102]/failures,—,,str
+/rows[102]/family,main,,str
+/rows[102]/model,B3,,str
+/rows[102]/other_status,selected start 3; incomplete=True,,str
+/rows[102]/runs,B calibration main + F0,,str
+/rows[102]/tasks,12,,int
+/rows[102]/truncated,—,,str
+/rows[102]/valid_starts,10/12,,str
+/rows[103]/N,64,,int
+/rows[103]/cap_label,—,,str
+/rows[103]/early_stop,—,,str
+/rows[103]/epoch_cap,—,,str
+/rows[103]/failures,—,,str
+/rows[103]/family,main,,str
+/rows[103]/model,B3,,str
+/rows[103]/other_status,selected start 8; incomplete=False,,str
+/rows[103]/runs,B calibration main + F0,,str
+/rows[103]/tasks,12,,int
+/rows[103]/truncated,—,,str
+/rows[103]/valid_starts,12/12,,str
+/rows[104]/N,8,,int
+/rows[104]/cap_label,—,,str
+/rows[104]/early_stop,—,,str
+/rows[104]/epoch_cap,—,,str
+/rows[104]/failures,—,,str
+/rows[104]/family,main,,str
+/rows[104]/model,B3,,str
+/rows[104]/other_status,selected start 5; incomplete=False,,str
+/rows[104]/runs,B calibration main + F0,,str
+/rows[104]/tasks,12,,int
+/rows[104]/truncated,—,,str
+/rows[104]/valid_starts,12/12,,str
+/rows[105]/N,16,,int
+/rows[105]/cap_label,—,,str
+/rows[105]/early_stop,—,,str
+/rows[105]/epoch_cap,—,,str
+/rows[105]/failures,—,,str
+/rows[105]/family,Fx,,str
+/rows[105]/model,B2,,str
+/rows[105]/other_status,selected start 10; incomplete=True,,str
+/rows[105]/runs,B calibration Fx,,str
+/rows[105]/tasks,12,,int
+/rows[105]/truncated,—,,str
+/rows[105]/valid_starts,9/12,,str
+/rows[106]/N,32,,int
+/rows[106]/cap_label,—,,str
+/rows[106]/early_stop,—,,str
+/rows[106]/epoch_cap,—,,str
+/rows[106]/failures,—,,str
+/rows[106]/family,Fx,,str
+/rows[106]/model,B2,,str
+/rows[106]/other_status,selected start 6; incomplete=True,,str
+/rows[106]/runs,B calibration Fx,,str
+/rows[106]/tasks,12,,int
+/rows[106]/truncated,—,,str
+/rows[106]/valid_starts,9/12,,str
+/rows[107]/N,4,,int
+/rows[107]/cap_label,—,,str
+/rows[107]/early_stop,—,,str
+/rows[107]/epoch_cap,—,,str
+/rows[107]/failures,—,,str
+/rows[107]/family,Fx,,str
+/rows[107]/model,B2,,str
+/rows[107]/other_status,selected start 5; incomplete=True,,str
+/rows[107]/runs,B calibration Fx,,str
+/rows[107]/tasks,12,,int
+/rows[107]/truncated,—,,str
+/rows[107]/valid_starts,5/12,,str
+/rows[108]/N,64,,int
+/rows[108]/cap_label,—,,str
+/rows[108]/early_stop,—,,str
+/rows[108]/epoch_cap,—,,str
+/rows[108]/failures,—,,str
+/rows[108]/family,Fx,,str
+/rows[108]/model,B2,,str
+/rows[108]/other_status,selected start 9; incomplete=True,,str
+/rows[108]/runs,B calibration Fx,,str
+/rows[108]/tasks,12,,int
+/rows[108]/truncated,—,,str
+/rows[108]/valid_starts,11/12,,str
+/rows[109]/N,8,,int
+/rows[109]/cap_label,—,,str
+/rows[109]/early_stop,—,,str
+/rows[109]/epoch_cap,—,,str
+/rows[109]/failures,—,,str
+/rows[109]/family,Fx,,str
+/rows[109]/model,B2,,str
+/rows[109]/other_status,selected start 3; incomplete=True,,str
+/rows[109]/runs,B calibration Fx,,str
+/rows[109]/tasks,12,,int
+/rows[109]/truncated,—,,str
+/rows[109]/valid_starts,9/12,,str
+/schema,PRE_OPENING_R5R6_TABLE_V1,,str
+/sources[0]/dir,run archive 01,,str
+/sources[0]/summary,b3cea820790798423e7e3c91c71f22b785adc4828cfa57aa073cac3c77567f3a,,str
+/sources[1]/dir,run archive 02,,str
+/sources[1]/summary,f7407b005ce6c36a83e90c873644b86d7c7a18bd537f6a1e4d606d007ea696d2,,str
+/sources[2]/dir,run archive 03,,str
+/sources[2]/summary,9211a83ed01fb1a255d8a9ae3a6bc0b8f7e8f58fcb11beec1f675fbd8cff9e8d,,str
+/sources[3]/dir,run archive 04,,str
+/sources[3]/summary,5b9cdd90b630a86b3e9fb2d22e663375624cc9546395c6af8253ffcbd95977eb,,str
+/sources[4]/dir,run archive 05,,str
+/sources[4]/summary,f43a612aa4f8b5e014118747958fd29ea7a80eea4b0c108f788faea063fde33a,,str
+/sources[5]/dir,run archive 06,,str
+/sources[5]/summary,46751ecada1ba924239b23378bfdf0c6db5673d52a04862d05322462a355a18e,,str
+/sources[6]/dir,run archive 07,,str
+/sources[6]/summary,e02a423a3bdad35af3c242abcf53f024082f697a2b3ea6106d7fe2cdc8442ec2,,str
+/sources[7]/dir,run archive 08,,str
+/sources[7]/summary,649b43a9dbd50d6e59d33f5fc818eba7a724cde338d77b75fe8cfbb4cf3c7403,,str
+/sources[8]/dir,run archive 09,,str
+/sources[8]/summary,849266db1a24aa43d785850766c32fbc8eea3dc44c9f73bf76c313db32396cf1,,str
+/sources[9]/dir,run archive 10,,str
+/sources[9]/summary,73572462ce012c39531f53a94e78c89e0d5901255b0990aaddae699f14bb0656,,str
+/sources[10]/dir,run archive 11,,str
+/sources[10]/summary,dab604a3fa582dc0d3774d1ac0ee7fbd79fd5ed163de97ed87d6eb27b2bbcbee,,str
+/sources[11]/dir,run archive 12,,str
+/sources[11]/summary,01683f8d298ec418a222e95d9f10d054ca78471f7c1171cd63bd338f08473dd3,,str
+/sources[12]/dir,run archive 13,,str
+/sources[12]/summary,12a3de0bd73ecf6d4899bd9ca0bfcffac2c8ef3e1978f8e8932a63e1d5e4c068,,str
+/sources[13]/dir,run archive 14,,str
+/sources[13]/summary,5cbd7d75e0e968e7f036bb5bbb0db9e22c5e6da04c73377e863f8f444ceb83df,,str
+/sources[14]/dir,run archive 15,,str
+/sources[14]/summary,1db02874268941be6a9243680226b0ab3cb1fe9b8c6058f8c78dfd1e17f4e3b0,,str
+/sources[15]/dir,run archive 16,,str
+/sources[15]/summary,59cdaf32aebcef1cec8a1cbded65ebafbdddd793e357cb808cdb2b6f2daedad8,,str
+/status,DRAFT (to be sealed after author confirmation),,str
+/table,TABLE_R5,,str
+/title,"Table R5 Training behaviour: early stopping, cap, truncation, failures, valid starts",,str

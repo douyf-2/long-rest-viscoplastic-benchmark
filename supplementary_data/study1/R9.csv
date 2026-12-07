@@ -1,0 +1,2330 @@
+path,value,value_hex,type
+/atomic,[],,empty_list
+/categories,[],,empty_list
+/header[0],path,,str
+/header[1],value,,str
+/label,Supplementary analysis (SUPP_TAU_INV_V1),,str
+/notes[0],"Supplementary analysis (SUPP_TAU_INV_V1): a separate section; it changes no main decision, table or figure.",,str
+/rows[0]/path,/correlation/eq/excluded,,str
+/rows[0]/value,4,,int
+/rows[1]/path,/correlation/eq/rho,,str
+/rows[1]/value,-0.11839111235928089,-0x1.e4ee143b85d3fp-4,float_hex
+/rows[2]/path,/correlation/eq/units,,str
+/rows[2]/value,71,,int
+/rows[3]/path,/correlation/w/excluded,,str
+/rows[3]/value,4,,int
+/rows[4]/path,/correlation/w/rho,,str
+/rows[4]/value,-0.13255416508383522,-0x1.0f788edfde87cp-3,float_hex
+/rows[5]/path,/correlation/w/units,,str
+/rows[5]/value,71,,int
+/rows[6]/path,/delta_m/GRU,,str
+/rows[6]/value,0.9911607540940257,0x1.fb796c1fd3384p-1,float_hex
+/rows[7]/path,/delta_m/RNO,,str
+/rows[7]/value,0.5011735473475332,0x1.0099d1b6f4b78p-1,float_hex
+/rows[8]/path,/delta_m/e2,,str
+/rows[8]/value,0.122,0x1.f3b645a1cac08p-4,float_hex
+/rows[9]/path,/main_rho,,str
+/rows[9]/value,-0.44336802946834536,-0x1.c60244caa24fdp-2,float_hex
+/rows[10]/path,/per_unit[0]/N,,str
+/rows[10]/value,4,,int
+/rows[11]/path,/per_unit[0]/category,,str
+/rows[11]/value,"clear difference, lower",,str
+/rows[12]/path,/per_unit[0]/model,,str
+/rows[12]/value,GRU,,str
+/rows[13]/path,/per_unit[0]/q,,str
+/rows[13]/value,eq,,str
+/rows[14]/path,/per_unit[0]/r,,str
+/rows[14]/value/hex,-inf,,str
+/rows[14]/value/value,-inf,,str
+/rows[15]/path,/per_unit[0]/seed,,str
+/rows[15]/value,0,,int
+/rows[16]/path,/per_unit[1]/N,,str
+/rows[16]/value,4,,int
+/rows[17]/path,/per_unit[1]/category,,str
+/rows[17]/value,"clear difference, lower",,str
+/rows[18]/path,/per_unit[1]/model,,str
+/rows[18]/value,GRU,,str
+/rows[19]/path,/per_unit[1]/q,,str
+/rows[19]/value,w,,str
+/rows[20]/path,/per_unit[1]/r,,str
+/rows[20]/value/hex,-inf,,str
+/rows[20]/value/value,-inf,,str
+/rows[21]/path,/per_unit[1]/seed,,str
+/rows[21]/value,0,,int
+/rows[22]/path,/per_unit[2]/N,,str
+/rows[22]/value,4,,int
+/rows[23]/path,/per_unit[2]/category,,str
+/rows[23]/value,undefined,,str
+/rows[24]/path,/per_unit[2]/model,,str
+/rows[24]/value,GRU,,str
+/rows[25]/path,/per_unit[2]/q,,str
+/rows[25]/value,eq,,str
+/rows[26]/path,/per_unit[2]/r,,str
+/rows[26]/value,undefined,,str
+/rows[27]/path,/per_unit[2]/seed,,str
+/rows[27]/value,1,,int
+/rows[28]/path,/per_unit[3]/N,,str
+/rows[28]/value,4,,int
+/rows[29]/path,/per_unit[3]/category,,str
+/rows[29]/value,undefined,,str
+/rows[30]/path,/per_unit[3]/model,,str
+/rows[30]/value,GRU,,str
+/rows[31]/path,/per_unit[3]/q,,str
+/rows[31]/value,w,,str
+/rows[32]/path,/per_unit[3]/r,,str
+/rows[32]/value,undefined,,str
+/rows[33]/path,/per_unit[3]/seed,,str
+/rows[33]/value,1,,int
+/rows[34]/path,/per_unit[4]/N,,str
+/rows[34]/value,4,,int
+/rows[35]/path,/per_unit[4]/category,,str
+/rows[35]/value,"clear difference, lower",,str
+/rows[36]/path,/per_unit[4]/model,,str
+/rows[36]/value,GRU,,str
+/rows[37]/path,/per_unit[4]/q,,str
+/rows[37]/value,eq,,str
+/rows[38]/path,/per_unit[4]/r,,str
+/rows[38]/value/hex,-inf,,str
+/rows[38]/value/value,-inf,,str
+/rows[39]/path,/per_unit[4]/seed,,str
+/rows[39]/value,2,,int
+/rows[40]/path,/per_unit[5]/N,,str
+/rows[40]/value,4,,int
+/rows[41]/path,/per_unit[5]/category,,str
+/rows[41]/value,"clear difference, lower",,str
+/rows[42]/path,/per_unit[5]/model,,str
+/rows[42]/value,GRU,,str
+/rows[43]/path,/per_unit[5]/q,,str
+/rows[43]/value,w,,str
+/rows[44]/path,/per_unit[5]/r,,str
+/rows[44]/value/hex,-inf,,str
+/rows[44]/value/value,-inf,,str
+/rows[45]/path,/per_unit[5]/seed,,str
+/rows[45]/value,2,,int
+/rows[46]/path,/per_unit[6]/N,,str
+/rows[46]/value,4,,int
+/rows[47]/path,/per_unit[6]/category,,str
+/rows[47]/value,"clear difference, lower",,str
+/rows[48]/path,/per_unit[6]/model,,str
+/rows[48]/value,GRU,,str
+/rows[49]/path,/per_unit[6]/q,,str
+/rows[49]/value,eq,,str
+/rows[50]/path,/per_unit[6]/r,,str
+/rows[50]/value/hex,-inf,,str
+/rows[50]/value/value,-inf,,str
+/rows[51]/path,/per_unit[6]/seed,,str
+/rows[51]/value,3,,int
+/rows[52]/path,/per_unit[7]/N,,str
+/rows[52]/value,4,,int
+/rows[53]/path,/per_unit[7]/category,,str
+/rows[53]/value,"clear difference, lower",,str
+/rows[54]/path,/per_unit[7]/model,,str
+/rows[54]/value,GRU,,str
+/rows[55]/path,/per_unit[7]/q,,str
+/rows[55]/value,w,,str
+/rows[56]/path,/per_unit[7]/r,,str
+/rows[56]/value/hex,-inf,,str
+/rows[56]/value/value,-inf,,str
+/rows[57]/path,/per_unit[7]/seed,,str
+/rows[57]/value,3,,int
+/rows[58]/path,/per_unit[8]/N,,str
+/rows[58]/value,4,,int
+/rows[59]/path,/per_unit[8]/category,,str
+/rows[59]/value,consistent,,str
+/rows[60]/path,/per_unit[8]/model,,str
+/rows[60]/value,GRU,,str
+/rows[61]/path,/per_unit[8]/q,,str
+/rows[61]/value,eq,,str
+/rows[62]/path,/per_unit[8]/r,,str
+/rows[62]/value,0.10064123890617432,0x1.9c39fcdbb1efcp-4,float_hex
+/rows[63]/path,/per_unit[8]/seed,,str
+/rows[63]/value,4,,int
+/rows[64]/path,/per_unit[9]/N,,str
+/rows[64]/value,4,,int
+/rows[65]/path,/per_unit[9]/category,,str
+/rows[65]/value,consistent,,str
+/rows[66]/path,/per_unit[9]/model,,str
+/rows[66]/value,GRU,,str
+/rows[67]/path,/per_unit[9]/q,,str
+/rows[67]/value,w,,str
+/rows[68]/path,/per_unit[9]/r,,str
+/rows[68]/value,0.10064123890617432,0x1.9c39fcdbb1efcp-4,float_hex
+/rows[69]/path,/per_unit[9]/seed,,str
+/rows[69]/value,4,,int
+/rows[70]/path,/per_unit[10]/N,,str
+/rows[70]/value,8,,int
+/rows[71]/path,/per_unit[10]/category,,str
+/rows[71]/value,undefined,,str
+/rows[72]/path,/per_unit[10]/model,,str
+/rows[72]/value,GRU,,str
+/rows[73]/path,/per_unit[10]/q,,str
+/rows[73]/value,eq,,str
+/rows[74]/path,/per_unit[10]/r,,str
+/rows[74]/value,undefined,,str
+/rows[75]/path,/per_unit[10]/seed,,str
+/rows[75]/value,0,,int
+/rows[76]/path,/per_unit[11]/N,,str
+/rows[76]/value,8,,int
+/rows[77]/path,/per_unit[11]/category,,str
+/rows[77]/value,undefined,,str
+/rows[78]/path,/per_unit[11]/model,,str
+/rows[78]/value,GRU,,str
+/rows[79]/path,/per_unit[11]/q,,str
+/rows[79]/value,w,,str
+/rows[80]/path,/per_unit[11]/r,,str
+/rows[80]/value,undefined,,str
+/rows[81]/path,/per_unit[11]/seed,,str
+/rows[81]/value,0,,int
+/rows[82]/path,/per_unit[12]/N,,str
+/rows[82]/value,8,,int
+/rows[83]/path,/per_unit[12]/category,,str
+/rows[83]/value,consistent,,str
+/rows[84]/path,/per_unit[12]/model,,str
+/rows[84]/value,GRU,,str
+/rows[85]/path,/per_unit[12]/q,,str
+/rows[85]/value,eq,,str
+/rows[86]/path,/per_unit[12]/r,,str
+/rows[86]/value,0.6194173547107625,0x1.3d2445821d781p-1,float_hex
+/rows[87]/path,/per_unit[12]/seed,,str
+/rows[87]/value,1,,int
+/rows[88]/path,/per_unit[13]/N,,str
+/rows[88]/value,8,,int
+/rows[89]/path,/per_unit[13]/category,,str
+/rows[89]/value,consistent,,str
+/rows[90]/path,/per_unit[13]/model,,str
+/rows[90]/value,GRU,,str
+/rows[91]/path,/per_unit[13]/q,,str
+/rows[91]/value,w,,str
+/rows[92]/path,/per_unit[13]/r,,str
+/rows[92]/value,0.6194173547107625,0x1.3d2445821d781p-1,float_hex
+/rows[93]/path,/per_unit[13]/seed,,str
+/rows[93]/value,1,,int
+/rows[94]/path,/per_unit[14]/N,,str
+/rows[94]/value,8,,int
+/rows[95]/path,/per_unit[14]/category,,str
+/rows[95]/value,"clear difference, lower",,str
+/rows[96]/path,/per_unit[14]/model,,str
+/rows[96]/value,GRU,,str
+/rows[97]/path,/per_unit[14]/q,,str
+/rows[97]/value,eq,,str
+/rows[98]/path,/per_unit[14]/r,,str
+/rows[98]/value/hex,-inf,,str
+/rows[98]/value/value,-inf,,str
+/rows[99]/path,/per_unit[14]/seed,,str
+/rows[99]/value,2,,int
+/rows[100]/path,/per_unit[15]/N,,str
+/rows[100]/value,8,,int
+/rows[101]/path,/per_unit[15]/category,,str
+/rows[101]/value,"clear difference, lower",,str
+/rows[102]/path,/per_unit[15]/model,,str
+/rows[102]/value,GRU,,str
+/rows[103]/path,/per_unit[15]/q,,str
+/rows[103]/value,w,,str
+/rows[104]/path,/per_unit[15]/r,,str
+/rows[104]/value/hex,-inf,,str
+/rows[104]/value/value,-inf,,str
+/rows[105]/path,/per_unit[15]/seed,,str
+/rows[105]/value,2,,int
+/rows[106]/path,/per_unit[16]/N,,str
+/rows[106]/value,8,,int
+/rows[107]/path,/per_unit[16]/category,,str
+/rows[107]/value,consistent,,str
+/rows[108]/path,/per_unit[16]/model,,str
+/rows[108]/value,GRU,,str
+/rows[109]/path,/per_unit[16]/q,,str
+/rows[109]/value,eq,,str
+/rows[110]/path,/per_unit[16]/r,,str
+/rows[110]/value,-0.7021019246910791,-0x1.6779e74a03808p-1,float_hex
+/rows[111]/path,/per_unit[16]/seed,,str
+/rows[111]/value,3,,int
+/rows[112]/path,/per_unit[17]/N,,str
+/rows[112]/value,8,,int
+/rows[113]/path,/per_unit[17]/category,,str
+/rows[113]/value,consistent,,str
+/rows[114]/path,/per_unit[17]/model,,str
+/rows[114]/value,GRU,,str
+/rows[115]/path,/per_unit[17]/q,,str
+/rows[115]/value,w,,str
+/rows[116]/path,/per_unit[17]/r,,str
+/rows[116]/value,-0.7021019246910791,-0x1.6779e74a03808p-1,float_hex
+/rows[117]/path,/per_unit[17]/seed,,str
+/rows[117]/value,3,,int
+/rows[118]/path,/per_unit[18]/N,,str
+/rows[118]/value,8,,int
+/rows[119]/path,/per_unit[18]/category,,str
+/rows[119]/value,consistent,,str
+/rows[120]/path,/per_unit[18]/model,,str
+/rows[120]/value,GRU,,str
+/rows[121]/path,/per_unit[18]/q,,str
+/rows[121]/value,eq,,str
+/rows[122]/path,/per_unit[18]/r,,str
+/rows[122]/value,0.7681042990332806,0x1.8944f77887a6dp-1,float_hex
+/rows[123]/path,/per_unit[18]/seed,,str
+/rows[123]/value,4,,int
+/rows[124]/path,/per_unit[19]/N,,str
+/rows[124]/value,8,,int
+/rows[125]/path,/per_unit[19]/category,,str
+/rows[125]/value,consistent,,str
+/rows[126]/path,/per_unit[19]/model,,str
+/rows[126]/value,GRU,,str
+/rows[127]/path,/per_unit[19]/q,,str
+/rows[127]/value,w,,str
+/rows[128]/path,/per_unit[19]/r,,str
+/rows[128]/value,0.7681042990332806,0x1.8944f77887a6dp-1,float_hex
+/rows[129]/path,/per_unit[19]/seed,,str
+/rows[129]/value,4,,int
+/rows[130]/path,/per_unit[20]/N,,str
+/rows[130]/value,16,,int
+/rows[131]/path,/per_unit[20]/category,,str
+/rows[131]/value,"clear difference, lower",,str
+/rows[132]/path,/per_unit[20]/model,,str
+/rows[132]/value,GRU,,str
+/rows[133]/path,/per_unit[20]/q,,str
+/rows[133]/value,eq,,str
+/rows[134]/path,/per_unit[20]/r,,str
+/rows[134]/value/hex,-inf,,str
+/rows[134]/value/value,-inf,,str
+/rows[135]/path,/per_unit[20]/seed,,str
+/rows[135]/value,0,,int
+/rows[136]/path,/per_unit[21]/N,,str
+/rows[136]/value,16,,int
+/rows[137]/path,/per_unit[21]/category,,str
+/rows[137]/value,"clear difference, lower",,str
+/rows[138]/path,/per_unit[21]/model,,str
+/rows[138]/value,GRU,,str
+/rows[139]/path,/per_unit[21]/q,,str
+/rows[139]/value,w,,str
+/rows[140]/path,/per_unit[21]/r,,str
+/rows[140]/value/hex,-inf,,str
+/rows[140]/value/value,-inf,,str
+/rows[141]/path,/per_unit[21]/seed,,str
+/rows[141]/value,0,,int
+/rows[142]/path,/per_unit[22]/N,,str
+/rows[142]/value,16,,int
+/rows[143]/path,/per_unit[22]/category,,str
+/rows[143]/value,"clear difference, lower",,str
+/rows[144]/path,/per_unit[22]/model,,str
+/rows[144]/value,GRU,,str
+/rows[145]/path,/per_unit[22]/q,,str
+/rows[145]/value,eq,,str
+/rows[146]/path,/per_unit[22]/r,,str
+/rows[146]/value,-2.8776512701058152,-0x1.7056e07732dc0p+1,float_hex
+/rows[147]/path,/per_unit[22]/seed,,str
+/rows[147]/value,1,,int
+/rows[148]/path,/per_unit[23]/N,,str
+/rows[148]/value,16,,int
+/rows[149]/path,/per_unit[23]/category,,str
+/rows[149]/value,"clear difference, lower",,str
+/rows[150]/path,/per_unit[23]/model,,str
+/rows[150]/value,GRU,,str
+/rows[151]/path,/per_unit[23]/q,,str
+/rows[151]/value,w,,str
+/rows[152]/path,/per_unit[23]/r,,str
+/rows[152]/value,-2.8776512701058152,-0x1.7056e07732dc0p+1,float_hex
+/rows[153]/path,/per_unit[23]/seed,,str
+/rows[153]/value,1,,int
+/rows[154]/path,/per_unit[24]/N,,str
+/rows[154]/value,16,,int
+/rows[155]/path,/per_unit[24]/category,,str
+/rows[155]/value,consistent,,str
+/rows[156]/path,/per_unit[24]/model,,str
+/rows[156]/value,GRU,,str
+/rows[157]/path,/per_unit[24]/q,,str
+/rows[157]/value,eq,,str
+/rows[158]/path,/per_unit[24]/r,,str
+/rows[158]/value,-0.656547899353383,-0x1.50270bd7f5e73p-1,float_hex
+/rows[159]/path,/per_unit[24]/seed,,str
+/rows[159]/value,2,,int
+/rows[160]/path,/per_unit[25]/N,,str
+/rows[160]/value,16,,int
+/rows[161]/path,/per_unit[25]/category,,str
+/rows[161]/value,consistent,,str
+/rows[162]/path,/per_unit[25]/model,,str
+/rows[162]/value,GRU,,str
+/rows[163]/path,/per_unit[25]/q,,str
+/rows[163]/value,w,,str
+/rows[164]/path,/per_unit[25]/r,,str
+/rows[164]/value,-0.656547899353383,-0x1.50270bd7f5e73p-1,float_hex
+/rows[165]/path,/per_unit[25]/seed,,str
+/rows[165]/value,2,,int
+/rows[166]/path,/per_unit[26]/N,,str
+/rows[166]/value,16,,int
+/rows[167]/path,/per_unit[26]/category,,str
+/rows[167]/value,"clear difference, lower",,str
+/rows[168]/path,/per_unit[26]/model,,str
+/rows[168]/value,GRU,,str
+/rows[169]/path,/per_unit[26]/q,,str
+/rows[169]/value,eq,,str
+/rows[170]/path,/per_unit[26]/r,,str
+/rows[170]/value/hex,-inf,,str
+/rows[170]/value/value,-inf,,str
+/rows[171]/path,/per_unit[26]/seed,,str
+/rows[171]/value,3,,int
+/rows[172]/path,/per_unit[27]/N,,str
+/rows[172]/value,16,,int
+/rows[173]/path,/per_unit[27]/category,,str
+/rows[173]/value,"clear difference, lower",,str
+/rows[174]/path,/per_unit[27]/model,,str
+/rows[174]/value,GRU,,str
+/rows[175]/path,/per_unit[27]/q,,str
+/rows[175]/value,w,,str
+/rows[176]/path,/per_unit[27]/r,,str
+/rows[176]/value/hex,-inf,,str
+/rows[176]/value/value,-inf,,str
+/rows[177]/path,/per_unit[27]/seed,,str
+/rows[177]/value,3,,int
+/rows[178]/path,/per_unit[28]/N,,str
+/rows[178]/value,16,,int
+/rows[179]/path,/per_unit[28]/category,,str
+/rows[179]/value,consistent,,str
+/rows[180]/path,/per_unit[28]/model,,str
+/rows[180]/value,GRU,,str
+/rows[181]/path,/per_unit[28]/q,,str
+/rows[181]/value,eq,,str
+/rows[182]/path,/per_unit[28]/r,,str
+/rows[182]/value,0.02745850296016605,0x1.c1e14f0d818dfp-6,float_hex
+/rows[183]/path,/per_unit[28]/seed,,str
+/rows[183]/value,4,,int
+/rows[184]/path,/per_unit[29]/N,,str
+/rows[184]/value,16,,int
+/rows[185]/path,/per_unit[29]/category,,str
+/rows[185]/value,consistent,,str
+/rows[186]/path,/per_unit[29]/model,,str
+/rows[186]/value,GRU,,str
+/rows[187]/path,/per_unit[29]/q,,str
+/rows[187]/value,w,,str
+/rows[188]/path,/per_unit[29]/r,,str
+/rows[188]/value,0.02745850296016605,0x1.c1e14f0d818dfp-6,float_hex
+/rows[189]/path,/per_unit[29]/seed,,str
+/rows[189]/value,4,,int
+/rows[190]/path,/per_unit[30]/N,,str
+/rows[190]/value,32,,int
+/rows[191]/path,/per_unit[30]/category,,str
+/rows[191]/value,consistent,,str
+/rows[192]/path,/per_unit[30]/model,,str
+/rows[192]/value,GRU,,str
+/rows[193]/path,/per_unit[30]/q,,str
+/rows[193]/value,eq,,str
+/rows[194]/path,/per_unit[30]/r,,str
+/rows[194]/value,-0.21671583190642954,-0x1.bbd5829482259p-3,float_hex
+/rows[195]/path,/per_unit[30]/seed,,str
+/rows[195]/value,0,,int
+/rows[196]/path,/per_unit[31]/N,,str
+/rows[196]/value,32,,int
+/rows[197]/path,/per_unit[31]/category,,str
+/rows[197]/value,consistent,,str
+/rows[198]/path,/per_unit[31]/model,,str
+/rows[198]/value,GRU,,str
+/rows[199]/path,/per_unit[31]/q,,str
+/rows[199]/value,w,,str
+/rows[200]/path,/per_unit[31]/r,,str
+/rows[200]/value,-0.21671583190642954,-0x1.bbd5829482259p-3,float_hex
+/rows[201]/path,/per_unit[31]/seed,,str
+/rows[201]/value,0,,int
+/rows[202]/path,/per_unit[32]/N,,str
+/rows[202]/value,32,,int
+/rows[203]/path,/per_unit[32]/category,,str
+/rows[203]/value,undefined,,str
+/rows[204]/path,/per_unit[32]/model,,str
+/rows[204]/value,GRU,,str
+/rows[205]/path,/per_unit[32]/q,,str
+/rows[205]/value,eq,,str
+/rows[206]/path,/per_unit[32]/r,,str
+/rows[206]/value,undefined,,str
+/rows[207]/path,/per_unit[32]/seed,,str
+/rows[207]/value,1,,int
+/rows[208]/path,/per_unit[33]/N,,str
+/rows[208]/value,32,,int
+/rows[209]/path,/per_unit[33]/category,,str
+/rows[209]/value,undefined,,str
+/rows[210]/path,/per_unit[33]/model,,str
+/rows[210]/value,GRU,,str
+/rows[211]/path,/per_unit[33]/q,,str
+/rows[211]/value,w,,str
+/rows[212]/path,/per_unit[33]/r,,str
+/rows[212]/value,undefined,,str
+/rows[213]/path,/per_unit[33]/seed,,str
+/rows[213]/value,1,,int
+/rows[214]/path,/per_unit[34]/N,,str
+/rows[214]/value,32,,int
+/rows[215]/path,/per_unit[34]/category,,str
+/rows[215]/value,"clear difference, lower",,str
+/rows[216]/path,/per_unit[34]/model,,str
+/rows[216]/value,GRU,,str
+/rows[217]/path,/per_unit[34]/q,,str
+/rows[217]/value,eq,,str
+/rows[218]/path,/per_unit[34]/r,,str
+/rows[218]/value/hex,-inf,,str
+/rows[218]/value/value,-inf,,str
+/rows[219]/path,/per_unit[34]/seed,,str
+/rows[219]/value,2,,int
+/rows[220]/path,/per_unit[35]/N,,str
+/rows[220]/value,32,,int
+/rows[221]/path,/per_unit[35]/category,,str
+/rows[221]/value,"clear difference, lower",,str
+/rows[222]/path,/per_unit[35]/model,,str
+/rows[222]/value,GRU,,str
+/rows[223]/path,/per_unit[35]/q,,str
+/rows[223]/value,w,,str
+/rows[224]/path,/per_unit[35]/r,,str
+/rows[224]/value/hex,-inf,,str
+/rows[224]/value/value,-inf,,str
+/rows[225]/path,/per_unit[35]/seed,,str
+/rows[225]/value,2,,int
+/rows[226]/path,/per_unit[36]/N,,str
+/rows[226]/value,32,,int
+/rows[227]/path,/per_unit[36]/category,,str
+/rows[227]/value,"partial difference, lower",,str
+/rows[228]/path,/per_unit[36]/model,,str
+/rows[228]/value,GRU,,str
+/rows[229]/path,/per_unit[36]/q,,str
+/rows[229]/value,eq,,str
+/rows[230]/path,/per_unit[36]/r,,str
+/rows[230]/value,-1.3226475264949245,-0x1.5299073e6e55ap+0,float_hex
+/rows[231]/path,/per_unit[36]/seed,,str
+/rows[231]/value,3,,int
+/rows[232]/path,/per_unit[37]/N,,str
+/rows[232]/value,32,,int
+/rows[233]/path,/per_unit[37]/category,,str
+/rows[233]/value,"partial difference, lower",,str
+/rows[234]/path,/per_unit[37]/model,,str
+/rows[234]/value,GRU,,str
+/rows[235]/path,/per_unit[37]/q,,str
+/rows[235]/value,w,,str
+/rows[236]/path,/per_unit[37]/r,,str
+/rows[236]/value,-1.3226475264949245,-0x1.5299073e6e55ap+0,float_hex
+/rows[237]/path,/per_unit[37]/seed,,str
+/rows[237]/value,3,,int
+/rows[238]/path,/per_unit[38]/N,,str
+/rows[238]/value,32,,int
+/rows[239]/path,/per_unit[38]/category,,str
+/rows[239]/value,"clear difference, lower",,str
+/rows[240]/path,/per_unit[38]/model,,str
+/rows[240]/value,GRU,,str
+/rows[241]/path,/per_unit[38]/q,,str
+/rows[241]/value,eq,,str
+/rows[242]/path,/per_unit[38]/r,,str
+/rows[242]/value/hex,-inf,,str
+/rows[242]/value/value,-inf,,str
+/rows[243]/path,/per_unit[38]/seed,,str
+/rows[243]/value,4,,int
+/rows[244]/path,/per_unit[39]/N,,str
+/rows[244]/value,32,,int
+/rows[245]/path,/per_unit[39]/category,,str
+/rows[245]/value,"clear difference, lower",,str
+/rows[246]/path,/per_unit[39]/model,,str
+/rows[246]/value,GRU,,str
+/rows[247]/path,/per_unit[39]/q,,str
+/rows[247]/value,w,,str
+/rows[248]/path,/per_unit[39]/r,,str
+/rows[248]/value/hex,-inf,,str
+/rows[248]/value/value,-inf,,str
+/rows[249]/path,/per_unit[39]/seed,,str
+/rows[249]/value,4,,int
+/rows[250]/path,/per_unit[40]/N,,str
+/rows[250]/value,64,,int
+/rows[251]/path,/per_unit[40]/category,,str
+/rows[251]/value,consistent,,str
+/rows[252]/path,/per_unit[40]/model,,str
+/rows[252]/value,GRU,,str
+/rows[253]/path,/per_unit[40]/q,,str
+/rows[253]/value,eq,,str
+/rows[254]/path,/per_unit[40]/r,,str
+/rows[254]/value,-0.9462883322259077,-0x1.e47fe77efe49cp-1,float_hex
+/rows[255]/path,/per_unit[40]/seed,,str
+/rows[255]/value,0,,int
+/rows[256]/path,/per_unit[41]/N,,str
+/rows[256]/value,64,,int
+/rows[257]/path,/per_unit[41]/category,,str
+/rows[257]/value,consistent,,str
+/rows[258]/path,/per_unit[41]/model,,str
+/rows[258]/value,GRU,,str
+/rows[259]/path,/per_unit[41]/q,,str
+/rows[259]/value,w,,str
+/rows[260]/path,/per_unit[41]/r,,str
+/rows[260]/value,-0.9462883322259077,-0x1.e47fe77efe49cp-1,float_hex
+/rows[261]/path,/per_unit[41]/seed,,str
+/rows[261]/value,0,,int
+/rows[262]/path,/per_unit[42]/N,,str
+/rows[262]/value,64,,int
+/rows[263]/path,/per_unit[42]/category,,str
+/rows[263]/value,"clear difference, lower",,str
+/rows[264]/path,/per_unit[42]/model,,str
+/rows[264]/value,GRU,,str
+/rows[265]/path,/per_unit[42]/q,,str
+/rows[265]/value,eq,,str
+/rows[266]/path,/per_unit[42]/r,,str
+/rows[266]/value/hex,-inf,,str
+/rows[266]/value/value,-inf,,str
+/rows[267]/path,/per_unit[42]/seed,,str
+/rows[267]/value,1,,int
+/rows[268]/path,/per_unit[43]/N,,str
+/rows[268]/value,64,,int
+/rows[269]/path,/per_unit[43]/category,,str
+/rows[269]/value,"clear difference, lower",,str
+/rows[270]/path,/per_unit[43]/model,,str
+/rows[270]/value,GRU,,str
+/rows[271]/path,/per_unit[43]/q,,str
+/rows[271]/value,w,,str
+/rows[272]/path,/per_unit[43]/r,,str
+/rows[272]/value/hex,-inf,,str
+/rows[272]/value/value,-inf,,str
+/rows[273]/path,/per_unit[43]/seed,,str
+/rows[273]/value,1,,int
+/rows[274]/path,/per_unit[44]/N,,str
+/rows[274]/value,64,,int
+/rows[275]/path,/per_unit[44]/category,,str
+/rows[275]/value,"clear difference, lower",,str
+/rows[276]/path,/per_unit[44]/model,,str
+/rows[276]/value,GRU,,str
+/rows[277]/path,/per_unit[44]/q,,str
+/rows[277]/value,eq,,str
+/rows[278]/path,/per_unit[44]/r,,str
+/rows[278]/value/hex,-inf,,str
+/rows[278]/value/value,-inf,,str
+/rows[279]/path,/per_unit[44]/seed,,str
+/rows[279]/value,2,,int
+/rows[280]/path,/per_unit[45]/N,,str
+/rows[280]/value,64,,int
+/rows[281]/path,/per_unit[45]/category,,str
+/rows[281]/value,"clear difference, lower",,str
+/rows[282]/path,/per_unit[45]/model,,str
+/rows[282]/value,GRU,,str
+/rows[283]/path,/per_unit[45]/q,,str
+/rows[283]/value,w,,str
+/rows[284]/path,/per_unit[45]/r,,str
+/rows[284]/value/hex,-inf,,str
+/rows[284]/value/value,-inf,,str
+/rows[285]/path,/per_unit[45]/seed,,str
+/rows[285]/value,2,,int
+/rows[286]/path,/per_unit[46]/N,,str
+/rows[286]/value,64,,int
+/rows[287]/path,/per_unit[46]/category,,str
+/rows[287]/value,"clear difference, lower",,str
+/rows[288]/path,/per_unit[46]/model,,str
+/rows[288]/value,GRU,,str
+/rows[289]/path,/per_unit[46]/q,,str
+/rows[289]/value,eq,,str
+/rows[290]/path,/per_unit[46]/r,,str
+/rows[290]/value/hex,-inf,,str
+/rows[290]/value/value,-inf,,str
+/rows[291]/path,/per_unit[46]/seed,,str
+/rows[291]/value,3,,int
+/rows[292]/path,/per_unit[47]/N,,str
+/rows[292]/value,64,,int
+/rows[293]/path,/per_unit[47]/category,,str
+/rows[293]/value,"clear difference, lower",,str
+/rows[294]/path,/per_unit[47]/model,,str
+/rows[294]/value,GRU,,str
+/rows[295]/path,/per_unit[47]/q,,str
+/rows[295]/value,w,,str
+/rows[296]/path,/per_unit[47]/r,,str
+/rows[296]/value/hex,-inf,,str
+/rows[296]/value/value,-inf,,str
+/rows[297]/path,/per_unit[47]/seed,,str
+/rows[297]/value,3,,int
+/rows[298]/path,/per_unit[48]/N,,str
+/rows[298]/value,64,,int
+/rows[299]/path,/per_unit[48]/category,,str
+/rows[299]/value,"clear difference, lower",,str
+/rows[300]/path,/per_unit[48]/model,,str
+/rows[300]/value,GRU,,str
+/rows[301]/path,/per_unit[48]/q,,str
+/rows[301]/value,eq,,str
+/rows[302]/path,/per_unit[48]/r,,str
+/rows[302]/value/hex,-inf,,str
+/rows[302]/value/value,-inf,,str
+/rows[303]/path,/per_unit[48]/seed,,str
+/rows[303]/value,4,,int
+/rows[304]/path,/per_unit[49]/N,,str
+/rows[304]/value,64,,int
+/rows[305]/path,/per_unit[49]/category,,str
+/rows[305]/value,"clear difference, lower",,str
+/rows[306]/path,/per_unit[49]/model,,str
+/rows[306]/value,GRU,,str
+/rows[307]/path,/per_unit[49]/q,,str
+/rows[307]/value,w,,str
+/rows[308]/path,/per_unit[49]/r,,str
+/rows[308]/value/hex,-inf,,str
+/rows[308]/value/value,-inf,,str
+/rows[309]/path,/per_unit[49]/seed,,str
+/rows[309]/value,4,,int
+/rows[310]/path,/per_unit[50]/N,,str
+/rows[310]/value,4,,int
+/rows[311]/path,/per_unit[50]/category,,str
+/rows[311]/value,consistent,,str
+/rows[312]/path,/per_unit[50]/model,,str
+/rows[312]/value,RNO,,str
+/rows[313]/path,/per_unit[50]/q,,str
+/rows[313]/value,eq,,str
+/rows[314]/path,/per_unit[50]/r,,str
+/rows[314]/value,0.14819044453180175,0x1.2f7e78c6c0154p-3,float_hex
+/rows[315]/path,/per_unit[50]/seed,,str
+/rows[315]/value,0,,int
+/rows[316]/path,/per_unit[51]/N,,str
+/rows[316]/value,4,,int
+/rows[317]/path,/per_unit[51]/category,,str
+/rows[317]/value,consistent,,str
+/rows[318]/path,/per_unit[51]/model,,str
+/rows[318]/value,RNO,,str
+/rows[319]/path,/per_unit[51]/q,,str
+/rows[319]/value,w,,str
+/rows[320]/path,/per_unit[51]/r,,str
+/rows[320]/value,0.14819044453180175,0x1.2f7e78c6c0154p-3,float_hex
+/rows[321]/path,/per_unit[51]/seed,,str
+/rows[321]/value,0,,int
+/rows[322]/path,/per_unit[52]/N,,str
+/rows[322]/value,4,,int
+/rows[323]/path,/per_unit[52]/category,,str
+/rows[323]/value,consistent,,str
+/rows[324]/path,/per_unit[52]/model,,str
+/rows[324]/value,RNO,,str
+/rows[325]/path,/per_unit[52]/q,,str
+/rows[325]/value,eq,,str
+/rows[326]/path,/per_unit[52]/r,,str
+/rows[326]/value,-0.427511178236544,-0x1.b5c57d84cd315p-2,float_hex
+/rows[327]/path,/per_unit[52]/seed,,str
+/rows[327]/value,1,,int
+/rows[328]/path,/per_unit[53]/N,,str
+/rows[328]/value,4,,int
+/rows[329]/path,/per_unit[53]/category,,str
+/rows[329]/value,consistent,,str
+/rows[330]/path,/per_unit[53]/model,,str
+/rows[330]/value,RNO,,str
+/rows[331]/path,/per_unit[53]/q,,str
+/rows[331]/value,w,,str
+/rows[332]/path,/per_unit[53]/r,,str
+/rows[332]/value,-0.427511178236544,-0x1.b5c57d84cd315p-2,float_hex
+/rows[333]/path,/per_unit[53]/seed,,str
+/rows[333]/value,1,,int
+/rows[334]/path,/per_unit[54]/N,,str
+/rows[334]/value,4,,int
+/rows[335]/path,/per_unit[54]/category,,str
+/rows[335]/value,"clear difference, lower",,str
+/rows[336]/path,/per_unit[54]/model,,str
+/rows[336]/value,RNO,,str
+/rows[337]/path,/per_unit[54]/q,,str
+/rows[337]/value,eq,,str
+/rows[338]/path,/per_unit[54]/r,,str
+/rows[338]/value/hex,-inf,,str
+/rows[338]/value/value,-inf,,str
+/rows[339]/path,/per_unit[54]/seed,,str
+/rows[339]/value,2,,int
+/rows[340]/path,/per_unit[55]/N,,str
+/rows[340]/value,4,,int
+/rows[341]/path,/per_unit[55]/category,,str
+/rows[341]/value,"clear difference, lower",,str
+/rows[342]/path,/per_unit[55]/model,,str
+/rows[342]/value,RNO,,str
+/rows[343]/path,/per_unit[55]/q,,str
+/rows[343]/value,w,,str
+/rows[344]/path,/per_unit[55]/r,,str
+/rows[344]/value/hex,-inf,,str
+/rows[344]/value/value,-inf,,str
+/rows[345]/path,/per_unit[55]/seed,,str
+/rows[345]/value,2,,int
+/rows[346]/path,/per_unit[56]/N,,str
+/rows[346]/value,4,,int
+/rows[347]/path,/per_unit[56]/category,,str
+/rows[347]/value,consistent,,str
+/rows[348]/path,/per_unit[56]/model,,str
+/rows[348]/value,RNO,,str
+/rows[349]/path,/per_unit[56]/q,,str
+/rows[349]/value,eq,,str
+/rows[350]/path,/per_unit[56]/r,,str
+/rows[350]/value,0.12112848856965369,0x1.f0246d105443cp-4,float_hex
+/rows[351]/path,/per_unit[56]/seed,,str
+/rows[351]/value,3,,int
+/rows[352]/path,/per_unit[57]/N,,str
+/rows[352]/value,4,,int
+/rows[353]/path,/per_unit[57]/category,,str
+/rows[353]/value,consistent,,str
+/rows[354]/path,/per_unit[57]/model,,str
+/rows[354]/value,RNO,,str
+/rows[355]/path,/per_unit[57]/q,,str
+/rows[355]/value,w,,str
+/rows[356]/path,/per_unit[57]/r,,str
+/rows[356]/value,0.12112848856965369,0x1.f0246d105443cp-4,float_hex
+/rows[357]/path,/per_unit[57]/seed,,str
+/rows[357]/value,3,,int
+/rows[358]/path,/per_unit[58]/N,,str
+/rows[358]/value,4,,int
+/rows[359]/path,/per_unit[58]/category,,str
+/rows[359]/value,"partial difference, lower",,str
+/rows[360]/path,/per_unit[58]/model,,str
+/rows[360]/value,RNO,,str
+/rows[361]/path,/per_unit[58]/q,,str
+/rows[361]/value,eq,,str
+/rows[362]/path,/per_unit[58]/r,,str
+/rows[362]/value,-0.6519291050017968,-0x1.4dc9a6d296272p-1,float_hex
+/rows[363]/path,/per_unit[58]/seed,,str
+/rows[363]/value,4,,int
+/rows[364]/path,/per_unit[59]/N,,str
+/rows[364]/value,4,,int
+/rows[365]/path,/per_unit[59]/category,,str
+/rows[365]/value,"partial difference, lower",,str
+/rows[366]/path,/per_unit[59]/model,,str
+/rows[366]/value,RNO,,str
+/rows[367]/path,/per_unit[59]/q,,str
+/rows[367]/value,w,,str
+/rows[368]/path,/per_unit[59]/r,,str
+/rows[368]/value,-0.6519291050017968,-0x1.4dc9a6d296272p-1,float_hex
+/rows[369]/path,/per_unit[59]/seed,,str
+/rows[369]/value,4,,int
+/rows[370]/path,/per_unit[60]/N,,str
+/rows[370]/value,8,,int
+/rows[371]/path,/per_unit[60]/category,,str
+/rows[371]/value,consistent,,str
+/rows[372]/path,/per_unit[60]/model,,str
+/rows[372]/value,RNO,,str
+/rows[373]/path,/per_unit[60]/q,,str
+/rows[373]/value,eq,,str
+/rows[374]/path,/per_unit[60]/r,,str
+/rows[374]/value,-0.061754681890995554,-0x1.f9e4f463183e3p-5,float_hex
+/rows[375]/path,/per_unit[60]/seed,,str
+/rows[375]/value,0,,int
+/rows[376]/path,/per_unit[61]/N,,str
+/rows[376]/value,8,,int
+/rows[377]/path,/per_unit[61]/category,,str
+/rows[377]/value,"partial difference, lower",,str
+/rows[378]/path,/per_unit[61]/model,,str
+/rows[378]/value,RNO,,str
+/rows[379]/path,/per_unit[61]/q,,str
+/rows[379]/value,w,,str
+/rows[380]/path,/per_unit[61]/r,,str
+/rows[380]/value,-0.8921907877166774,-0x1.c8cd3b1e123b3p-1,float_hex
+/rows[381]/path,/per_unit[61]/seed,,str
+/rows[381]/value,0,,int
+/rows[382]/path,/per_unit[62]/N,,str
+/rows[382]/value,8,,int
+/rows[383]/path,/per_unit[62]/category,,str
+/rows[383]/value,"clear difference, lower",,str
+/rows[384]/path,/per_unit[62]/model,,str
+/rows[384]/value,RNO,,str
+/rows[385]/path,/per_unit[62]/q,,str
+/rows[385]/value,eq,,str
+/rows[386]/path,/per_unit[62]/r,,str
+/rows[386]/value,-1.6186121066868142,-0x1.9e5d5cef2128ep+0,float_hex
+/rows[387]/path,/per_unit[62]/seed,,str
+/rows[387]/value,1,,int
+/rows[388]/path,/per_unit[63]/N,,str
+/rows[388]/value,8,,int
+/rows[389]/path,/per_unit[63]/category,,str
+/rows[389]/value,"clear difference, lower",,str
+/rows[390]/path,/per_unit[63]/model,,str
+/rows[390]/value,RNO,,str
+/rows[391]/path,/per_unit[63]/q,,str
+/rows[391]/value,w,,str
+/rows[392]/path,/per_unit[63]/r,,str
+/rows[392]/value,-1.6186121066868142,-0x1.9e5d5cef2128ep+0,float_hex
+/rows[393]/path,/per_unit[63]/seed,,str
+/rows[393]/value,1,,int
+/rows[394]/path,/per_unit[64]/N,,str
+/rows[394]/value,8,,int
+/rows[395]/path,/per_unit[64]/category,,str
+/rows[395]/value,"clear difference, lower",,str
+/rows[396]/path,/per_unit[64]/model,,str
+/rows[396]/value,RNO,,str
+/rows[397]/path,/per_unit[64]/q,,str
+/rows[397]/value,eq,,str
+/rows[398]/path,/per_unit[64]/r,,str
+/rows[398]/value,-3.3845126942866375,-0x1.b137b6436dd17p+1,float_hex
+/rows[399]/path,/per_unit[64]/seed,,str
+/rows[399]/value,2,,int
+/rows[400]/path,/per_unit[65]/N,,str
+/rows[400]/value,8,,int
+/rows[401]/path,/per_unit[65]/category,,str
+/rows[401]/value,"clear difference, lower",,str
+/rows[402]/path,/per_unit[65]/model,,str
+/rows[402]/value,RNO,,str
+/rows[403]/path,/per_unit[65]/q,,str
+/rows[403]/value,w,,str
+/rows[404]/path,/per_unit[65]/r,,str
+/rows[404]/value,-3.3845126942866375,-0x1.b137b6436dd17p+1,float_hex
+/rows[405]/path,/per_unit[65]/seed,,str
+/rows[405]/value,2,,int
+/rows[406]/path,/per_unit[66]/N,,str
+/rows[406]/value,8,,int
+/rows[407]/path,/per_unit[66]/category,,str
+/rows[407]/value,consistent,,str
+/rows[408]/path,/per_unit[66]/model,,str
+/rows[408]/value,RNO,,str
+/rows[409]/path,/per_unit[66]/q,,str
+/rows[409]/value,eq,,str
+/rows[410]/path,/per_unit[66]/r,,str
+/rows[410]/value,-0.20508599700261504,-0x1.a404208ff345ep-3,float_hex
+/rows[411]/path,/per_unit[66]/seed,,str
+/rows[411]/value,3,,int
+/rows[412]/path,/per_unit[67]/N,,str
+/rows[412]/value,8,,int
+/rows[413]/path,/per_unit[67]/category,,str
+/rows[413]/value,consistent,,str
+/rows[414]/path,/per_unit[67]/model,,str
+/rows[414]/value,RNO,,str
+/rows[415]/path,/per_unit[67]/q,,str
+/rows[415]/value,w,,str
+/rows[416]/path,/per_unit[67]/r,,str
+/rows[416]/value,-0.20508599700261504,-0x1.a404208ff345ep-3,float_hex
+/rows[417]/path,/per_unit[67]/seed,,str
+/rows[417]/value,3,,int
+/rows[418]/path,/per_unit[68]/N,,str
+/rows[418]/value,8,,int
+/rows[419]/path,/per_unit[68]/category,,str
+/rows[419]/value,"clear difference, lower",,str
+/rows[420]/path,/per_unit[68]/model,,str
+/rows[420]/value,RNO,,str
+/rows[421]/path,/per_unit[68]/q,,str
+/rows[421]/value,eq,,str
+/rows[422]/path,/per_unit[68]/r,,str
+/rows[422]/value/hex,-inf,,str
+/rows[422]/value/value,-inf,,str
+/rows[423]/path,/per_unit[68]/seed,,str
+/rows[423]/value,4,,int
+/rows[424]/path,/per_unit[69]/N,,str
+/rows[424]/value,8,,int
+/rows[425]/path,/per_unit[69]/category,,str
+/rows[425]/value,"clear difference, lower",,str
+/rows[426]/path,/per_unit[69]/model,,str
+/rows[426]/value,RNO,,str
+/rows[427]/path,/per_unit[69]/q,,str
+/rows[427]/value,w,,str
+/rows[428]/path,/per_unit[69]/r,,str
+/rows[428]/value/hex,-inf,,str
+/rows[428]/value/value,-inf,,str
+/rows[429]/path,/per_unit[69]/seed,,str
+/rows[429]/value,4,,int
+/rows[430]/path,/per_unit[70]/N,,str
+/rows[430]/value,16,,int
+/rows[431]/path,/per_unit[70]/category,,str
+/rows[431]/value,"clear difference, lower",,str
+/rows[432]/path,/per_unit[70]/model,,str
+/rows[432]/value,RNO,,str
+/rows[433]/path,/per_unit[70]/q,,str
+/rows[433]/value,eq,,str
+/rows[434]/path,/per_unit[70]/r,,str
+/rows[434]/value/hex,-inf,,str
+/rows[434]/value/value,-inf,,str
+/rows[435]/path,/per_unit[70]/seed,,str
+/rows[435]/value,0,,int
+/rows[436]/path,/per_unit[71]/N,,str
+/rows[436]/value,16,,int
+/rows[437]/path,/per_unit[71]/category,,str
+/rows[437]/value,"clear difference, lower",,str
+/rows[438]/path,/per_unit[71]/model,,str
+/rows[438]/value,RNO,,str
+/rows[439]/path,/per_unit[71]/q,,str
+/rows[439]/value,w,,str
+/rows[440]/path,/per_unit[71]/r,,str
+/rows[440]/value/hex,-inf,,str
+/rows[440]/value/value,-inf,,str
+/rows[441]/path,/per_unit[71]/seed,,str
+/rows[441]/value,0,,int
+/rows[442]/path,/per_unit[72]/N,,str
+/rows[442]/value,16,,int
+/rows[443]/path,/per_unit[72]/category,,str
+/rows[443]/value,"partial difference, lower",,str
+/rows[444]/path,/per_unit[72]/model,,str
+/rows[444]/value,RNO,,str
+/rows[445]/path,/per_unit[72]/q,,str
+/rows[445]/value,eq,,str
+/rows[446]/path,/per_unit[72]/r,,str
+/rows[446]/value,-0.5093603982045102,-0x1.04cae2d854f1fp-1,float_hex
+/rows[447]/path,/per_unit[72]/seed,,str
+/rows[447]/value,1,,int
+/rows[448]/path,/per_unit[73]/N,,str
+/rows[448]/value,16,,int
+/rows[449]/path,/per_unit[73]/category,,str
+/rows[449]/value,"partial difference, lower",,str
+/rows[450]/path,/per_unit[73]/model,,str
+/rows[450]/value,RNO,,str
+/rows[451]/path,/per_unit[73]/q,,str
+/rows[451]/value,w,,str
+/rows[452]/path,/per_unit[73]/r,,str
+/rows[452]/value,-0.5093603982045102,-0x1.04cae2d854f1fp-1,float_hex
+/rows[453]/path,/per_unit[73]/seed,,str
+/rows[453]/value,1,,int
+/rows[454]/path,/per_unit[74]/N,,str
+/rows[454]/value,16,,int
+/rows[455]/path,/per_unit[74]/category,,str
+/rows[455]/value,undefined,,str
+/rows[456]/path,/per_unit[74]/model,,str
+/rows[456]/value,RNO,,str
+/rows[457]/path,/per_unit[74]/q,,str
+/rows[457]/value,eq,,str
+/rows[458]/path,/per_unit[74]/r,,str
+/rows[458]/value,undefined,,str
+/rows[459]/path,/per_unit[74]/seed,,str
+/rows[459]/value,2,,int
+/rows[460]/path,/per_unit[75]/N,,str
+/rows[460]/value,16,,int
+/rows[461]/path,/per_unit[75]/category,,str
+/rows[461]/value,undefined,,str
+/rows[462]/path,/per_unit[75]/model,,str
+/rows[462]/value,RNO,,str
+/rows[463]/path,/per_unit[75]/q,,str
+/rows[463]/value,w,,str
+/rows[464]/path,/per_unit[75]/r,,str
+/rows[464]/value,undefined,,str
+/rows[465]/path,/per_unit[75]/seed,,str
+/rows[465]/value,2,,int
+/rows[466]/path,/per_unit[76]/N,,str
+/rows[466]/value,16,,int
+/rows[467]/path,/per_unit[76]/category,,str
+/rows[467]/value,consistent,,str
+/rows[468]/path,/per_unit[76]/model,,str
+/rows[468]/value,RNO,,str
+/rows[469]/path,/per_unit[76]/q,,str
+/rows[469]/value,eq,,str
+/rows[470]/path,/per_unit[76]/r,,str
+/rows[470]/value,-0.028651884011467912,-0x1.d56eb63313164p-6,float_hex
+/rows[471]/path,/per_unit[76]/seed,,str
+/rows[471]/value,3,,int
+/rows[472]/path,/per_unit[77]/N,,str
+/rows[472]/value,16,,int
+/rows[473]/path,/per_unit[77]/category,,str
+/rows[473]/value,consistent,,str
+/rows[474]/path,/per_unit[77]/model,,str
+/rows[474]/value,RNO,,str
+/rows[475]/path,/per_unit[77]/q,,str
+/rows[475]/value,w,,str
+/rows[476]/path,/per_unit[77]/r,,str
+/rows[476]/value,-0.028651884011467912,-0x1.d56eb63313164p-6,float_hex
+/rows[477]/path,/per_unit[77]/seed,,str
+/rows[477]/value,3,,int
+/rows[478]/path,/per_unit[78]/N,,str
+/rows[478]/value,16,,int
+/rows[479]/path,/per_unit[78]/category,,str
+/rows[479]/value,consistent,,str
+/rows[480]/path,/per_unit[78]/model,,str
+/rows[480]/value,RNO,,str
+/rows[481]/path,/per_unit[78]/q,,str
+/rows[481]/value,eq,,str
+/rows[482]/path,/per_unit[78]/r,,str
+/rows[482]/value,-0.1700144849086764,-0x1.5c308de43b7efp-3,float_hex
+/rows[483]/path,/per_unit[78]/seed,,str
+/rows[483]/value,4,,int
+/rows[484]/path,/per_unit[79]/N,,str
+/rows[484]/value,16,,int
+/rows[485]/path,/per_unit[79]/category,,str
+/rows[485]/value,consistent,,str
+/rows[486]/path,/per_unit[79]/model,,str
+/rows[486]/value,RNO,,str
+/rows[487]/path,/per_unit[79]/q,,str
+/rows[487]/value,w,,str
+/rows[488]/path,/per_unit[79]/r,,str
+/rows[488]/value,-0.1700144849086764,-0x1.5c308de43b7efp-3,float_hex
+/rows[489]/path,/per_unit[79]/seed,,str
+/rows[489]/value,4,,int
+/rows[490]/path,/per_unit[80]/N,,str
+/rows[490]/value,32,,int
+/rows[491]/path,/per_unit[80]/category,,str
+/rows[491]/value,consistent,,str
+/rows[492]/path,/per_unit[80]/model,,str
+/rows[492]/value,RNO,,str
+/rows[493]/path,/per_unit[80]/q,,str
+/rows[493]/value,eq,,str
+/rows[494]/path,/per_unit[80]/r,,str
+/rows[494]/value,-0.24355618726320521,-0x1.f2cd96184576ep-3,float_hex
+/rows[495]/path,/per_unit[80]/seed,,str
+/rows[495]/value,0,,int
+/rows[496]/path,/per_unit[81]/N,,str
+/rows[496]/value,32,,int
+/rows[497]/path,/per_unit[81]/category,,str
+/rows[497]/value,consistent,,str
+/rows[498]/path,/per_unit[81]/model,,str
+/rows[498]/value,RNO,,str
+/rows[499]/path,/per_unit[81]/q,,str
+/rows[499]/value,w,,str
+/rows[500]/path,/per_unit[81]/r,,str
+/rows[500]/value,-0.24355618726320521,-0x1.f2cd96184576ep-3,float_hex
+/rows[501]/path,/per_unit[81]/seed,,str
+/rows[501]/value,0,,int
+/rows[502]/path,/per_unit[82]/N,,str
+/rows[502]/value,32,,int
+/rows[503]/path,/per_unit[82]/category,,str
+/rows[503]/value,"clear difference, lower",,str
+/rows[504]/path,/per_unit[82]/model,,str
+/rows[504]/value,RNO,,str
+/rows[505]/path,/per_unit[82]/q,,str
+/rows[505]/value,eq,,str
+/rows[506]/path,/per_unit[82]/r,,str
+/rows[506]/value/hex,-inf,,str
+/rows[506]/value/value,-inf,,str
+/rows[507]/path,/per_unit[82]/seed,,str
+/rows[507]/value,1,,int
+/rows[508]/path,/per_unit[83]/N,,str
+/rows[508]/value,32,,int
+/rows[509]/path,/per_unit[83]/category,,str
+/rows[509]/value,"clear difference, lower",,str
+/rows[510]/path,/per_unit[83]/model,,str
+/rows[510]/value,RNO,,str
+/rows[511]/path,/per_unit[83]/q,,str
+/rows[511]/value,w,,str
+/rows[512]/path,/per_unit[83]/r,,str
+/rows[512]/value/hex,-inf,,str
+/rows[512]/value/value,-inf,,str
+/rows[513]/path,/per_unit[83]/seed,,str
+/rows[513]/value,1,,int
+/rows[514]/path,/per_unit[84]/N,,str
+/rows[514]/value,32,,int
+/rows[515]/path,/per_unit[84]/category,,str
+/rows[515]/value,"partial difference, lower",,str
+/rows[516]/path,/per_unit[84]/model,,str
+/rows[516]/value,RNO,,str
+/rows[517]/path,/per_unit[84]/q,,str
+/rows[517]/value,eq,,str
+/rows[518]/path,/per_unit[84]/r,,str
+/rows[518]/value,-0.7435986393400547,-0x1.7cb8f5faa19acp-1,float_hex
+/rows[519]/path,/per_unit[84]/seed,,str
+/rows[519]/value,2,,int
+/rows[520]/path,/per_unit[85]/N,,str
+/rows[520]/value,32,,int
+/rows[521]/path,/per_unit[85]/category,,str
+/rows[521]/value,"partial difference, lower",,str
+/rows[522]/path,/per_unit[85]/model,,str
+/rows[522]/value,RNO,,str
+/rows[523]/path,/per_unit[85]/q,,str
+/rows[523]/value,w,,str
+/rows[524]/path,/per_unit[85]/r,,str
+/rows[524]/value,-0.7435986393400547,-0x1.7cb8f5faa19acp-1,float_hex
+/rows[525]/path,/per_unit[85]/seed,,str
+/rows[525]/value,2,,int
+/rows[526]/path,/per_unit[86]/N,,str
+/rows[526]/value,32,,int
+/rows[527]/path,/per_unit[86]/category,,str
+/rows[527]/value,"clear difference, lower",,str
+/rows[528]/path,/per_unit[86]/model,,str
+/rows[528]/value,RNO,,str
+/rows[529]/path,/per_unit[86]/q,,str
+/rows[529]/value,eq,,str
+/rows[530]/path,/per_unit[86]/r,,str
+/rows[530]/value,-1.0242998404722257,-0x1.063883ac20506p+0,float_hex
+/rows[531]/path,/per_unit[86]/seed,,str
+/rows[531]/value,3,,int
+/rows[532]/path,/per_unit[87]/N,,str
+/rows[532]/value,32,,int
+/rows[533]/path,/per_unit[87]/category,,str
+/rows[533]/value,"clear difference, lower",,str
+/rows[534]/path,/per_unit[87]/model,,str
+/rows[534]/value,RNO,,str
+/rows[535]/path,/per_unit[87]/q,,str
+/rows[535]/value,w,,str
+/rows[536]/path,/per_unit[87]/r,,str
+/rows[536]/value,-1.0242998404722257,-0x1.063883ac20506p+0,float_hex
+/rows[537]/path,/per_unit[87]/seed,,str
+/rows[537]/value,3,,int
+/rows[538]/path,/per_unit[88]/N,,str
+/rows[538]/value,32,,int
+/rows[539]/path,/per_unit[88]/category,,str
+/rows[539]/value,"partial difference, lower",,str
+/rows[540]/path,/per_unit[88]/model,,str
+/rows[540]/value,RNO,,str
+/rows[541]/path,/per_unit[88]/q,,str
+/rows[541]/value,eq,,str
+/rows[542]/path,/per_unit[88]/r,,str
+/rows[542]/value,-0.8486852251121345,-0x1.b286deace8f7dp-1,float_hex
+/rows[543]/path,/per_unit[88]/seed,,str
+/rows[543]/value,4,,int
+/rows[544]/path,/per_unit[89]/N,,str
+/rows[544]/value,32,,int
+/rows[545]/path,/per_unit[89]/category,,str
+/rows[545]/value,"partial difference, lower",,str
+/rows[546]/path,/per_unit[89]/model,,str
+/rows[546]/value,RNO,,str
+/rows[547]/path,/per_unit[89]/q,,str
+/rows[547]/value,w,,str
+/rows[548]/path,/per_unit[89]/r,,str
+/rows[548]/value,-0.8486852251121345,-0x1.b286deace8f7dp-1,float_hex
+/rows[549]/path,/per_unit[89]/seed,,str
+/rows[549]/value,4,,int
+/rows[550]/path,/per_unit[90]/N,,str
+/rows[550]/value,64,,int
+/rows[551]/path,/per_unit[90]/category,,str
+/rows[551]/value,consistent,,str
+/rows[552]/path,/per_unit[90]/model,,str
+/rows[552]/value,RNO,,str
+/rows[553]/path,/per_unit[90]/q,,str
+/rows[553]/value,eq,,str
+/rows[554]/path,/per_unit[90]/r,,str
+/rows[554]/value,-0.11577289756280483,-0x1.da34ae8cb9fa7p-4,float_hex
+/rows[555]/path,/per_unit[90]/seed,,str
+/rows[555]/value,0,,int
+/rows[556]/path,/per_unit[91]/N,,str
+/rows[556]/value,64,,int
+/rows[557]/path,/per_unit[91]/category,,str
+/rows[557]/value,consistent,,str
+/rows[558]/path,/per_unit[91]/model,,str
+/rows[558]/value,RNO,,str
+/rows[559]/path,/per_unit[91]/q,,str
+/rows[559]/value,w,,str
+/rows[560]/path,/per_unit[91]/r,,str
+/rows[560]/value,-0.11577289756280483,-0x1.da34ae8cb9fa7p-4,float_hex
+/rows[561]/path,/per_unit[91]/seed,,str
+/rows[561]/value,0,,int
+/rows[562]/path,/per_unit[92]/N,,str
+/rows[562]/value,64,,int
+/rows[563]/path,/per_unit[92]/category,,str
+/rows[563]/value,consistent,,str
+/rows[564]/path,/per_unit[92]/model,,str
+/rows[564]/value,RNO,,str
+/rows[565]/path,/per_unit[92]/q,,str
+/rows[565]/value,eq,,str
+/rows[566]/path,/per_unit[92]/r,,str
+/rows[566]/value,-0.42768266779683073,-0x1.b5f271fd0380ap-2,float_hex
+/rows[567]/path,/per_unit[92]/seed,,str
+/rows[567]/value,1,,int
+/rows[568]/path,/per_unit[93]/N,,str
+/rows[568]/value,64,,int
+/rows[569]/path,/per_unit[93]/category,,str
+/rows[569]/value,consistent,,str
+/rows[570]/path,/per_unit[93]/model,,str
+/rows[570]/value,RNO,,str
+/rows[571]/path,/per_unit[93]/q,,str
+/rows[571]/value,w,,str
+/rows[572]/path,/per_unit[93]/r,,str
+/rows[572]/value,-0.42768266779683073,-0x1.b5f271fd0380ap-2,float_hex
+/rows[573]/path,/per_unit[93]/seed,,str
+/rows[573]/value,1,,int
+/rows[574]/path,/per_unit[94]/N,,str
+/rows[574]/value,64,,int
+/rows[575]/path,/per_unit[94]/category,,str
+/rows[575]/value,"partial difference, lower",,str
+/rows[576]/path,/per_unit[94]/model,,str
+/rows[576]/value,RNO,,str
+/rows[577]/path,/per_unit[94]/q,,str
+/rows[577]/value,eq,,str
+/rows[578]/path,/per_unit[94]/r,,str
+/rows[578]/value,-0.7357440993199295,-0x1.78b373599baf7p-1,float_hex
+/rows[579]/path,/per_unit[94]/seed,,str
+/rows[579]/value,2,,int
+/rows[580]/path,/per_unit[95]/N,,str
+/rows[580]/value,64,,int
+/rows[581]/path,/per_unit[95]/category,,str
+/rows[581]/value,"partial difference, lower",,str
+/rows[582]/path,/per_unit[95]/model,,str
+/rows[582]/value,RNO,,str
+/rows[583]/path,/per_unit[95]/q,,str
+/rows[583]/value,w,,str
+/rows[584]/path,/per_unit[95]/r,,str
+/rows[584]/value,-0.7357440993199295,-0x1.78b373599baf7p-1,float_hex
+/rows[585]/path,/per_unit[95]/seed,,str
+/rows[585]/value,2,,int
+/rows[586]/path,/per_unit[96]/N,,str
+/rows[586]/value,64,,int
+/rows[587]/path,/per_unit[96]/category,,str
+/rows[587]/value,"clear difference, lower",,str
+/rows[588]/path,/per_unit[96]/model,,str
+/rows[588]/value,RNO,,str
+/rows[589]/path,/per_unit[96]/q,,str
+/rows[589]/value,eq,,str
+/rows[590]/path,/per_unit[96]/r,,str
+/rows[590]/value/hex,-inf,,str
+/rows[590]/value/value,-inf,,str
+/rows[591]/path,/per_unit[96]/seed,,str
+/rows[591]/value,3,,int
+/rows[592]/path,/per_unit[97]/N,,str
+/rows[592]/value,64,,int
+/rows[593]/path,/per_unit[97]/category,,str
+/rows[593]/value,"clear difference, lower",,str
+/rows[594]/path,/per_unit[97]/model,,str
+/rows[594]/value,RNO,,str
+/rows[595]/path,/per_unit[97]/q,,str
+/rows[595]/value,w,,str
+/rows[596]/path,/per_unit[97]/r,,str
+/rows[596]/value/hex,-inf,,str
+/rows[596]/value/value,-inf,,str
+/rows[597]/path,/per_unit[97]/seed,,str
+/rows[597]/value,3,,int
+/rows[598]/path,/per_unit[98]/N,,str
+/rows[598]/value,64,,int
+/rows[599]/path,/per_unit[98]/category,,str
+/rows[599]/value,"partial difference, lower",,str
+/rows[600]/path,/per_unit[98]/model,,str
+/rows[600]/value,RNO,,str
+/rows[601]/path,/per_unit[98]/q,,str
+/rows[601]/value,eq,,str
+/rows[602]/path,/per_unit[98]/r,,str
+/rows[602]/value,-0.5813441534227192,-0x1.29a5f0dd57bfdp-1,float_hex
+/rows[603]/path,/per_unit[98]/seed,,str
+/rows[603]/value,4,,int
+/rows[604]/path,/per_unit[99]/N,,str
+/rows[604]/value,64,,int
+/rows[605]/path,/per_unit[99]/category,,str
+/rows[605]/value,"partial difference, lower",,str
+/rows[606]/path,/per_unit[99]/model,,str
+/rows[606]/value,RNO,,str
+/rows[607]/path,/per_unit[99]/q,,str
+/rows[607]/value,w,,str
+/rows[608]/path,/per_unit[99]/r,,str
+/rows[608]/value,-0.5813441534227192,-0x1.29a5f0dd57bfdp-1,float_hex
+/rows[609]/path,/per_unit[99]/seed,,str
+/rows[609]/value,4,,int
+/rows[610]/path,/per_unit[100]/N,,str
+/rows[610]/value,4,,int
+/rows[611]/path,/per_unit[100]/category,,str
+/rows[611]/value,"clear difference, lower",,str
+/rows[612]/path,/per_unit[100]/model,,str
+/rows[612]/value,e2,,str
+/rows[613]/path,/per_unit[100]/q,,str
+/rows[613]/value,eq,,str
+/rows[614]/path,/per_unit[100]/r,,str
+/rows[614]/value/hex,-inf,,str
+/rows[614]/value/value,-inf,,str
+/rows[615]/path,/per_unit[100]/seed,,str
+/rows[615]/value,0,,int
+/rows[616]/path,/per_unit[101]/N,,str
+/rows[616]/value,4,,int
+/rows[617]/path,/per_unit[101]/category,,str
+/rows[617]/value,"clear difference, lower",,str
+/rows[618]/path,/per_unit[101]/model,,str
+/rows[618]/value,e2,,str
+/rows[619]/path,/per_unit[101]/q,,str
+/rows[619]/value,w,,str
+/rows[620]/path,/per_unit[101]/r,,str
+/rows[620]/value/hex,-inf,,str
+/rows[620]/value/value,-inf,,str
+/rows[621]/path,/per_unit[101]/seed,,str
+/rows[621]/value,0,,int
+/rows[622]/path,/per_unit[102]/N,,str
+/rows[622]/value,4,,int
+/rows[623]/path,/per_unit[102]/category,,str
+/rows[623]/value,"clear difference, lower",,str
+/rows[624]/path,/per_unit[102]/model,,str
+/rows[624]/value,e2,,str
+/rows[625]/path,/per_unit[102]/q,,str
+/rows[625]/value,eq,,str
+/rows[626]/path,/per_unit[102]/r,,str
+/rows[626]/value/hex,-inf,,str
+/rows[626]/value/value,-inf,,str
+/rows[627]/path,/per_unit[102]/seed,,str
+/rows[627]/value,1,,int
+/rows[628]/path,/per_unit[103]/N,,str
+/rows[628]/value,4,,int
+/rows[629]/path,/per_unit[103]/category,,str
+/rows[629]/value,"clear difference, lower",,str
+/rows[630]/path,/per_unit[103]/model,,str
+/rows[630]/value,e2,,str
+/rows[631]/path,/per_unit[103]/q,,str
+/rows[631]/value,w,,str
+/rows[632]/path,/per_unit[103]/r,,str
+/rows[632]/value/hex,-inf,,str
+/rows[632]/value/value,-inf,,str
+/rows[633]/path,/per_unit[103]/seed,,str
+/rows[633]/value,1,,int
+/rows[634]/path,/per_unit[104]/N,,str
+/rows[634]/value,4,,int
+/rows[635]/path,/per_unit[104]/category,,str
+/rows[635]/value,"clear difference, lower",,str
+/rows[636]/path,/per_unit[104]/model,,str
+/rows[636]/value,e2,,str
+/rows[637]/path,/per_unit[104]/q,,str
+/rows[637]/value,eq,,str
+/rows[638]/path,/per_unit[104]/r,,str
+/rows[638]/value/hex,-inf,,str
+/rows[638]/value/value,-inf,,str
+/rows[639]/path,/per_unit[104]/seed,,str
+/rows[639]/value,2,,int
+/rows[640]/path,/per_unit[105]/N,,str
+/rows[640]/value,4,,int
+/rows[641]/path,/per_unit[105]/category,,str
+/rows[641]/value,"clear difference, lower",,str
+/rows[642]/path,/per_unit[105]/model,,str
+/rows[642]/value,e2,,str
+/rows[643]/path,/per_unit[105]/q,,str
+/rows[643]/value,w,,str
+/rows[644]/path,/per_unit[105]/r,,str
+/rows[644]/value/hex,-inf,,str
+/rows[644]/value/value,-inf,,str
+/rows[645]/path,/per_unit[105]/seed,,str
+/rows[645]/value,2,,int
+/rows[646]/path,/per_unit[106]/N,,str
+/rows[646]/value,4,,int
+/rows[647]/path,/per_unit[106]/category,,str
+/rows[647]/value,"clear difference, lower",,str
+/rows[648]/path,/per_unit[106]/model,,str
+/rows[648]/value,e2,,str
+/rows[649]/path,/per_unit[106]/q,,str
+/rows[649]/value,eq,,str
+/rows[650]/path,/per_unit[106]/r,,str
+/rows[650]/value/hex,-inf,,str
+/rows[650]/value/value,-inf,,str
+/rows[651]/path,/per_unit[106]/seed,,str
+/rows[651]/value,3,,int
+/rows[652]/path,/per_unit[107]/N,,str
+/rows[652]/value,4,,int
+/rows[653]/path,/per_unit[107]/category,,str
+/rows[653]/value,"clear difference, lower",,str
+/rows[654]/path,/per_unit[107]/model,,str
+/rows[654]/value,e2,,str
+/rows[655]/path,/per_unit[107]/q,,str
+/rows[655]/value,w,,str
+/rows[656]/path,/per_unit[107]/r,,str
+/rows[656]/value/hex,-inf,,str
+/rows[656]/value/value,-inf,,str
+/rows[657]/path,/per_unit[107]/seed,,str
+/rows[657]/value,3,,int
+/rows[658]/path,/per_unit[108]/N,,str
+/rows[658]/value,4,,int
+/rows[659]/path,/per_unit[108]/category,,str
+/rows[659]/value,"clear difference, lower",,str
+/rows[660]/path,/per_unit[108]/model,,str
+/rows[660]/value,e2,,str
+/rows[661]/path,/per_unit[108]/q,,str
+/rows[661]/value,eq,,str
+/rows[662]/path,/per_unit[108]/r,,str
+/rows[662]/value/hex,-inf,,str
+/rows[662]/value/value,-inf,,str
+/rows[663]/path,/per_unit[108]/seed,,str
+/rows[663]/value,4,,int
+/rows[664]/path,/per_unit[109]/N,,str
+/rows[664]/value,4,,int
+/rows[665]/path,/per_unit[109]/category,,str
+/rows[665]/value,"clear difference, lower",,str
+/rows[666]/path,/per_unit[109]/model,,str
+/rows[666]/value,e2,,str
+/rows[667]/path,/per_unit[109]/q,,str
+/rows[667]/value,w,,str
+/rows[668]/path,/per_unit[109]/r,,str
+/rows[668]/value/hex,-inf,,str
+/rows[668]/value/value,-inf,,str
+/rows[669]/path,/per_unit[109]/seed,,str
+/rows[669]/value,4,,int
+/rows[670]/path,/per_unit[110]/N,,str
+/rows[670]/value,8,,int
+/rows[671]/path,/per_unit[110]/category,,str
+/rows[671]/value,"clear difference, lower",,str
+/rows[672]/path,/per_unit[110]/model,,str
+/rows[672]/value,e2,,str
+/rows[673]/path,/per_unit[110]/q,,str
+/rows[673]/value,eq,,str
+/rows[674]/path,/per_unit[110]/r,,str
+/rows[674]/value/hex,-inf,,str
+/rows[674]/value/value,-inf,,str
+/rows[675]/path,/per_unit[110]/seed,,str
+/rows[675]/value,0,,int
+/rows[676]/path,/per_unit[111]/N,,str
+/rows[676]/value,8,,int
+/rows[677]/path,/per_unit[111]/category,,str
+/rows[677]/value,"clear difference, lower",,str
+/rows[678]/path,/per_unit[111]/model,,str
+/rows[678]/value,e2,,str
+/rows[679]/path,/per_unit[111]/q,,str
+/rows[679]/value,w,,str
+/rows[680]/path,/per_unit[111]/r,,str
+/rows[680]/value/hex,-inf,,str
+/rows[680]/value/value,-inf,,str
+/rows[681]/path,/per_unit[111]/seed,,str
+/rows[681]/value,0,,int
+/rows[682]/path,/per_unit[112]/N,,str
+/rows[682]/value,8,,int
+/rows[683]/path,/per_unit[112]/category,,str
+/rows[683]/value,"clear difference, lower",,str
+/rows[684]/path,/per_unit[112]/model,,str
+/rows[684]/value,e2,,str
+/rows[685]/path,/per_unit[112]/q,,str
+/rows[685]/value,eq,,str
+/rows[686]/path,/per_unit[112]/r,,str
+/rows[686]/value/hex,-inf,,str
+/rows[686]/value/value,-inf,,str
+/rows[687]/path,/per_unit[112]/seed,,str
+/rows[687]/value,1,,int
+/rows[688]/path,/per_unit[113]/N,,str
+/rows[688]/value,8,,int
+/rows[689]/path,/per_unit[113]/category,,str
+/rows[689]/value,"clear difference, lower",,str
+/rows[690]/path,/per_unit[113]/model,,str
+/rows[690]/value,e2,,str
+/rows[691]/path,/per_unit[113]/q,,str
+/rows[691]/value,w,,str
+/rows[692]/path,/per_unit[113]/r,,str
+/rows[692]/value/hex,-inf,,str
+/rows[692]/value/value,-inf,,str
+/rows[693]/path,/per_unit[113]/seed,,str
+/rows[693]/value,1,,int
+/rows[694]/path,/per_unit[114]/N,,str
+/rows[694]/value,8,,int
+/rows[695]/path,/per_unit[114]/category,,str
+/rows[695]/value,"clear difference, lower",,str
+/rows[696]/path,/per_unit[114]/model,,str
+/rows[696]/value,e2,,str
+/rows[697]/path,/per_unit[114]/q,,str
+/rows[697]/value,eq,,str
+/rows[698]/path,/per_unit[114]/r,,str
+/rows[698]/value/hex,-inf,,str
+/rows[698]/value/value,-inf,,str
+/rows[699]/path,/per_unit[114]/seed,,str
+/rows[699]/value,2,,int
+/rows[700]/path,/per_unit[115]/N,,str
+/rows[700]/value,8,,int
+/rows[701]/path,/per_unit[115]/category,,str
+/rows[701]/value,"clear difference, lower",,str
+/rows[702]/path,/per_unit[115]/model,,str
+/rows[702]/value,e2,,str
+/rows[703]/path,/per_unit[115]/q,,str
+/rows[703]/value,w,,str
+/rows[704]/path,/per_unit[115]/r,,str
+/rows[704]/value/hex,-inf,,str
+/rows[704]/value/value,-inf,,str
+/rows[705]/path,/per_unit[115]/seed,,str
+/rows[705]/value,2,,int
+/rows[706]/path,/per_unit[116]/N,,str
+/rows[706]/value,8,,int
+/rows[707]/path,/per_unit[116]/category,,str
+/rows[707]/value,"clear difference, lower",,str
+/rows[708]/path,/per_unit[116]/model,,str
+/rows[708]/value,e2,,str
+/rows[709]/path,/per_unit[116]/q,,str
+/rows[709]/value,eq,,str
+/rows[710]/path,/per_unit[116]/r,,str
+/rows[710]/value/hex,-inf,,str
+/rows[710]/value/value,-inf,,str
+/rows[711]/path,/per_unit[116]/seed,,str
+/rows[711]/value,3,,int
+/rows[712]/path,/per_unit[117]/N,,str
+/rows[712]/value,8,,int
+/rows[713]/path,/per_unit[117]/category,,str
+/rows[713]/value,"clear difference, lower",,str
+/rows[714]/path,/per_unit[117]/model,,str
+/rows[714]/value,e2,,str
+/rows[715]/path,/per_unit[117]/q,,str
+/rows[715]/value,w,,str
+/rows[716]/path,/per_unit[117]/r,,str
+/rows[716]/value/hex,-inf,,str
+/rows[716]/value/value,-inf,,str
+/rows[717]/path,/per_unit[117]/seed,,str
+/rows[717]/value,3,,int
+/rows[718]/path,/per_unit[118]/N,,str
+/rows[718]/value,8,,int
+/rows[719]/path,/per_unit[118]/category,,str
+/rows[719]/value,"clear difference, lower",,str
+/rows[720]/path,/per_unit[118]/model,,str
+/rows[720]/value,e2,,str
+/rows[721]/path,/per_unit[118]/q,,str
+/rows[721]/value,eq,,str
+/rows[722]/path,/per_unit[118]/r,,str
+/rows[722]/value/hex,-inf,,str
+/rows[722]/value/value,-inf,,str
+/rows[723]/path,/per_unit[118]/seed,,str
+/rows[723]/value,4,,int
+/rows[724]/path,/per_unit[119]/N,,str
+/rows[724]/value,8,,int
+/rows[725]/path,/per_unit[119]/category,,str
+/rows[725]/value,"clear difference, lower",,str
+/rows[726]/path,/per_unit[119]/model,,str
+/rows[726]/value,e2,,str
+/rows[727]/path,/per_unit[119]/q,,str
+/rows[727]/value,w,,str
+/rows[728]/path,/per_unit[119]/r,,str
+/rows[728]/value/hex,-inf,,str
+/rows[728]/value/value,-inf,,str
+/rows[729]/path,/per_unit[119]/seed,,str
+/rows[729]/value,4,,int
+/rows[730]/path,/per_unit[120]/N,,str
+/rows[730]/value,16,,int
+/rows[731]/path,/per_unit[120]/category,,str
+/rows[731]/value,"clear difference, lower",,str
+/rows[732]/path,/per_unit[120]/model,,str
+/rows[732]/value,e2,,str
+/rows[733]/path,/per_unit[120]/q,,str
+/rows[733]/value,eq,,str
+/rows[734]/path,/per_unit[120]/r,,str
+/rows[734]/value/hex,-inf,,str
+/rows[734]/value/value,-inf,,str
+/rows[735]/path,/per_unit[120]/seed,,str
+/rows[735]/value,0,,int
+/rows[736]/path,/per_unit[121]/N,,str
+/rows[736]/value,16,,int
+/rows[737]/path,/per_unit[121]/category,,str
+/rows[737]/value,"clear difference, lower",,str
+/rows[738]/path,/per_unit[121]/model,,str
+/rows[738]/value,e2,,str
+/rows[739]/path,/per_unit[121]/q,,str
+/rows[739]/value,w,,str
+/rows[740]/path,/per_unit[121]/r,,str
+/rows[740]/value/hex,-inf,,str
+/rows[740]/value/value,-inf,,str
+/rows[741]/path,/per_unit[121]/seed,,str
+/rows[741]/value,0,,int
+/rows[742]/path,/per_unit[122]/N,,str
+/rows[742]/value,16,,int
+/rows[743]/path,/per_unit[122]/category,,str
+/rows[743]/value,"clear difference, lower",,str
+/rows[744]/path,/per_unit[122]/model,,str
+/rows[744]/value,e2,,str
+/rows[745]/path,/per_unit[122]/q,,str
+/rows[745]/value,eq,,str
+/rows[746]/path,/per_unit[122]/r,,str
+/rows[746]/value/hex,-inf,,str
+/rows[746]/value/value,-inf,,str
+/rows[747]/path,/per_unit[122]/seed,,str
+/rows[747]/value,1,,int
+/rows[748]/path,/per_unit[123]/N,,str
+/rows[748]/value,16,,int
+/rows[749]/path,/per_unit[123]/category,,str
+/rows[749]/value,"clear difference, lower",,str
+/rows[750]/path,/per_unit[123]/model,,str
+/rows[750]/value,e2,,str
+/rows[751]/path,/per_unit[123]/q,,str
+/rows[751]/value,w,,str
+/rows[752]/path,/per_unit[123]/r,,str
+/rows[752]/value/hex,-inf,,str
+/rows[752]/value/value,-inf,,str
+/rows[753]/path,/per_unit[123]/seed,,str
+/rows[753]/value,1,,int
+/rows[754]/path,/per_unit[124]/N,,str
+/rows[754]/value,16,,int
+/rows[755]/path,/per_unit[124]/category,,str
+/rows[755]/value,"clear difference, lower",,str
+/rows[756]/path,/per_unit[124]/model,,str
+/rows[756]/value,e2,,str
+/rows[757]/path,/per_unit[124]/q,,str
+/rows[757]/value,eq,,str
+/rows[758]/path,/per_unit[124]/r,,str
+/rows[758]/value/hex,-inf,,str
+/rows[758]/value/value,-inf,,str
+/rows[759]/path,/per_unit[124]/seed,,str
+/rows[759]/value,2,,int
+/rows[760]/path,/per_unit[125]/N,,str
+/rows[760]/value,16,,int
+/rows[761]/path,/per_unit[125]/category,,str
+/rows[761]/value,"clear difference, lower",,str
+/rows[762]/path,/per_unit[125]/model,,str
+/rows[762]/value,e2,,str
+/rows[763]/path,/per_unit[125]/q,,str
+/rows[763]/value,w,,str
+/rows[764]/path,/per_unit[125]/r,,str
+/rows[764]/value/hex,-inf,,str
+/rows[764]/value/value,-inf,,str
+/rows[765]/path,/per_unit[125]/seed,,str
+/rows[765]/value,2,,int
+/rows[766]/path,/per_unit[126]/N,,str
+/rows[766]/value,16,,int
+/rows[767]/path,/per_unit[126]/category,,str
+/rows[767]/value,"clear difference, lower",,str
+/rows[768]/path,/per_unit[126]/model,,str
+/rows[768]/value,e2,,str
+/rows[769]/path,/per_unit[126]/q,,str
+/rows[769]/value,eq,,str
+/rows[770]/path,/per_unit[126]/r,,str
+/rows[770]/value/hex,-inf,,str
+/rows[770]/value/value,-inf,,str
+/rows[771]/path,/per_unit[126]/seed,,str
+/rows[771]/value,3,,int
+/rows[772]/path,/per_unit[127]/N,,str
+/rows[772]/value,16,,int
+/rows[773]/path,/per_unit[127]/category,,str
+/rows[773]/value,"clear difference, lower",,str
+/rows[774]/path,/per_unit[127]/model,,str
+/rows[774]/value,e2,,str
+/rows[775]/path,/per_unit[127]/q,,str
+/rows[775]/value,w,,str
+/rows[776]/path,/per_unit[127]/r,,str
+/rows[776]/value/hex,-inf,,str
+/rows[776]/value/value,-inf,,str
+/rows[777]/path,/per_unit[127]/seed,,str
+/rows[777]/value,3,,int
+/rows[778]/path,/per_unit[128]/N,,str
+/rows[778]/value,16,,int
+/rows[779]/path,/per_unit[128]/category,,str
+/rows[779]/value,"clear difference, lower",,str
+/rows[780]/path,/per_unit[128]/model,,str
+/rows[780]/value,e2,,str
+/rows[781]/path,/per_unit[128]/q,,str
+/rows[781]/value,eq,,str
+/rows[782]/path,/per_unit[128]/r,,str
+/rows[782]/value/hex,-inf,,str
+/rows[782]/value/value,-inf,,str
+/rows[783]/path,/per_unit[128]/seed,,str
+/rows[783]/value,4,,int
+/rows[784]/path,/per_unit[129]/N,,str
+/rows[784]/value,16,,int
+/rows[785]/path,/per_unit[129]/category,,str
+/rows[785]/value,"clear difference, lower",,str
+/rows[786]/path,/per_unit[129]/model,,str
+/rows[786]/value,e2,,str
+/rows[787]/path,/per_unit[129]/q,,str
+/rows[787]/value,w,,str
+/rows[788]/path,/per_unit[129]/r,,str
+/rows[788]/value/hex,-inf,,str
+/rows[788]/value/value,-inf,,str
+/rows[789]/path,/per_unit[129]/seed,,str
+/rows[789]/value,4,,int
+/rows[790]/path,/per_unit[130]/N,,str
+/rows[790]/value,32,,int
+/rows[791]/path,/per_unit[130]/category,,str
+/rows[791]/value,"clear difference, lower",,str
+/rows[792]/path,/per_unit[130]/model,,str
+/rows[792]/value,e2,,str
+/rows[793]/path,/per_unit[130]/q,,str
+/rows[793]/value,eq,,str
+/rows[794]/path,/per_unit[130]/r,,str
+/rows[794]/value/hex,-inf,,str
+/rows[794]/value/value,-inf,,str
+/rows[795]/path,/per_unit[130]/seed,,str
+/rows[795]/value,0,,int
+/rows[796]/path,/per_unit[131]/N,,str
+/rows[796]/value,32,,int
+/rows[797]/path,/per_unit[131]/category,,str
+/rows[797]/value,"clear difference, lower",,str
+/rows[798]/path,/per_unit[131]/model,,str
+/rows[798]/value,e2,,str
+/rows[799]/path,/per_unit[131]/q,,str
+/rows[799]/value,w,,str
+/rows[800]/path,/per_unit[131]/r,,str
+/rows[800]/value/hex,-inf,,str
+/rows[800]/value/value,-inf,,str
+/rows[801]/path,/per_unit[131]/seed,,str
+/rows[801]/value,0,,int
+/rows[802]/path,/per_unit[132]/N,,str
+/rows[802]/value,32,,int
+/rows[803]/path,/per_unit[132]/category,,str
+/rows[803]/value,"clear difference, lower",,str
+/rows[804]/path,/per_unit[132]/model,,str
+/rows[804]/value,e2,,str
+/rows[805]/path,/per_unit[132]/q,,str
+/rows[805]/value,eq,,str
+/rows[806]/path,/per_unit[132]/r,,str
+/rows[806]/value/hex,-inf,,str
+/rows[806]/value/value,-inf,,str
+/rows[807]/path,/per_unit[132]/seed,,str
+/rows[807]/value,1,,int
+/rows[808]/path,/per_unit[133]/N,,str
+/rows[808]/value,32,,int
+/rows[809]/path,/per_unit[133]/category,,str
+/rows[809]/value,"clear difference, lower",,str
+/rows[810]/path,/per_unit[133]/model,,str
+/rows[810]/value,e2,,str
+/rows[811]/path,/per_unit[133]/q,,str
+/rows[811]/value,w,,str
+/rows[812]/path,/per_unit[133]/r,,str
+/rows[812]/value/hex,-inf,,str
+/rows[812]/value/value,-inf,,str
+/rows[813]/path,/per_unit[133]/seed,,str
+/rows[813]/value,1,,int
+/rows[814]/path,/per_unit[134]/N,,str
+/rows[814]/value,32,,int
+/rows[815]/path,/per_unit[134]/category,,str
+/rows[815]/value,"clear difference, lower",,str
+/rows[816]/path,/per_unit[134]/model,,str
+/rows[816]/value,e2,,str
+/rows[817]/path,/per_unit[134]/q,,str
+/rows[817]/value,eq,,str
+/rows[818]/path,/per_unit[134]/r,,str
+/rows[818]/value/hex,-inf,,str
+/rows[818]/value/value,-inf,,str
+/rows[819]/path,/per_unit[134]/seed,,str
+/rows[819]/value,2,,int
+/rows[820]/path,/per_unit[135]/N,,str
+/rows[820]/value,32,,int
+/rows[821]/path,/per_unit[135]/category,,str
+/rows[821]/value,"clear difference, lower",,str
+/rows[822]/path,/per_unit[135]/model,,str
+/rows[822]/value,e2,,str
+/rows[823]/path,/per_unit[135]/q,,str
+/rows[823]/value,w,,str
+/rows[824]/path,/per_unit[135]/r,,str
+/rows[824]/value/hex,-inf,,str
+/rows[824]/value/value,-inf,,str
+/rows[825]/path,/per_unit[135]/seed,,str
+/rows[825]/value,2,,int
+/rows[826]/path,/per_unit[136]/N,,str
+/rows[826]/value,32,,int
+/rows[827]/path,/per_unit[136]/category,,str
+/rows[827]/value,"clear difference, lower",,str
+/rows[828]/path,/per_unit[136]/model,,str
+/rows[828]/value,e2,,str
+/rows[829]/path,/per_unit[136]/q,,str
+/rows[829]/value,eq,,str
+/rows[830]/path,/per_unit[136]/r,,str
+/rows[830]/value/hex,-inf,,str
+/rows[830]/value/value,-inf,,str
+/rows[831]/path,/per_unit[136]/seed,,str
+/rows[831]/value,3,,int
+/rows[832]/path,/per_unit[137]/N,,str
+/rows[832]/value,32,,int
+/rows[833]/path,/per_unit[137]/category,,str
+/rows[833]/value,"clear difference, lower",,str
+/rows[834]/path,/per_unit[137]/model,,str
+/rows[834]/value,e2,,str
+/rows[835]/path,/per_unit[137]/q,,str
+/rows[835]/value,w,,str
+/rows[836]/path,/per_unit[137]/r,,str
+/rows[836]/value/hex,-inf,,str
+/rows[836]/value/value,-inf,,str
+/rows[837]/path,/per_unit[137]/seed,,str
+/rows[837]/value,3,,int
+/rows[838]/path,/per_unit[138]/N,,str
+/rows[838]/value,32,,int
+/rows[839]/path,/per_unit[138]/category,,str
+/rows[839]/value,"clear difference, lower",,str
+/rows[840]/path,/per_unit[138]/model,,str
+/rows[840]/value,e2,,str
+/rows[841]/path,/per_unit[138]/q,,str
+/rows[841]/value,eq,,str
+/rows[842]/path,/per_unit[138]/r,,str
+/rows[842]/value/hex,-inf,,str
+/rows[842]/value/value,-inf,,str
+/rows[843]/path,/per_unit[138]/seed,,str
+/rows[843]/value,4,,int
+/rows[844]/path,/per_unit[139]/N,,str
+/rows[844]/value,32,,int
+/rows[845]/path,/per_unit[139]/category,,str
+/rows[845]/value,"clear difference, lower",,str
+/rows[846]/path,/per_unit[139]/model,,str
+/rows[846]/value,e2,,str
+/rows[847]/path,/per_unit[139]/q,,str
+/rows[847]/value,w,,str
+/rows[848]/path,/per_unit[139]/r,,str
+/rows[848]/value/hex,-inf,,str
+/rows[848]/value/value,-inf,,str
+/rows[849]/path,/per_unit[139]/seed,,str
+/rows[849]/value,4,,int
+/rows[850]/path,/per_unit[140]/N,,str
+/rows[850]/value,64,,int
+/rows[851]/path,/per_unit[140]/category,,str
+/rows[851]/value,"clear difference, lower",,str
+/rows[852]/path,/per_unit[140]/model,,str
+/rows[852]/value,e2,,str
+/rows[853]/path,/per_unit[140]/q,,str
+/rows[853]/value,eq,,str
+/rows[854]/path,/per_unit[140]/r,,str
+/rows[854]/value/hex,-inf,,str
+/rows[854]/value/value,-inf,,str
+/rows[855]/path,/per_unit[140]/seed,,str
+/rows[855]/value,0,,int
+/rows[856]/path,/per_unit[141]/N,,str
+/rows[856]/value,64,,int
+/rows[857]/path,/per_unit[141]/category,,str
+/rows[857]/value,"clear difference, lower",,str
+/rows[858]/path,/per_unit[141]/model,,str
+/rows[858]/value,e2,,str
+/rows[859]/path,/per_unit[141]/q,,str
+/rows[859]/value,w,,str
+/rows[860]/path,/per_unit[141]/r,,str
+/rows[860]/value/hex,-inf,,str
+/rows[860]/value/value,-inf,,str
+/rows[861]/path,/per_unit[141]/seed,,str
+/rows[861]/value,0,,int
+/rows[862]/path,/per_unit[142]/N,,str
+/rows[862]/value,64,,int
+/rows[863]/path,/per_unit[142]/category,,str
+/rows[863]/value,"clear difference, lower",,str
+/rows[864]/path,/per_unit[142]/model,,str
+/rows[864]/value,e2,,str
+/rows[865]/path,/per_unit[142]/q,,str
+/rows[865]/value,eq,,str
+/rows[866]/path,/per_unit[142]/r,,str
+/rows[866]/value/hex,-inf,,str
+/rows[866]/value/value,-inf,,str
+/rows[867]/path,/per_unit[142]/seed,,str
+/rows[867]/value,1,,int
+/rows[868]/path,/per_unit[143]/N,,str
+/rows[868]/value,64,,int
+/rows[869]/path,/per_unit[143]/category,,str
+/rows[869]/value,"clear difference, lower",,str
+/rows[870]/path,/per_unit[143]/model,,str
+/rows[870]/value,e2,,str
+/rows[871]/path,/per_unit[143]/q,,str
+/rows[871]/value,w,,str
+/rows[872]/path,/per_unit[143]/r,,str
+/rows[872]/value/hex,-inf,,str
+/rows[872]/value/value,-inf,,str
+/rows[873]/path,/per_unit[143]/seed,,str
+/rows[873]/value,1,,int
+/rows[874]/path,/per_unit[144]/N,,str
+/rows[874]/value,64,,int
+/rows[875]/path,/per_unit[144]/category,,str
+/rows[875]/value,"clear difference, lower",,str
+/rows[876]/path,/per_unit[144]/model,,str
+/rows[876]/value,e2,,str
+/rows[877]/path,/per_unit[144]/q,,str
+/rows[877]/value,eq,,str
+/rows[878]/path,/per_unit[144]/r,,str
+/rows[878]/value/hex,-inf,,str
+/rows[878]/value/value,-inf,,str
+/rows[879]/path,/per_unit[144]/seed,,str
+/rows[879]/value,2,,int
+/rows[880]/path,/per_unit[145]/N,,str
+/rows[880]/value,64,,int
+/rows[881]/path,/per_unit[145]/category,,str
+/rows[881]/value,"clear difference, lower",,str
+/rows[882]/path,/per_unit[145]/model,,str
+/rows[882]/value,e2,,str
+/rows[883]/path,/per_unit[145]/q,,str
+/rows[883]/value,w,,str
+/rows[884]/path,/per_unit[145]/r,,str
+/rows[884]/value/hex,-inf,,str
+/rows[884]/value/value,-inf,,str
+/rows[885]/path,/per_unit[145]/seed,,str
+/rows[885]/value,2,,int
+/rows[886]/path,/per_unit[146]/N,,str
+/rows[886]/value,64,,int
+/rows[887]/path,/per_unit[146]/category,,str
+/rows[887]/value,"clear difference, lower",,str
+/rows[888]/path,/per_unit[146]/model,,str
+/rows[888]/value,e2,,str
+/rows[889]/path,/per_unit[146]/q,,str
+/rows[889]/value,eq,,str
+/rows[890]/path,/per_unit[146]/r,,str
+/rows[890]/value/hex,-inf,,str
+/rows[890]/value/value,-inf,,str
+/rows[891]/path,/per_unit[146]/seed,,str
+/rows[891]/value,3,,int
+/rows[892]/path,/per_unit[147]/N,,str
+/rows[892]/value,64,,int
+/rows[893]/path,/per_unit[147]/category,,str
+/rows[893]/value,"clear difference, lower",,str
+/rows[894]/path,/per_unit[147]/model,,str
+/rows[894]/value,e2,,str
+/rows[895]/path,/per_unit[147]/q,,str
+/rows[895]/value,w,,str
+/rows[896]/path,/per_unit[147]/r,,str
+/rows[896]/value/hex,-inf,,str
+/rows[896]/value/value,-inf,,str
+/rows[897]/path,/per_unit[147]/seed,,str
+/rows[897]/value,3,,int
+/rows[898]/path,/per_unit[148]/N,,str
+/rows[898]/value,64,,int
+/rows[899]/path,/per_unit[148]/category,,str
+/rows[899]/value,"clear difference, lower",,str
+/rows[900]/path,/per_unit[148]/model,,str
+/rows[900]/value,e2,,str
+/rows[901]/path,/per_unit[148]/q,,str
+/rows[901]/value,eq,,str
+/rows[902]/path,/per_unit[148]/r,,str
+/rows[902]/value/hex,-inf,,str
+/rows[902]/value/value,-inf,,str
+/rows[903]/path,/per_unit[148]/seed,,str
+/rows[903]/value,4,,int
+/rows[904]/path,/per_unit[149]/N,,str
+/rows[904]/value,64,,int
+/rows[905]/path,/per_unit[149]/category,,str
+/rows[905]/value,"clear difference, lower",,str
+/rows[906]/path,/per_unit[149]/model,,str
+/rows[906]/value,e2,,str
+/rows[907]/path,/per_unit[149]/q,,str
+/rows[907]/value,w,,str
+/rows[908]/path,/per_unit[149]/r,,str
+/rows[908]/value/hex,-inf,,str
+/rows[908]/value/value,-inf,,str
+/rows[909]/path,/per_unit[149]/seed,,str
+/rows[909]/value,4,,int
+/rows[910]/path,/pq21_final_category,,str
+/rows[910]/value,wrong direction,,str
+/rows[911]/path,/pq21_used,,str
+/rows[911]/value,wrong direction,,str
+/rows[912]/path,/predictions/E1,,str
+/rows[912]/value,holds,,str
+/rows[913]/path,/predictions/E1_excluded,,str
+/rows[913]/value,0,,int
+/rows[914]/path,/predictions/E2,,str
+/rows[914]/value,holds,,str
+/rows[915]/path,/predictions/G1,,str
+/rows[915]/value,holds,,str
+/rows[916]/path,/predictions/G2,,str
+/rows[916]/value,holds,,str
+/rows[917]/path,/predictions/R1,,str
+/rows[917]/value,holds,,str
+/rows[918]/path,/sentence/sentence,,str
+/rows[918]/value,neither factor suffices to explain the failure of P-Q2.1,,str
+/rows[919]/path,/summary/GRU:eq/category,,str
+/rows[919]/value,mixed,,str
+/rows[920]/path,/summary/GRU:eq/counts/consistent,,str
+/rows[920]/value,8,,int
+/rows[921]/path,/summary/GRU:eq/counts/neither decays,,str
+/rows[921]/value,0,,int
+/rows[922]/path,"/summary/GRU:eq/counts/clear difference, higher",,str
+/rows[922]/value,0,,int
+/rows[923]/path,"/summary/GRU:eq/counts/clear difference, lower",,str
+/rows[923]/value,13,,int
+/rows[924]/path,"/summary/GRU:eq/counts/partial difference, higher",,str
+/rows[924]/value,0,,int
+/rows[925]/path,"/summary/GRU:eq/counts/partial difference, lower",,str
+/rows[925]/value,1,,int
+/rows[926]/path,/summary/GRU:eq/per_unit[0],,str
+/rows[926]/value,"clear difference, lower",,str
+/rows[927]/path,/summary/GRU:eq/per_unit[1],,str
+/rows[927]/value,undefined,,str
+/rows[928]/path,/summary/GRU:eq/per_unit[2],,str
+/rows[928]/value,"clear difference, lower",,str
+/rows[929]/path,/summary/GRU:eq/per_unit[3],,str
+/rows[929]/value,"clear difference, lower",,str
+/rows[930]/path,/summary/GRU:eq/per_unit[4],,str
+/rows[930]/value,consistent,,str
+/rows[931]/path,/summary/GRU:eq/per_unit[5],,str
+/rows[931]/value,undefined,,str
+/rows[932]/path,/summary/GRU:eq/per_unit[6],,str
+/rows[932]/value,consistent,,str
+/rows[933]/path,/summary/GRU:eq/per_unit[7],,str
+/rows[933]/value,"clear difference, lower",,str
+/rows[934]/path,/summary/GRU:eq/per_unit[8],,str
+/rows[934]/value,consistent,,str
+/rows[935]/path,/summary/GRU:eq/per_unit[9],,str
+/rows[935]/value,consistent,,str
+/rows[936]/path,/summary/GRU:eq/per_unit[10],,str
+/rows[936]/value,"clear difference, lower",,str
+/rows[937]/path,/summary/GRU:eq/per_unit[11],,str
+/rows[937]/value,"clear difference, lower",,str
+/rows[938]/path,/summary/GRU:eq/per_unit[12],,str
+/rows[938]/value,consistent,,str
+/rows[939]/path,/summary/GRU:eq/per_unit[13],,str
+/rows[939]/value,"clear difference, lower",,str
+/rows[940]/path,/summary/GRU:eq/per_unit[14],,str
+/rows[940]/value,consistent,,str
+/rows[941]/path,/summary/GRU:eq/per_unit[15],,str
+/rows[941]/value,consistent,,str
+/rows[942]/path,/summary/GRU:eq/per_unit[16],,str
+/rows[942]/value,undefined,,str
+/rows[943]/path,/summary/GRU:eq/per_unit[17],,str
+/rows[943]/value,"clear difference, lower",,str
+/rows[944]/path,/summary/GRU:eq/per_unit[18],,str
+/rows[944]/value,"partial difference, lower",,str
+/rows[945]/path,/summary/GRU:eq/per_unit[19],,str
+/rows[945]/value,"clear difference, lower",,str
+/rows[946]/path,/summary/GRU:eq/per_unit[20],,str
+/rows[946]/value,consistent,,str
+/rows[947]/path,/summary/GRU:eq/per_unit[21],,str
+/rows[947]/value,"clear difference, lower",,str
+/rows[948]/path,/summary/GRU:eq/per_unit[22],,str
+/rows[948]/value,"clear difference, lower",,str
+/rows[949]/path,/summary/GRU:eq/per_unit[23],,str
+/rows[949]/value,"clear difference, lower",,str
+/rows[950]/path,/summary/GRU:eq/per_unit[24],,str
+/rows[950]/value,"clear difference, lower",,str
+/rows[951]/path,/summary/GRU:eq/undefined,,str
+/rows[951]/value,3,,int
+/rows[952]/path,/summary/GRU:w/category,,str
+/rows[952]/value,mixed,,str
+/rows[953]/path,/summary/GRU:w/counts/consistent,,str
+/rows[953]/value,8,,int
+/rows[954]/path,/summary/GRU:w/counts/neither decays,,str
+/rows[954]/value,0,,int
+/rows[955]/path,"/summary/GRU:w/counts/clear difference, higher",,str
+/rows[955]/value,0,,int
+/rows[956]/path,"/summary/GRU:w/counts/clear difference, lower",,str
+/rows[956]/value,13,,int
+/rows[957]/path,"/summary/GRU:w/counts/partial difference, higher",,str
+/rows[957]/value,0,,int
+/rows[958]/path,"/summary/GRU:w/counts/partial difference, lower",,str
+/rows[958]/value,1,,int
+/rows[959]/path,/summary/GRU:w/per_unit[0],,str
+/rows[959]/value,"clear difference, lower",,str
+/rows[960]/path,/summary/GRU:w/per_unit[1],,str
+/rows[960]/value,undefined,,str
+/rows[961]/path,/summary/GRU:w/per_unit[2],,str
+/rows[961]/value,"clear difference, lower",,str
+/rows[962]/path,/summary/GRU:w/per_unit[3],,str
+/rows[962]/value,"clear difference, lower",,str
+/rows[963]/path,/summary/GRU:w/per_unit[4],,str
+/rows[963]/value,consistent,,str
+/rows[964]/path,/summary/GRU:w/per_unit[5],,str
+/rows[964]/value,undefined,,str
+/rows[965]/path,/summary/GRU:w/per_unit[6],,str
+/rows[965]/value,consistent,,str
+/rows[966]/path,/summary/GRU:w/per_unit[7],,str
+/rows[966]/value,"clear difference, lower",,str
+/rows[967]/path,/summary/GRU:w/per_unit[8],,str
+/rows[967]/value,consistent,,str
+/rows[968]/path,/summary/GRU:w/per_unit[9],,str
+/rows[968]/value,consistent,,str
+/rows[969]/path,/summary/GRU:w/per_unit[10],,str
+/rows[969]/value,"clear difference, lower",,str
+/rows[970]/path,/summary/GRU:w/per_unit[11],,str
+/rows[970]/value,"clear difference, lower",,str
+/rows[971]/path,/summary/GRU:w/per_unit[12],,str
+/rows[971]/value,consistent,,str
+/rows[972]/path,/summary/GRU:w/per_unit[13],,str
+/rows[972]/value,"clear difference, lower",,str
+/rows[973]/path,/summary/GRU:w/per_unit[14],,str
+/rows[973]/value,consistent,,str
+/rows[974]/path,/summary/GRU:w/per_unit[15],,str
+/rows[974]/value,consistent,,str
+/rows[975]/path,/summary/GRU:w/per_unit[16],,str
+/rows[975]/value,undefined,,str
+/rows[976]/path,/summary/GRU:w/per_unit[17],,str
+/rows[976]/value,"clear difference, lower",,str
+/rows[977]/path,/summary/GRU:w/per_unit[18],,str
+/rows[977]/value,"partial difference, lower",,str
+/rows[978]/path,/summary/GRU:w/per_unit[19],,str
+/rows[978]/value,"clear difference, lower",,str
+/rows[979]/path,/summary/GRU:w/per_unit[20],,str
+/rows[979]/value,consistent,,str
+/rows[980]/path,/summary/GRU:w/per_unit[21],,str
+/rows[980]/value,"clear difference, lower",,str
+/rows[981]/path,/summary/GRU:w/per_unit[22],,str
+/rows[981]/value,"clear difference, lower",,str
+/rows[982]/path,/summary/GRU:w/per_unit[23],,str
+/rows[982]/value,"clear difference, lower",,str
+/rows[983]/path,/summary/GRU:w/per_unit[24],,str
+/rows[983]/value,"clear difference, lower",,str
+/rows[984]/path,/summary/GRU:w/undefined,,str
+/rows[984]/value,3,,int
+/rows[985]/path,/summary/RNO:eq/category,,str
+/rows[985]/value,mixed,,str
+/rows[986]/path,/summary/RNO:eq/counts/consistent,,str
+/rows[986]/value,10,,int
+/rows[987]/path,/summary/RNO:eq/counts/neither decays,,str
+/rows[987]/value,0,,int
+/rows[988]/path,"/summary/RNO:eq/counts/clear difference, higher",,str
+/rows[988]/value,0,,int
+/rows[989]/path,"/summary/RNO:eq/counts/clear difference, lower",,str
+/rows[989]/value,8,,int
+/rows[990]/path,"/summary/RNO:eq/counts/partial difference, higher",,str
+/rows[990]/value,0,,int
+/rows[991]/path,"/summary/RNO:eq/counts/partial difference, lower",,str
+/rows[991]/value,6,,int
+/rows[992]/path,/summary/RNO:eq/per_unit[0],,str
+/rows[992]/value,consistent,,str
+/rows[993]/path,/summary/RNO:eq/per_unit[1],,str
+/rows[993]/value,consistent,,str
+/rows[994]/path,/summary/RNO:eq/per_unit[2],,str
+/rows[994]/value,"clear difference, lower",,str
+/rows[995]/path,/summary/RNO:eq/per_unit[3],,str
+/rows[995]/value,consistent,,str
+/rows[996]/path,/summary/RNO:eq/per_unit[4],,str
+/rows[996]/value,"partial difference, lower",,str
+/rows[997]/path,/summary/RNO:eq/per_unit[5],,str
+/rows[997]/value,consistent,,str
+/rows[998]/path,/summary/RNO:eq/per_unit[6],,str
+/rows[998]/value,"clear difference, lower",,str
+/rows[999]/path,/summary/RNO:eq/per_unit[7],,str
+/rows[999]/value,"clear difference, lower",,str
+/rows[1000]/path,/summary/RNO:eq/per_unit[8],,str
+/rows[1000]/value,consistent,,str
+/rows[1001]/path,/summary/RNO:eq/per_unit[9],,str
+/rows[1001]/value,"clear difference, lower",,str
+/rows[1002]/path,/summary/RNO:eq/per_unit[10],,str
+/rows[1002]/value,"clear difference, lower",,str
+/rows[1003]/path,/summary/RNO:eq/per_unit[11],,str
+/rows[1003]/value,"partial difference, lower",,str
+/rows[1004]/path,/summary/RNO:eq/per_unit[12],,str
+/rows[1004]/value,undefined,,str
+/rows[1005]/path,/summary/RNO:eq/per_unit[13],,str
+/rows[1005]/value,consistent,,str
+/rows[1006]/path,/summary/RNO:eq/per_unit[14],,str
+/rows[1006]/value,consistent,,str
+/rows[1007]/path,/summary/RNO:eq/per_unit[15],,str
+/rows[1007]/value,consistent,,str
+/rows[1008]/path,/summary/RNO:eq/per_unit[16],,str
+/rows[1008]/value,"clear difference, lower",,str
+/rows[1009]/path,/summary/RNO:eq/per_unit[17],,str
+/rows[1009]/value,"partial difference, lower",,str
+/rows[1010]/path,/summary/RNO:eq/per_unit[18],,str
+/rows[1010]/value,"clear difference, lower",,str
+/rows[1011]/path,/summary/RNO:eq/per_unit[19],,str
+/rows[1011]/value,"partial difference, lower",,str
+/rows[1012]/path,/summary/RNO:eq/per_unit[20],,str
+/rows[1012]/value,consistent,,str
+/rows[1013]/path,/summary/RNO:eq/per_unit[21],,str
+/rows[1013]/value,consistent,,str
+/rows[1014]/path,/summary/RNO:eq/per_unit[22],,str
+/rows[1014]/value,"partial difference, lower",,str
+/rows[1015]/path,/summary/RNO:eq/per_unit[23],,str
+/rows[1015]/value,"clear difference, lower",,str
+/rows[1016]/path,/summary/RNO:eq/per_unit[24],,str
+/rows[1016]/value,"partial difference, lower",,str
+/rows[1017]/path,/summary/RNO:eq/undefined,,str
+/rows[1017]/value,1,,int
+/rows[1018]/path,/summary/RNO:w/category,,str
+/rows[1018]/value,mixed,,str
+/rows[1019]/path,/summary/RNO:w/counts/consistent,,str
+/rows[1019]/value,9,,int
+/rows[1020]/path,/summary/RNO:w/counts/neither decays,,str
+/rows[1020]/value,0,,int
+/rows[1021]/path,"/summary/RNO:w/counts/clear difference, higher",,str
+/rows[1021]/value,0,,int
+/rows[1022]/path,"/summary/RNO:w/counts/clear difference, lower",,str
+/rows[1022]/value,8,,int
+/rows[1023]/path,"/summary/RNO:w/counts/partial difference, higher",,str
+/rows[1023]/value,0,,int
+/rows[1024]/path,"/summary/RNO:w/counts/partial difference, lower",,str
+/rows[1024]/value,7,,int
+/rows[1025]/path,/summary/RNO:w/per_unit[0],,str
+/rows[1025]/value,consistent,,str
+/rows[1026]/path,/summary/RNO:w/per_unit[1],,str
+/rows[1026]/value,consistent,,str
+/rows[1027]/path,/summary/RNO:w/per_unit[2],,str
+/rows[1027]/value,"clear difference, lower",,str
+/rows[1028]/path,/summary/RNO:w/per_unit[3],,str
+/rows[1028]/value,consistent,,str
+/rows[1029]/path,/summary/RNO:w/per_unit[4],,str
+/rows[1029]/value,"partial difference, lower",,str
+/rows[1030]/path,/summary/RNO:w/per_unit[5],,str
+/rows[1030]/value,"partial difference, lower",,str
+/rows[1031]/path,/summary/RNO:w/per_unit[6],,str
+/rows[1031]/value,"clear difference, lower",,str
+/rows[1032]/path,/summary/RNO:w/per_unit[7],,str
+/rows[1032]/value,"clear difference, lower",,str
+/rows[1033]/path,/summary/RNO:w/per_unit[8],,str
+/rows[1033]/value,consistent,,str
+/rows[1034]/path,/summary/RNO:w/per_unit[9],,str
+/rows[1034]/value,"clear difference, lower",,str
+/rows[1035]/path,/summary/RNO:w/per_unit[10],,str
+/rows[1035]/value,"clear difference, lower",,str
+/rows[1036]/path,/summary/RNO:w/per_unit[11],,str
+/rows[1036]/value,"partial difference, lower",,str
+/rows[1037]/path,/summary/RNO:w/per_unit[12],,str
+/rows[1037]/value,undefined,,str
+/rows[1038]/path,/summary/RNO:w/per_unit[13],,str
+/rows[1038]/value,consistent,,str
+/rows[1039]/path,/summary/RNO:w/per_unit[14],,str
+/rows[1039]/value,consistent,,str
+/rows[1040]/path,/summary/RNO:w/per_unit[15],,str
+/rows[1040]/value,consistent,,str
+/rows[1041]/path,/summary/RNO:w/per_unit[16],,str
+/rows[1041]/value,"clear difference, lower",,str
+/rows[1042]/path,/summary/RNO:w/per_unit[17],,str
+/rows[1042]/value,"partial difference, lower",,str
+/rows[1043]/path,/summary/RNO:w/per_unit[18],,str
+/rows[1043]/value,"clear difference, lower",,str
+/rows[1044]/path,/summary/RNO:w/per_unit[19],,str
+/rows[1044]/value,"partial difference, lower",,str
+/rows[1045]/path,/summary/RNO:w/per_unit[20],,str
+/rows[1045]/value,consistent,,str
+/rows[1046]/path,/summary/RNO:w/per_unit[21],,str
+/rows[1046]/value,consistent,,str
+/rows[1047]/path,/summary/RNO:w/per_unit[22],,str
+/rows[1047]/value,"partial difference, lower",,str
+/rows[1048]/path,/summary/RNO:w/per_unit[23],,str
+/rows[1048]/value,"clear difference, lower",,str
+/rows[1049]/path,/summary/RNO:w/per_unit[24],,str
+/rows[1049]/value,"partial difference, lower",,str
+/rows[1050]/path,/summary/RNO:w/undefined,,str
+/rows[1050]/value,1,,int
+/rows[1051]/path,/summary/e2:eq/category,,str
+/rows[1051]/value,"clear difference, lower",,str
+/rows[1052]/path,/summary/e2:eq/counts/consistent,,str
+/rows[1052]/value,0,,int
+/rows[1053]/path,/summary/e2:eq/counts/neither decays,,str
+/rows[1053]/value,0,,int
+/rows[1054]/path,"/summary/e2:eq/counts/clear difference, higher",,str
+/rows[1054]/value,0,,int
+/rows[1055]/path,"/summary/e2:eq/counts/clear difference, lower",,str
+/rows[1055]/value,25,,int
+/rows[1056]/path,"/summary/e2:eq/counts/partial difference, higher",,str
+/rows[1056]/value,0,,int
+/rows[1057]/path,"/summary/e2:eq/counts/partial difference, lower",,str
+/rows[1057]/value,0,,int
+/rows[1058]/path,/summary/e2:eq/per_unit[0],,str
+/rows[1058]/value,"clear difference, lower",,str
+/rows[1059]/path,/summary/e2:eq/per_unit[1],,str
+/rows[1059]/value,"clear difference, lower",,str
+/rows[1060]/path,/summary/e2:eq/per_unit[2],,str
+/rows[1060]/value,"clear difference, lower",,str
+/rows[1061]/path,/summary/e2:eq/per_unit[3],,str
+/rows[1061]/value,"clear difference, lower",,str
+/rows[1062]/path,/summary/e2:eq/per_unit[4],,str
+/rows[1062]/value,"clear difference, lower",,str
+/rows[1063]/path,/summary/e2:eq/per_unit[5],,str
+/rows[1063]/value,"clear difference, lower",,str
+/rows[1064]/path,/summary/e2:eq/per_unit[6],,str
+/rows[1064]/value,"clear difference, lower",,str
+/rows[1065]/path,/summary/e2:eq/per_unit[7],,str
+/rows[1065]/value,"clear difference, lower",,str
+/rows[1066]/path,/summary/e2:eq/per_unit[8],,str
+/rows[1066]/value,"clear difference, lower",,str
+/rows[1067]/path,/summary/e2:eq/per_unit[9],,str
+/rows[1067]/value,"clear difference, lower",,str
+/rows[1068]/path,/summary/e2:eq/per_unit[10],,str
+/rows[1068]/value,"clear difference, lower",,str
+/rows[1069]/path,/summary/e2:eq/per_unit[11],,str
+/rows[1069]/value,"clear difference, lower",,str
+/rows[1070]/path,/summary/e2:eq/per_unit[12],,str
+/rows[1070]/value,"clear difference, lower",,str
+/rows[1071]/path,/summary/e2:eq/per_unit[13],,str
+/rows[1071]/value,"clear difference, lower",,str
+/rows[1072]/path,/summary/e2:eq/per_unit[14],,str
+/rows[1072]/value,"clear difference, lower",,str
+/rows[1073]/path,/summary/e2:eq/per_unit[15],,str
+/rows[1073]/value,"clear difference, lower",,str
+/rows[1074]/path,/summary/e2:eq/per_unit[16],,str
+/rows[1074]/value,"clear difference, lower",,str
+/rows[1075]/path,/summary/e2:eq/per_unit[17],,str
+/rows[1075]/value,"clear difference, lower",,str
+/rows[1076]/path,/summary/e2:eq/per_unit[18],,str
+/rows[1076]/value,"clear difference, lower",,str
+/rows[1077]/path,/summary/e2:eq/per_unit[19],,str
+/rows[1077]/value,"clear difference, lower",,str
+/rows[1078]/path,/summary/e2:eq/per_unit[20],,str
+/rows[1078]/value,"clear difference, lower",,str
+/rows[1079]/path,/summary/e2:eq/per_unit[21],,str
+/rows[1079]/value,"clear difference, lower",,str
+/rows[1080]/path,/summary/e2:eq/per_unit[22],,str
+/rows[1080]/value,"clear difference, lower",,str
+/rows[1081]/path,/summary/e2:eq/per_unit[23],,str
+/rows[1081]/value,"clear difference, lower",,str
+/rows[1082]/path,/summary/e2:eq/per_unit[24],,str
+/rows[1082]/value,"clear difference, lower",,str
+/rows[1083]/path,/summary/e2:eq/undefined,,str
+/rows[1083]/value,0,,int
+/rows[1084]/path,/summary/e2:w/category,,str
+/rows[1084]/value,"clear difference, lower",,str
+/rows[1085]/path,/summary/e2:w/counts/consistent,,str
+/rows[1085]/value,0,,int
+/rows[1086]/path,/summary/e2:w/counts/neither decays,,str
+/rows[1086]/value,0,,int
+/rows[1087]/path,"/summary/e2:w/counts/clear difference, higher",,str
+/rows[1087]/value,0,,int
+/rows[1088]/path,"/summary/e2:w/counts/clear difference, lower",,str
+/rows[1088]/value,25,,int
+/rows[1089]/path,"/summary/e2:w/counts/partial difference, higher",,str
+/rows[1089]/value,0,,int
+/rows[1090]/path,"/summary/e2:w/counts/partial difference, lower",,str
+/rows[1090]/value,0,,int
+/rows[1091]/path,/summary/e2:w/per_unit[0],,str
+/rows[1091]/value,"clear difference, lower",,str
+/rows[1092]/path,/summary/e2:w/per_unit[1],,str
+/rows[1092]/value,"clear difference, lower",,str
+/rows[1093]/path,/summary/e2:w/per_unit[2],,str
+/rows[1093]/value,"clear difference, lower",,str
+/rows[1094]/path,/summary/e2:w/per_unit[3],,str
+/rows[1094]/value,"clear difference, lower",,str
+/rows[1095]/path,/summary/e2:w/per_unit[4],,str
+/rows[1095]/value,"clear difference, lower",,str
+/rows[1096]/path,/summary/e2:w/per_unit[5],,str
+/rows[1096]/value,"clear difference, lower",,str
+/rows[1097]/path,/summary/e2:w/per_unit[6],,str
+/rows[1097]/value,"clear difference, lower",,str
+/rows[1098]/path,/summary/e2:w/per_unit[7],,str
+/rows[1098]/value,"clear difference, lower",,str
+/rows[1099]/path,/summary/e2:w/per_unit[8],,str
+/rows[1099]/value,"clear difference, lower",,str
+/rows[1100]/path,/summary/e2:w/per_unit[9],,str
+/rows[1100]/value,"clear difference, lower",,str
+/rows[1101]/path,/summary/e2:w/per_unit[10],,str
+/rows[1101]/value,"clear difference, lower",,str
+/rows[1102]/path,/summary/e2:w/per_unit[11],,str
+/rows[1102]/value,"clear difference, lower",,str
+/rows[1103]/path,/summary/e2:w/per_unit[12],,str
+/rows[1103]/value,"clear difference, lower",,str
+/rows[1104]/path,/summary/e2:w/per_unit[13],,str
+/rows[1104]/value,"clear difference, lower",,str
+/rows[1105]/path,/summary/e2:w/per_unit[14],,str
+/rows[1105]/value,"clear difference, lower",,str
+/rows[1106]/path,/summary/e2:w/per_unit[15],,str
+/rows[1106]/value,"clear difference, lower",,str
+/rows[1107]/path,/summary/e2:w/per_unit[16],,str
+/rows[1107]/value,"clear difference, lower",,str
+/rows[1108]/path,/summary/e2:w/per_unit[17],,str
+/rows[1108]/value,"clear difference, lower",,str
+/rows[1109]/path,/summary/e2:w/per_unit[18],,str
+/rows[1109]/value,"clear difference, lower",,str
+/rows[1110]/path,/summary/e2:w/per_unit[19],,str
+/rows[1110]/value,"clear difference, lower",,str
+/rows[1111]/path,/summary/e2:w/per_unit[20],,str
+/rows[1111]/value,"clear difference, lower",,str
+/rows[1112]/path,/summary/e2:w/per_unit[21],,str
+/rows[1112]/value,"clear difference, lower",,str
+/rows[1113]/path,/summary/e2:w/per_unit[22],,str
+/rows[1113]/value,"clear difference, lower",,str
+/rows[1114]/path,/summary/e2:w/per_unit[23],,str
+/rows[1114]/value,"clear difference, lower",,str
+/rows[1115]/path,/summary/e2:w/per_unit[24],,str
+/rows[1115]/value,"clear difference, lower",,str
+/rows[1116]/path,/summary/e2:w/undefined,,str
+/rows[1116]/value,0,,int
+/rows[1117]/path,/table_sha256,,str
+/rows[1117]/value,2c04a785c2a90741f27ac5c12b51857ec223ebf6317df6c0d6befc8132610f12,,str
+/schema,OPENING_D13_TABLE_V1,,str
+/table,TABLE_R9,,str
+/title,"Table R9 SUPP_TAU_INV: r and tier per unit, summary, ρ, report sentence, five predictions",,str

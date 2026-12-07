@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+P4_RESULT*.json
+*_REPRO_P4/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1283 @@
+{
+  "atomic": [
+    {
+      "margin": {
+        "hex": "0x0.0p+0",
+        "value": 0.0
+      },
+      "name": "N forward >=4",
+      "relation": ">=",
+      "result": true,
+      "threshold": 4,
+      "value": 4
+    },
+    {
+      "margin": {
+        "hex": "-0x1.0000000000000p+2",
+        "value": -4.0
+      },
+      "name": "N reverse >=4",
+      "relation": ">=",
+      "result": false,
+      "threshold": 4,
+      "value": 0
+    }
+  ],
+  "category": "通过",
+  "comparison": {
+    "atomic": [
+      {
+        "margin": {
+          "hex": "0x0.0p+0",
+          "value": 0.0
+        },
+        "name": "N forward >=4",
+        "relation": ">=",
+        "result": true,
+        "threshold": 4,
+        "value": 4
+      },
+      {
+        "margin": {
+          "hex": "-0x1.0000000000000p+2",
+          "value": -4.0
+        },
+        "name": "N reverse >=4",
+        "relation": ">=",
+        "result": false,
+        "threshold": 4,
+        "value": 0
+      }
+    ],
+    "category": "通过",
+    "counts": {
+      "forward": 4,
+      "reverse": 0,
+      "total": 5
+    },
+    "forward": true,
+    "missing": [],
+    "per_N": {
+      "16": {
+        "atomic": [
+          {
+            "margin": {
+              "hex": "0x1.2dea47fb0c5adp-2",
+              "value": 0.29483902425553304
+            },
+            "name": "seed_20: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.2dea47fb0c5adp-2",
+              "value": 0.29483902425553304
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.037fa9155b62bp-2",
+              "value": 0.25341667359211567
+            },
+            "name": "seed_21: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.037fa9155b62bp-2",
+              "value": 0.25341667359211567
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.bbf51901c631dp-3",
+              "value": 0.21677608048118993
+            },
+            "name": "seed_22: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.bbf51901c631dp-3",
+              "value": 0.21677608048118993
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.a8cd39feec1f2p-3",
+              "value": 0.20742268857203744
+            },
+            "name": "seed_23: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.a8cd39feec1f2p-3",
+              "value": 0.20742268857203744
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.91f8a0e96cfa0p-4",
+              "value": 0.09813750129870735
+            },
+            "name": "seed_24: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.91f8a0e96cfa0p-4",
+              "value": 0.09813750129870735
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.0000000000000p+0",
+              "value": 1.0
+            },
+            "name": "4/5",
+            "relation": ">=",
+            "result": true,
+            "threshold": 4,
+            "value": 5
+          },
+          {
+            "margin": {
+              "hex": "0x1.1620efd314932p-3",
+              "value": 0.13580500948825996
+            },
+            "name": ".8 medianY-medianX",
+            "relation": ">=",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.1620efd314932p-3",
+              "value": 0.13580500948825996
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.2dea47fb0c5adp-2",
+              "value": -0.29483902425553304
+            },
+            "name": "seed_20: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.2dea47fb0c5adp-2",
+              "value": -0.29483902425553304
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.037fa9155b62bp-2",
+              "value": -0.25341667359211567
+            },
+            "name": "seed_21: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.037fa9155b62bp-2",
+              "value": -0.25341667359211567
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.bbf51901c631dp-3",
+              "value": -0.21677608048118993
+            },
+            "name": "seed_22: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.bbf51901c631dp-3",
+              "value": -0.21677608048118993
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.a8cd39feec1f2p-3",
+              "value": -0.20742268857203744
+            },
+            "name": "seed_23: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.a8cd39feec1f2p-3",
+              "value": -0.20742268857203744
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.91f8a0e96cfa0p-4",
+              "value": -0.09813750129870735
+            },
+            "name": "seed_24: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.91f8a0e96cfa0p-4",
+              "value": -0.09813750129870735
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.0000000000000p+2",
+              "value": -4.0
+            },
+            "name": "reverse 4/5",
+            "relation": ">=",
+            "result": false,
+            "threshold": 4,
+            "value": 0
+          },
+          {
+            "margin": {
+              "hex": "-0x1.2a95e65b43e26p-2",
+              "value": -0.29158744747198495
+            },
+            "name": ".8 medianX-medianY",
+            "relation": ">=",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.2a95e65b43e26p-2",
+              "value": -0.29158744747198495
+            }
+          }
+        ],
+        "forward": true,
+        "k": 5,
+        "k_reverse": 0,
+        "median_X": {
+          "hex": "0x1.153bcf4216b93p-2",
+          "value": 0.2707359680259113
+        },
+        "median_Y": {
+          "hex": "0x1.042fac7b44a1bp-1",
+          "value": 0.508176221892714
+        },
+        "missing": false,
+        "reverse": false
+      },
+      "32": {
+        "atomic": [
+          {
+            "margin": {
+              "hex": "0x1.8421c6ce0c5bep-2",
+              "value": 0.37903509743327024
+            },
+            "name": "seed_20: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.8421c6ce0c5bep-2",
+              "value": 0.37903509743327024
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.44d6881f012c8p-2",
+              "value": 0.3172246235774705
+            },
+            "name": "seed_21: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.44d6881f012c8p-2",
+              "value": 0.3172246235774705
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.3a63246b4fea3p-2",
+              "value": 0.3070188227174901
+            },
+            "name": "seed_22: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.3a63246b4fea3p-2",
+              "value": 0.3070188227174901
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.755193b1c5009p-2",
+              "value": 0.3645690037967602
+            },
+            "name": "seed_23: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.755193b1c5009p-2",
+              "value": 0.3645690037967602
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.93d4ce3f8e3c0p-2",
+              "value": 0.3943664766589414
+            },
+            "name": "seed_24: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.93d4ce3f8e3c0p-2",
+              "value": 0.3943664766589414
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.0000000000000p+0",
+              "value": 1.0
+            },
+            "name": "4/5",
+            "relation": ">=",
+            "result": true,
+            "threshold": 4,
+            "value": 5
+          },
+          {
+            "margin": {
+              "hex": "0x1.d1fea7d64ae08p-3",
+              "value": 0.2275364982864263
+            },
+            "name": ".8 medianY-medianX",
+            "relation": ">=",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.d1fea7d64ae08p-3",
+              "value": 0.2275364982864263
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.8421c6ce0c5bep-2",
+              "value": -0.37903509743327024
+            },
+            "name": "seed_20: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.8421c6ce0c5bep-2",
+              "value": -0.37903509743327024
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.44d6881f012c8p-2",
+              "value": -0.3172246235774705
+            },
+            "name": "seed_21: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.44d6881f012c8p-2",
+              "value": -0.3172246235774705
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.3a63246b4fea3p-2",
+              "value": -0.3070188227174901
+            },
+            "name": "seed_22: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.3a63246b4fea3p-2",
+              "value": -0.3070188227174901
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.755193b1c5009p-2",
+              "value": -0.3645690037967602
+            },
+            "name": "seed_23: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.755193b1c5009p-2",
+              "value": -0.3645690037967602
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.93d4ce3f8e3c0p-2",
+              "value": -0.3943664766589414
+            },
+            "name": "seed_24: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.93d4ce3f8e3c0p-2",
+              "value": -0.3943664766589414
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.0000000000000p+2",
+              "value": -4.0
+            },
+            "name": "reverse 4/5",
+            "relation": ">=",
+            "result": false,
+            "threshold": 4,
+            "value": 0
+          },
+          {
+            "margin": {
+              "hex": "-0x1.8282cc22f659cp-2",
+              "value": -0.3774520775164889
+            },
+            "name": ".8 medianX-medianY",
+            "relation": ">=",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.8282cc22f659cp-2",
+              "value": -0.3774520775164889
+            }
+          }
+        ],
+        "forward": true,
+        "k": 5,
+        "k_reverse": 0,
+        "median_X": {
+          "hex": "0x1.a765802bafca6p-3",
+          "value": 0.20673656590768025
+        },
+        "median_Y": {
+          "hex": "0x1.15ef4c809e556p-1",
+          "value": 0.5428413302426331
+        },
+        "missing": false,
+        "reverse": false
+      },
+      "4": {
+        "atomic": [
+          {
+            "margin": {
+              "hex": "0x1.a36a7b141eaedp+0",
+              "value": 1.6383435176964511
+            },
+            "name": "seed_20: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.a36a7b141eaedp+0",
+              "value": 1.6383435176964511
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.03821ee938decp+0",
+              "value": 1.0137042350187313
+            },
+            "name": "seed_21: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.03821ee938decp+0",
+              "value": 1.0137042350187313
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.c7775f7ddd588p-1",
+              "value": 0.8895826188224172
+            },
+            "name": "seed_22: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.c7775f7ddd588p-1",
+              "value": 0.8895826188224172
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.365516c5b3982p-1",
+              "value": 0.6061179272017372
+            },
+            "name": "seed_23: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.365516c5b3982p-1",
+              "value": 0.6061179272017372
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.9a08c6c41d2c9p-1",
+              "value": 0.8008482088467527
+            },
+            "name": "seed_24: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.9a08c6c41d2c9p-1",
+              "value": 0.8008482088467527
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.0000000000000p+0",
+              "value": 1.0
+            },
+            "name": "4/5",
+            "relation": ">=",
+            "result": true,
+            "threshold": 4,
+            "value": 5
+          },
+          {
+            "margin": {
+              "hex": "0x1.5784277171e56p-1",
+              "value": 0.6709301305754234
+            },
+            "name": ".8 medianY-medianX",
+            "relation": ">=",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.5784277171e56p-1",
+              "value": 0.6709301305754234
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.a36a7b141eaedp+0",
+              "value": -1.6383435176964511
+            },
+            "name": "seed_20: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.a36a7b141eaedp+0",
+              "value": -1.6383435176964511
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.03821ee938decp+0",
+              "value": -1.0137042350187313
+            },
+            "name": "seed_21: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.03821ee938decp+0",
+              "value": -1.0137042350187313
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.c7775f7ddd588p-1",
+              "value": -0.8895826188224172
+            },
+            "name": "seed_22: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.c7775f7ddd588p-1",
+              "value": -0.8895826188224172
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.365516c5b3982p-1",
+              "value": -0.6061179272017372
+            },
+            "name": "seed_23: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.365516c5b3982p-1",
+              "value": -0.6061179272017372
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.9a08c6c41d2c9p-1",
+              "value": -0.8008482088467527
+            },
+            "name": "seed_24: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.9a08c6c41d2c9p-1",
+              "value": -0.8008482088467527
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.0000000000000p+2",
+              "value": -4.0
+            },
+            "name": "reverse 4/5",
+            "relation": ">=",
+            "result": false,
+            "threshold": 4,
+            "value": 0
+          },
+          {
+            "margin": {
+              "hex": "-0x1.f64d46530557ep-1",
+              "value": -0.9810583092063749
+            },
+            "name": ".8 medianX-medianY",
+            "relation": ">=",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.f64d46530557ep-1",
+              "value": -0.9810583092063749
+            }
+          }
+        ],
+        "forward": true,
+        "k": 5,
+        "k_reverse": 0,
+        "median_X": {
+          "hex": "0x1.440779de49a8ep-2",
+          "value": 0.3164347688602128
+        },
+        "median_Y": {
+          "hex": "0x1.3bf4eebc5e342p+0",
+          "value": 1.2342061242945452
+        },
+        "missing": false,
+        "reverse": false
+      },
+      "64": {
+        "atomic": [
+          {
+            "margin": {
+              "hex": "0x1.fc669ec56414cp-3",
+              "value": 0.2482426074971137
+            },
+            "name": "seed_20: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.fc669ec56414cp-3",
+              "value": 0.2482426074971137
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.fde88d4c96d51p-3",
+              "value": 0.24897871389371543
+            },
+            "name": "seed_21: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.fde88d4c96d51p-3",
+              "value": 0.24897871389371543
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.cb5299f0c1636p-3",
+              "value": 0.22427864328362696
+            },
+            "name": "seed_22: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.cb5299f0c1636p-3",
+              "value": 0.22427864328362696
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.3800734e30cf9p-2",
+              "value": 0.30468921818483313
+            },
+            "name": "seed_23: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.3800734e30cf9p-2",
+              "value": 0.30468921818483313
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.1f2e56259dc82p-2",
+              "value": 0.2804501972636403
+            },
+            "name": "seed_24: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.1f2e56259dc82p-2",
+              "value": 0.2804501972636403
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.0000000000000p+0",
+              "value": 1.0
+            },
+            "name": "4/5",
+            "relation": ">=",
+            "result": true,
+            "threshold": 4,
+            "value": 5
+          },
+          {
+            "margin": {
+              "hex": "0x1.47b1cad9bc3dap-3",
+              "value": 0.1600070808122201
+            },
+            "name": ".8 medianY-medianX",
+            "relation": ">=",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.47b1cad9bc3dap-3",
+              "value": 0.1600070808122201
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.fc669ec56414cp-3",
+              "value": -0.2482426074971137
+            },
+            "name": "seed_20: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.fc669ec56414cp-3",
+              "value": -0.2482426074971137
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.fde88d4c96d51p-3",
+              "value": -0.24897871389371543
+            },
+            "name": "seed_21: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.fde88d4c96d51p-3",
+              "value": -0.24897871389371543
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.cb5299f0c1636p-3",
+              "value": -0.22427864328362696
+            },
+            "name": "seed_22: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.cb5299f0c1636p-3",
+              "value": -0.22427864328362696
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.3800734e30cf9p-2",
+              "value": -0.30468921818483313
+            },
+            "name": "seed_23: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.3800734e30cf9p-2",
+              "value": -0.30468921818483313
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.1f2e56259dc82p-2",
+              "value": -0.2804501972636403
+            },
+            "name": "seed_24: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.1f2e56259dc82p-2",
+              "value": -0.2804501972636403
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.0000000000000p+2",
+              "value": -4.0
+            },
+            "name": "reverse 4/5",
+            "relation": ">=",
+            "result": false,
+            "threshold": 4,
+            "value": 0
+          },
+          {
+            "margin": {
+              "hex": "-0x1.2ecc9062eb2cdp-2",
+              "value": -0.2957022247672228
+            },
+            "name": ".8 medianX-medianY",
+            "relation": ">=",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.2ecc9062eb2cdp-2",
+              "value": -0.2957022247672228
+            }
+          }
+        ],
+        "forward": true,
+        "k": 5,
+        "k_reverse": 0,
+        "median_X": {
+          "hex": "0x1.b382dc774338ap-3",
+          "value": 0.21265194167099494
+        },
+        "median_Y": {
+          "hex": "0x1.dd00e8929fa9ep-2",
+          "value": 0.46582377810401876
+        },
+        "missing": false,
+        "reverse": false
+      },
+      "8": {
+        "atomic": [
+          {
+            "margin": {
+              "hex": "0x1.3b88b1ca2b98fp+1",
+              "value": 2.4651090848121338
+            },
+            "name": "seed_20: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.3b88b1ca2b98fp+1",
+              "value": 2.4651090848121338
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.357d20fb7231bp+0",
+              "value": 1.2089405645257958
+            },
+            "name": "seed_21: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.357d20fb7231bp+0",
+              "value": 1.2089405645257958
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.a5f74415b97b8p+0",
+              "value": 1.648304229072421
+            },
+            "name": "seed_22: Y-X",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.a5f74415b97b8p+0",
+              "value": 1.648304229072421
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.f70268bcd9940p-9",
+              "value": -0.0038376572469359937
+            },
+            "name": "seed_23: Y-X",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.f70268bcd9940p-9",
+              "value": -0.0038376572469359937
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.dafd53d880cf0p-6",
+              "value": -0.02899106205042029
+            },
+            "name": "seed_24: Y-X",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.dafd53d880cf0p-6",
+              "value": -0.02899106205042029
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.0000000000000p+0",
+              "value": -1.0
+            },
+            "name": "4/5",
+            "relation": ">=",
+            "result": false,
+            "threshold": 4,
+            "value": 3
+          },
+          {
+            "margin": {
+              "hex": "0x1.bbd545bd2d7f8p-1",
+              "value": 0.8668615144185869
+            },
+            "name": ".8 medianY-medianX",
+            "relation": ">=",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.bbd545bd2d7f8p-1",
+              "value": 0.8668615144185869
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.3b88b1ca2b98fp+1",
+              "value": -2.4651090848121338
+            },
+            "name": "seed_20: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.3b88b1ca2b98fp+1",
+              "value": -2.4651090848121338
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.357d20fb7231bp+0",
+              "value": -1.2089405645257958
+            },
+            "name": "seed_21: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.357d20fb7231bp+0",
+              "value": -1.2089405645257958
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.a5f74415b97b8p+0",
+              "value": -1.648304229072421
+            },
+            "name": "seed_22: X-Y",
+            "relation": ">",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.a5f74415b97b8p+0",
+              "value": -1.648304229072421
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.f70268bcd9940p-9",
+              "value": 0.0038376572469359937
+            },
+            "name": "seed_23: X-Y",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.f70268bcd9940p-9",
+              "value": 0.0038376572469359937
+            }
+          },
+          {
+            "margin": {
+              "hex": "0x1.dafd53d880cf0p-6",
+              "value": 0.02899106205042029
+            },
+            "name": "seed_24: X-Y",
+            "relation": ">",
+            "result": true,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "0x1.dafd53d880cf0p-6",
+              "value": 0.02899106205042029
+            }
+          },
+          {
+            "margin": {
+              "hex": "-0x1.0000000000000p+1",
+              "value": -2.0
+            },
+            "name": "reverse 4/5",
+            "relation": ">=",
+            "result": false,
+            "threshold": 4,
+            "value": 2
+          },
+          {
+            "margin": {
+              "hex": "-0x1.2fbbdcd075343p+0",
+              "value": -1.1864603051119083
+            },
+            "name": ".8 medianX-medianY",
+            "relation": ">=",
+            "result": false,
+            "threshold": {
+              "hex": "0x0.0p+0",
+              "value": 0.0
+            },
+            "value": {
+              "hex": "-0x1.2fbbdcd075343p+0",
+              "value": -1.1864603051119083
+            }
+          }
+        ],
+        "forward": false,
+        "k": 3,
+        "k_reverse": 2,
+        "median_X": {
+          "hex": "0x1.d43bdcee9bde7p-3",
+          "value": 0.22862980464149915
+        },
+        "median_Y": {
+          "hex": "0x1.5e8ea61b84ca7p+0",
+          "value": 1.3693641488251076
+        },
+        "missing": false,
+        "reverse": false
+      }
+    },
+    "reverse": false
+  },
+  "counts": {},
+  "missing": [],
+  "prediction_id": "P-S3.1",
+  "source": "MAIN_SUPPLEMENT_S3_DRAFT.md:71,75"
+}

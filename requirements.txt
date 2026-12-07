@@ -1,0 +1,4 @@
+# Exact versions used for the recorded bitwise-reproducible runs (Python 3.11.0)
+numpy==2.4.4
+numba==0.68.1
+scipy==1.17.1

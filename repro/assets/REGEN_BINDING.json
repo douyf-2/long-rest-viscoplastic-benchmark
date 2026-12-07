@@ -1,0 +1,41 @@
+{
+  "invocation": {
+    "gate": 0.0001,
+    "time_error_min": null,
+    "sample": false
+  },
+  "v2_command": "python -I -B execution_stage3/opening_v2/generate.py --generate --workers 12",
+  "pilot_inventory": {
+    "file": "MAIN_PILOT_EXPOSURE_INVENTORY_ZH.md",
+    "sha256": "cbbaae3cb22b4b83bff0166537e63a32fb3cc46ff2f1b0a79da535f8bd8d4c72"
+  },
+  "parameter_sha256": "9af33d2897ae33d4c35fcc0719555a65f38c5af19eb422784e75f8b613874c8c",
+  "test_lock_sha256": "78e47ca93be7e48c431f3a2a0764b72991e305b5592c3fef6b8f5fc030bb410c",
+  "truth_sha256": {
+    "09": "bda1141a3707c05f95a681fce7d826345339d17906d5e5cb72a4c37c30d0730c",
+    "10": "b7606d4d0d956bc6fccbb0abd77f7441a5cf03d5a81f6ab5a54803bdd29fd4ce",
+    "11": "16094cd11e82361e749b1f5e4839282aa589b81b9dccaeaae5ad62176ee2c724",
+    "12": "8ab518daf5642ed0a316e17b6f0a364b63c5347ec161d7dbe00f33cce12274ba"
+  },
+  "generator_code_sha256": {
+    "execution_stage3/opening_v2/generate.py": "b9c704d538a6777b229493f0a5c0969cc87c9f691f99e06eece96bba5580d7eb",
+    "execution_stage3/opening_v2/paths.py": "455b27d16dfce5eddea413d7452c5ca3e47351ced6be38447b3dfcab8aeadd3b",
+    "execution_stage3/opening_v2/__init__.py": "1d6b6442e6e799dbe592533dc74a6c63ca7e10b855ae0fb4479b99f2f5949f87",
+    "generate_datasets.py": "9cbaeb26a8aec30d312d168e98129278118ab29a020f3fb318a94017b8cc0597",
+    "execution_stage1/check_seals.py": "dca248b25fef6417eee8f80964b14a04c21fc76b1fe0c71d46839a93bfdf9364",
+    "execution_stage1/common.py": "45bd2d81c03d3315c17810936d738390db8bfb7a460a1cb071fb53fa3c4ed97f",
+    "execution_stage1/dataset_paths.py": "6a4d965458f00dca4dedbd5ae7df9792325364a62e5e91ade7236daa4401823c",
+    "execution_stage1/m1_continuous_reference.py": "0b5579bc41201b10549b426720832f4aa95505b257374dc00b9f6f5cd0ef9fdd",
+    "m1/m1_model.py": "258fd2c3b15b2a1fb98dd33604fb5a2704f4e94909c09732340bf70f51200607",
+    "m1/m1_reference.py": "df727ed9053d2ac3494806ace41034d2ab494fd6af461e45a0c1390a35d0cd31",
+    "m1/run_verification.py": "2adfa893b101a78300c40ada5985570e84f7c56bfbb2ae3ab66a54cc1e9f8824",
+    "m1s/a2_gates.py": "718e9a91b6dc51f2147f2f4d6e588a92473785937b39b45cb6d0b2431c1f6a76",
+    "m1s/a3_solvers.py": "1cd057831064f73505a8f22a5d0c8019dd01b2370e9e9fbff425f20792fdd9c4",
+    "m1s/m1s_adapter.py": "a9e73291e8dd1a19f2e3d9bd6ffffa8d1af93a1b667af8ad34ef256e59b4c20d",
+    "m1s/m1s_reference.py": "9f9f831b6cfe766ce742f3fa5d8c1aac9176fa7d45f81a0a0fe95ca0d934d144",
+    "m1s/run_verification.py": "603b5fcd635f85954956f4bb4a040017c6e0123bfb4bd51a1c69419da68ed103",
+    "m2/verification_paths.py": "90262244187edd7a16a889173f9ea546080e2070fe5894ecc25db6dda63a70c7",
+    "m3/m3_model.py": "f069b0cf52282135f5726fb43ab3238744eefee4b72affddcdd43aee5c2442c9",
+    "m3/m3_reference.py": "45b9955a6e9f406dbcc38bbceccf0f1a9e87092073bc862c9a0dfc352cab4f77"
+  }
+}

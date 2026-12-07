@@ -1,0 +1,447 @@
+path,value,value_hex,type
+/atomic,[],,empty_list
+/categories,[],,empty_list
+/header[0],path,,str
+/header[1],value,,str
+/label,Supplementary prospective test (SUPP_GRU_DT_V1),,str
+/notes[0],"Supplementary prospective test (SUPP_GRU_DT_V1): a separate section; it changes no main decision, table or figure.",,str
+/rows[0]/path,/F0/UT200_tier,,str
+/rows[0]/value,no Δt effect,,str
+/rows[1]/path,/F0/delta,,str
+/rows[1]/value,0.18,0x1.70a3d70a3d70ap-3,float_hex
+/rows[2]/path,/F0/overall/by_ut/1000,,str
+/rows[2]/value,no Δt effect,,str
+/rows[3]/path,/F0/overall/by_ut/20,,str
+/rows[3]/value,no Δt effect,,str
+/rows[4]/path,/F0/overall/by_ut/200,,str
+/rows[4]/value,no Δt effect,,str
+/rows[5]/path,/F0/overall/by_ut/5,,str
+/rows[5]/value,no Δt effect,,str
+/rows[6]/path,/F0/overall/by_ut/50,,str
+/rows[6]/value,no Δt effect,,str
+/rows[7]/path,/F0/overall/counts/no Δt effect,,str
+/rows[7]/value,5,,int
+/rows[8]/path,/F0/overall/counts/partial Δt contribution,,str
+/rows[8]/value,0,,int
+/rows[9]/path,/F0/overall/counts/mainly from Δt,,str
+/rows[9]/value,0,,int
+/rows[10]/path,/F0/overall/verdict,,str
+/rows[10]/value,no Δt effect,,str
+/rows[11]/path,/F0/per_UT/10/R,,str
+/rows[11]/value,0.894617089898216,0x1.ca0b404f1c6e6p-1,float_hex
+/rows[12]/path,/F0/per_UT/10/R_C_descriptive,,str
+/rows[12]/value,0.8822736226146332,0x1.c3b95e4681affp-1,float_hex
+/rows[13]/path,/F0/per_UT/10/R_C_tier_descriptive,,str
+/rows[13]/value,no Δt effect,,str
+/rows[14]/path,/F0/per_UT/10/margins/log10R,,str
+/rows[14]/value,-0.048362809743063104,-0x1.8c3029c60d526p-5,float_hex
+/rows[15]/path,/F0/per_UT/10/margins/log10R+2delta,,str
+/rows[15]/value,0.31163719025693687,0x1.3f1dd1d17bc65p-2,float_hex
+/rows[16]/path,/F0/per_UT/10/margins/log10R+delta,,str
+/rows[16]/value,0.13163719025693688,0x1.0d97cc98ba1c0p-3,float_hex
+/rows[17]/path,/F0/per_UT/10/margins/log10R-delta,,str
+/rows[17]/value,-0.2283628097430631,-0x1.d3afe17bc0c54p-3,float_hex
+/rows[18]/path,/F0/per_UT/10/median_e_C_D,,str
+/rows[18]/value,0.12437407842308897,0x1.fd6fac74c1c45p-4,float_hex
+/rows[19]/path,/F0/per_UT/10/median_e_C_Dp,,str
+/rows[19]/value,0.10973196872969518,0x1.c1764f1050d62p-4,float_hex
+/rows[20]/path,/F0/per_UT/10/median_e_L_D,,str
+/rows[20]/value,0.12084165783398892,0x1.eef7a98643318p-4,float_hex
+/rows[21]/path,/F0/per_UT/10/median_e_L_Dp,,str
+/rows[21]/value,0.10810701226991913,0x1.bace6b22ae617p-4,float_hex
+/rows[22]/path,/F0/per_UT/10/role,,str
+/rows[22]/value,descriptive,,str
+/rows[23]/path,/F0/per_UT/10/tier,,str
+/rows[23]/value,no Δt effect,,str
+/rows[24]/path,/F0/per_UT/1000/R,,str
+/rows[24]/value,0.9921829823481173,0x1.fbff6869aa731p-1,float_hex
+/rows[25]/path,/F0/per_UT/1000/R_C_descriptive,,str
+/rows[25]/value,0.9895871083084739,0x1.faab295574ca3p-1,float_hex
+/rows[26]/path,/F0/per_UT/1000/R_C_tier_descriptive,,str
+/rows[26]/value,no Δt effect,,str
+/rows[27]/path,/F0/per_UT/1000/margins/log10R,,str
+/rows[27]/value,-0.0034082261364474604,-0x1.beb917963a656p-9,float_hex
+/rows[28]/path,/F0/per_UT/1000/margins/log10R+2delta,,str
+/rows[28]/value,0.3565917738635525,0x1.6d2664db10fbdp-2,float_hex
+/rows[29]/path,/F0/per_UT/1000/margins/log10R+delta,,str
+/rows[29]/value,0.17659177386355254,0x1.69a8f2abe4871p-3,float_hex
+/rows[30]/path,/F0/per_UT/1000/margins/log10R-delta,,str
+/rows[30]/value,-0.18340822613644744,-0x1.779ebb68965a3p-3,float_hex
+/rows[31]/path,/F0/per_UT/1000/median_e_C_D,,str
+/rows[31]/value,0.20264960376204072,0x1.9f06c165a480ap-3,float_hex
+/rows[32]/path,/F0/per_UT/1000/median_e_C_Dp,,str
+/rows[32]/value,0.2005394353867359,0x1.9ab46b645acccp-3,float_hex
+/rows[33]/path,/F0/per_UT/1000/median_e_L_D,,str
+/rows[33]/value,0.20120158748598949,0x1.9c0f93f13eaf4p-3,float_hex
+/rows[34]/path,/F0/per_UT/1000/median_e_L_Dp,,str
+/rows[34]/value,0.19962879112502468,0x1.98d6fac9c6a5ep-3,float_hex
+/rows[35]/path,/F0/per_UT/1000/role,,str
+/rows[35]/value,boolean,,str
+/rows[36]/path,/F0/per_UT/1000/tier,,str
+/rows[36]/value,no Δt effect,,str
+/rows[37]/path,/F0/per_UT/20/R,,str
+/rows[37]/value,0.9216254806459422,0x1.d7df4b8511b77p-1,float_hex
+/rows[38]/path,/F0/per_UT/20/R_C_descriptive,,str
+/rows[38]/value,0.9177589135895188,0x1.d5e47f0ef57d8p-1,float_hex
+/rows[39]/path,/F0/per_UT/20/R_C_tier_descriptive,,str
+/rows[39]/value,no Δt effect,,str
+/rows[40]/path,/F0/per_UT/20/margins/log10R,,str
+/rows[40]/value,-0.035445526595611954,-0x1.225ea830909a0p-5,float_hex
+/rows[41]/path,/F0/per_UT/20/margins/log10R+2delta,,str
+/rows[41]/value,0.32455447340438803,0x1.4c5802042b5d6p-2,float_hex
+/rows[42]/path,/F0/per_UT/20/margins/log10R+delta,,str
+/rows[42]/value,0.14455447340438804,0x1.280c2cfe194a2p-3,float_hex
+/rows[43]/path,/F0/per_UT/20/margins/log10R-delta,,str
+/rows[43]/value,-0.21544552659561195,-0x1.b93b811661972p-3,float_hex
+/rows[44]/path,/F0/per_UT/20/median_e_C_D,,str
+/rows[44]/value,0.1881195472719129,0x1.8144d23a2b66bp-3,float_hex
+/rows[45]/path,/F0/per_UT/20/median_e_C_Dp,,str
+/rows[45]/value,0.1726483913292229,0x1.61957ad3ba69fp-3,float_hex
+/rows[46]/path,/F0/per_UT/20/median_e_L_D,,str
+/rows[46]/value,0.18747234611863942,0x1.7ff1805bdf209p-3,float_hex
+/rows[47]/path,/F0/per_UT/20/median_e_L_Dp,,str
+/rows[47]/value,0.17277929109941348,0x1.61da1be595988p-3,float_hex
+/rows[48]/path,/F0/per_UT/20/role,,str
+/rows[48]/value,boolean,,str
+/rows[49]/path,/F0/per_UT/20/tier,,str
+/rows[49]/value,no Δt effect,,str
+/rows[50]/path,/F0/per_UT/200/R,,str
+/rows[50]/value,0.9528036839669739,0x1.e7d5e26c4afe7p-1,float_hex
+/rows[51]/path,/F0/per_UT/200/R_C_descriptive,,str
+/rows[51]/value,0.9744806905698938,0x1.f2ef22112991bp-1,float_hex
+/rows[52]/path,/F0/per_UT/200/R_C_tier_descriptive,,str
+/rows[52]/value,no Δt effect,,str
+/rows[53]/path,/F0/per_UT/200/margins/log10R,,str
+/rows[53]/value,-0.020996572344511428,-0x1.580201e30ebd5p-6,float_hex
+/rows[54]/path,/F0/per_UT/200/margins/log10R+2delta,,str
+/rows[54]/value,0.3390034276554886,0x1.5b23b6ec0c84dp-2,float_hex
+/rows[55]/path,/F0/per_UT/200/margins/log10R+delta,,str
+/rows[55]/value,0.15900342765548856,0x1.45a396cddb98fp-3,float_hex
+/rows[56]/path,/F0/per_UT/200/margins/log10R-delta,,str
+/rows[56]/value,-0.20099657234451143,-0x1.9ba417469f485p-3,float_hex
+/rows[57]/path,/F0/per_UT/200/median_e_C_D,,str
+/rows[57]/value,0.1904704149383453,0x1.86155a58203ddp-3,float_hex
+/rows[58]/path,/F0/per_UT/200/median_e_C_Dp,,str
+/rows[58]/value,0.18560974148225295,0x1.7c20f5cbe1e04p-3,float_hex
+/rows[59]/path,/F0/per_UT/200/median_e_L_D,,str
+/rows[59]/value,0.1894286219900315,0x1.83f32742fcfe3p-3,float_hex
+/rows[60]/path,/F0/per_UT/200/median_e_L_Dp,,str
+/rows[60]/value,0.18048828888088933,0x1.71a3d8106f73dp-3,float_hex
+/rows[61]/path,/F0/per_UT/200/role,,str
+/rows[61]/value,boolean,,str
+/rows[62]/path,/F0/per_UT/200/tier,,str
+/rows[62]/value,no Δt effect,,str
+/rows[63]/path,/F0/per_UT/5/R,,str
+/rows[63]/value,0.9381786962498954,0x1.e058f54464f9dp-1,float_hex
+/rows[64]/path,/F0/per_UT/5/R_C_descriptive,,str
+/rows[64]/value,0.9646994640507703,0x1.eded16912231dp-1,float_hex
+/rows[65]/path,/F0/per_UT/5/R_C_tier_descriptive,,str
+/rows[65]/value,no Δt effect,,str
+/rows[66]/path,/F0/per_UT/5/margins/log10R,,str
+/rows[66]/value,-0.02771443304539404,-0x1.c612c1e3a854ap-6,float_hex
+/rows[67]/path,/F0/per_UT/5/margins/log10R+2delta,,str
+/rows[67]/value,0.3322855669546059,0x1.5442aaec02eb5p-2,float_hex
+/rows[68]/path,/F0/per_UT/5/margins/log10R+delta,,str
+/rows[68]/value,0.15228556695460596,0x1.37e17ecdc8661p-3,float_hex
+/rows[69]/path,/F0/per_UT/5/margins/log10R-delta,,str
+/rows[69]/value,-0.20771443304539403,-0x1.a9662f46b27b3p-3,float_hex
+/rows[70]/path,/F0/per_UT/5/median_e_C_D,,str
+/rows[70]/value,0.06797567342255964,0x1.166da8e460222p-4,float_hex
+/rows[71]/path,/F0/per_UT/5/median_e_C_Dp,,str
+/rows[71]/value,0.06557609571923348,0x1.0c998528372fep-4,float_hex
+/rows[72]/path,/F0/per_UT/5/median_e_L_D,,str
+/rows[72]/value,0.06575226547224446,0x1.0d523f5d758e1p-4,float_hex
+/rows[73]/path,/F0/per_UT/5/median_e_L_Dp,,str
+/rows[73]/value,0.061687374696227315,0x1.f957cd1caf430p-5,float_hex
+/rows[74]/path,/F0/per_UT/5/role,,str
+/rows[74]/value,boolean,,str
+/rows[75]/path,/F0/per_UT/5/tier,,str
+/rows[75]/value,no Δt effect,,str
+/rows[76]/path,/F0/per_UT/50/R,,str
+/rows[76]/value,1.0923487241464958,0x1.17a42a7e0959bp+0,float_hex
+/rows[77]/path,/F0/per_UT/50/R_C_descriptive,,str
+/rows[77]/value,1.0586393294772745,0x1.0f02fcb25d405p+0,float_hex
+/rows[78]/path,/F0/per_UT/50/R_C_tier_descriptive,,str
+/rows[78]/value,no Δt effect,,str
+/rows[79]/path,/F0/per_UT/50/margins/log10R,,str
+/rows[79]/value,0.03836130576384818,0x1.3a417d3600b0ap-5,float_hex
+/rows[80]/path,/F0/per_UT/50/margins/log10R+2delta,,str
+/rows[80]/value,0.39836130576384815,0x1.97ec06b0fd86bp-2,float_hex
+/rows[81]/path,/F0/per_UT/50/margins/log10R+delta,,str
+/rows[81]/value,0.21836130576384816,0x1.bf343657bd9ccp-3,float_hex
+/rows[82]/path,/F0/per_UT/50/margins/log10R-delta,,str
+/rows[82]/value,-0.14163869423615183,-0x1.221377bcbd448p-3,float_hex
+/rows[83]/path,/F0/per_UT/50/median_e_C_D,,str
+/rows[83]/value,0.1952130334903869,0x1.8fcbd9d4c0d95p-3,float_hex
+/rows[84]/path,/F0/per_UT/50/median_e_C_Dp,,str
+/rows[84]/value,0.20666019487948792,0x1.a73d75d3239bfp-3,float_hex
+/rows[85]/path,/F0/per_UT/50/median_e_L_D,,str
+/rows[85]/value,0.19459816168749475,0x1.8e897b2279e07p-3,float_hex
+/rows[86]/path,/F0/per_UT/50/median_e_L_Dp,,str
+/rows[86]/value,0.2125690536405884,0x1.b357676c39567p-3,float_hex
+/rows[87]/path,/F0/per_UT/50/role,,str
+/rows[87]/value,boolean,,str
+/rows[88]/path,/F0/per_UT/50/tier,,str
+/rows[88]/value,no Δt effect,,str
+/rows[89]/path,/F0/rising_D_descriptive/margins/log10ratio_minus_delta,,str
+/rows[89]/value,0.3057206821024309,0x1.390ed7ad5cee7p-2,float_hex
+/rows[90]/path,/F0/rising_D_descriptive/margins/rho_minus_0p8,,str
+/rows[90]/value,0.09999999999999998,0x1.9999999999998p-4,float_hex
+/rows[91]/path,/F0/rising_D_descriptive/ratio,,str
+/rows[91]/value,3.059994755175718,0x1.87ade87bb4a36p+1,float_hex
+/rows[92]/path,/F0/rising_D_descriptive/result,,str
+/rows[92]/value,still rising,,str
+/rows[93]/path,/F0/rising_D_descriptive/rho,,str
+/rows[93]/value,0.9,0x1.ccccccccccccdp-1,float_hex
+/rows[94]/path,/F0/rising_Dp/margins/log10ratio_minus_delta,,str
+/rows[94]/value,0.3300268890113774,0x1.51f2919c6afedp-2,float_hex
+/rows[95]/path,/F0/rising_Dp/margins/rho_minus_0p8,,str
+/rows[95]/value,-0.10000000000000009,-0x1.99999999999a0p-4,float_hex
+/rows[96]/path,/F0/rising_Dp/ratio,,str
+/rows[96]/value,3.2361369260415875,0x1.9e39bc1b5d00ep+1,float_hex
+/rows[97]/path,/F0/rising_Dp/result,,str
+/rows[97]/value,uncertain,,str
+/rows[98]/path,/F0/rising_Dp/rho,,str
+/rows[98]/value,0.7,0x1.6666666666666p-1,float_hex
+/rows[99]/path,/S1/UT200_tier,,str
+/rows[99]/value,no Δt effect,,str
+/rows[100]/path,/S1/delta,,str
+/rows[100]/value,0.212,0x1.b22d0e5604189p-3,float_hex
+/rows[101]/path,/S1/overall/by_ut/200,,str
+/rows[101]/value,no Δt effect,,str
+/rows[102]/path,/S1/overall/counts,,str
+/rows[102]/value,null,,null
+/rows[103]/path,/S1/overall/verdict,,str
+/rows[103]/value,no Δt effect,,str
+/rows[104]/path,/S1/per_UT/200/R,,str
+/rows[104]/value,1.0296687157662532,0x1.07985e73ee2d3p+0,float_hex
+/rows[105]/path,/S1/per_UT/200/R_C_descriptive,,str
+/rows[105]/value,1.0385998352363308,0x1.09e1adc5f8956p+0,float_hex
+/rows[106]/path,/S1/per_UT/200/R_C_tier_descriptive,,str
+/rows[106]/value,no Δt effect,,str
+/rows[107]/path,/S1/per_UT/200/margins/log10R,,str
+/rows[107]/value,0.012697517853485647,0x1.a0127ff5e6817p-7,float_hex
+/rows[108]/path,/S1/per_UT/200/margins/log10R+2delta,,str
+/rows[108]/value,0.43669751785348565,0x1.bf2da255b34cap-2,float_hex
+/rows[109]/path,/S1/per_UT/200/margins/log10R+delta,,str
+/rows[109]/value,0.22469751785348563,0x1.cc2e36556280ap-3,float_hex
+/rows[110]/path,/S1/per_UT/200/margins/log10R-delta,,str
+/rows[110]/value,-0.19930248214651436,-0x1.982be656a5b08p-3,float_hex
+/rows[111]/path,/S1/per_UT/200/median_e_C_D,,str
+/rows[111]/value,0.352052451356818,0x1.688070143776dp-2,float_hex
+/rows[112]/path,/S1/per_UT/200/median_e_C_Dp,,str
+/rows[112]/value,0.36564161797373756,0x1.766ac19d03d17p-2,float_hex
+/rows[113]/path,/S1/per_UT/200/median_e_L_D,,str
+/rows[113]/value,0.352477093797203,0x1.68efc159caddbp-2,float_hex
+/rows[114]/path,/S1/per_UT/200/median_e_L_Dp,,str
+/rows[114]/value,0.36293463650718716,0x1.73a52329893bap-2,float_hex
+/rows[115]/path,/S1/per_UT/200/role,,str
+/rows[115]/value,boolean,,str
+/rows[116]/path,/S1/per_UT/200/tier,,str
+/rows[116]/value,no Δt effect,,str
+/rows[117]/path,/main/UT200_tier,,str
+/rows[117]/value,no Δt effect,,str
+/rows[118]/path,/main/delta,,str
+/rows[118]/value,0.125,0x1.0000000000000p-3,float_hex
+/rows[119]/path,/main/overall/by_ut/1000,,str
+/rows[119]/value,no Δt effect,,str
+/rows[120]/path,/main/overall/by_ut/20,,str
+/rows[120]/value,worse after limiting,,str
+/rows[121]/path,/main/overall/by_ut/200,,str
+/rows[121]/value,no Δt effect,,str
+/rows[122]/path,/main/overall/by_ut/5,,str
+/rows[122]/value,no Δt effect,,str
+/rows[123]/path,/main/overall/by_ut/50,,str
+/rows[123]/value,no Δt effect,,str
+/rows[124]/path,/main/overall/counts/no Δt effect,,str
+/rows[124]/value,4,,int
+/rows[125]/path,/main/overall/counts/partial Δt contribution,,str
+/rows[125]/value,0,,int
+/rows[126]/path,/main/overall/counts/mainly from Δt,,str
+/rows[126]/value,0,,int
+/rows[127]/path,/main/overall/verdict,,str
+/rows[127]/value,no Δt effect,,str
+/rows[128]/path,/main/per_UT/10/R,,str
+/rows[128]/value,1.3323506508100667,0x1.5514eea80896ep+0,float_hex
+/rows[129]/path,/main/per_UT/10/R_C_descriptive,,str
+/rows[129]/value,1.3448452255212608,0x1.5847c6d5cba9dp+0,float_hex
+/rows[130]/path,/main/per_UT/10/R_C_tier_descriptive,,str
+/rows[130]/value,worse after limiting,,str
+/rows[131]/path,/main/per_UT/10/margins/log10R,,str
+/rows[131]/value,0.12461853840086914,0x1.fe70022e834a2p-4,float_hex
+/rows[132]/path,/main/per_UT/10/margins/log10R+2delta,,str
+/rows[132]/value,0.3746185384008691,0x1.7f9c008ba0d28p-2,float_hex
+/rows[133]/path,/main/per_UT/10/margins/log10R+delta,,str
+/rows[133]/value,0.24961853840086914,0x1.ff38011741a51p-3,float_hex
+/rows[134]/path,/main/per_UT/10/margins/log10R-delta,,str
+/rows[134]/value,-0.00038146159913085564,-0x1.8ffdd17cb5e00p-12,float_hex
+/rows[135]/path,/main/per_UT/10/median_e_C_D,,str
+/rows[135]/value,0.12665458594300244,0x1.03637ac41be32p-3,float_hex
+/rows[136]/path,/main/per_UT/10/median_e_C_Dp,,str
+/rows[136]/value,0.17033081519581902,0x1.5cd6670622f1bp-3,float_hex
+/rows[137]/path,/main/per_UT/10/median_e_L_D,,str
+/rows[137]/value,0.1231218974996136,0x1.f84eaab2eab83p-4,float_hex
+/rows[138]/path,/main/per_UT/10/median_e_L_Dp,,str
+/rows[138]/value,0.1640415402625805,0x1.4ff502d4e7efep-3,float_hex
+/rows[139]/path,/main/per_UT/10/role,,str
+/rows[139]/value,descriptive,,str
+/rows[140]/path,/main/per_UT/10/tier,,str
+/rows[140]/value,no Δt effect,,str
+/rows[141]/path,/main/per_UT/1000/R,,str
+/rows[141]/value,1.021920182143839,0x1.059c8fa16e1e7p+0,float_hex
+/rows[142]/path,/main/per_UT/1000/R_C_descriptive,,str
+/rows[142]/value,1.019269967222438,0x1.04eee06703eedp+0,float_hex
+/rows[143]/path,/main/per_UT/1000/R_C_tier_descriptive,,str
+/rows[143]/value,no Δt effect,,str
+/rows[144]/path,/main/per_UT/1000/margins/log10R,,str
+/rows[144]/value,0.009416976221199169,0x1.34935272d96b3p-7,float_hex
+/rows[145]/path,/main/per_UT/1000/margins/log10R+2delta,,str
+/rows[145]/value,0.2594169762211992,0x1.09a49a9396cb6p-2,float_hex
+/rows[146]/path,/main/per_UT/1000/margins/log10R+delta,,str
+/rows[146]/value,0.13441697622119916,0x1.134935272d96bp-3,float_hex
+/rows[147]/path,/main/per_UT/1000/margins/log10R-delta,,str
+/rows[147]/value,-0.11558302377880084,-0x1.d96d95b1a4d2ap-4,float_hex
+/rows[148]/path,/main/per_UT/1000/median_e_C_D,,str
+/rows[148]/value,0.4458904927684473,0x1.c897847026b68p-2,float_hex
+/rows[149]/path,/main/per_UT/1000/median_e_C_Dp,,str
+/rows[149]/value,0.45448278794889196,0x1.d163ef9b57718p-2,float_hex
+/rows[150]/path,/main/per_UT/1000/median_e_L_D,,str
+/rows[150]/value,0.43835905469081604,0x1.c0e1322f35ca8p-2,float_hex
+/rows[151]/path,/main/per_UT/1000/median_e_L_Dp,,str
+/rows[151]/value,0.44796796501403985,0x1.cab81d3d905b5p-2,float_hex
+/rows[152]/path,/main/per_UT/1000/role,,str
+/rows[152]/value,boolean,,str
+/rows[153]/path,/main/per_UT/1000/tier,,str
+/rows[153]/value,no Δt effect,,str
+/rows[154]/path,/main/per_UT/20/R,,str
+/rows[154]/value,1.366326886997965,0x1.5dc7994f4d3f5p+0,float_hex
+/rows[155]/path,/main/per_UT/20/R_C_descriptive,,str
+/rows[155]/value,1.3537483102361783,0x1.5a8f3fcf7aca3p+0,float_hex
+/rows[156]/path,/main/per_UT/20/R_C_tier_descriptive,,str
+/rows[156]/value,worse after limiting,,str
+/rows[157]/path,/main/per_UT/20/margins/log10R,,str
+/rows[157]/value,0.1355546145986813,0x1.159da8642f8e2p-3,float_hex
+/rows[158]/path,/main/per_UT/20/margins/log10R+2delta,,str
+/rows[158]/value,0.3855546145986813,0x1.8aced43217c71p-2,float_hex
+/rows[159]/path,/main/per_UT/20/margins/log10R+delta,,str
+/rows[159]/value,0.2605546145986813,0x1.0aced43217c71p-2,float_hex
+/rows[160]/path,/main/per_UT/20/margins/log10R-delta,,str
+/rows[160]/value,0.010554614598681289,0x1.59da8642f8e20p-7,float_hex
+/rows[161]/path,/main/per_UT/20/median_e_C_D,,str
+/rows[161]/value,0.20448101418137607,0x1.a2c6f1247ed13p-3,float_hex
+/rows[162]/path,/main/per_UT/20/median_e_C_Dp,,str
+/rows[162]/value,0.27681582742341787,0x1.1b759bb731ee1p-2,float_hex
+/rows[163]/path,/main/per_UT/20/median_e_L_D,,str
+/rows[163]/value,0.20119694847349576,0x1.9c0d254dfd423p-3,float_hex
+/rows[164]/path,/main/per_UT/20/median_e_L_Dp,,str
+/rows[164]/value,0.27490080028128144,0x1.197f986b68c99p-2,float_hex
+/rows[165]/path,/main/per_UT/20/role,,str
+/rows[165]/value,boolean,,str
+/rows[166]/path,/main/per_UT/20/tier,,str
+/rows[166]/value,worse after limiting,,str
+/rows[167]/path,/main/per_UT/200/R,,str
+/rows[167]/value,0.986264631497857,0x1.f8f7ad82f8361p-1,float_hex
+/rows[168]/path,/main/per_UT/200/R_C_descriptive,,str
+/rows[168]/value,1.0096130397641576,0x1.0276000b66f6ep+0,float_hex
+/rows[169]/path,/main/per_UT/200/R_C_tier_descriptive,,str
+/rows[169]/value,no Δt effect,,str
+/rows[170]/path,/main/per_UT/200/margins/log10R,,str
+/rows[170]/value,-0.006006540860701623,-0x1.89a5088f0d97dp-8,float_hex
+/rows[171]/path,/main/per_UT/200/margins/log10R+2delta,,str
+/rows[171]/value,0.24399345913929837,0x1.f3b2d7bb87934p-3,float_hex
+/rows[172]/path,/main/per_UT/200/margins/log10R+delta,,str
+/rows[172]/value,0.11899345913929837,0x1.e765af770f268p-4,float_hex
+/rows[173]/path,/main/per_UT/200/margins/log10R-delta,,str
+/rows[173]/value,-0.13100654086070163,-0x1.0c4d2844786ccp-3,float_hex
+/rows[174]/path,/main/per_UT/200/median_e_C_D,,str
+/rows[174]/value,0.42283988897061797,0x1.b0fcf09a4ad44p-2,float_hex
+/rows[175]/path,/main/per_UT/200/median_e_C_Dp,,str
+/rows[175]/value,0.42690466563716456,0x1.b5267f25af8d2p-2,float_hex
+/rows[176]/path,/main/per_UT/200/median_e_L_D,,str
+/rows[176]/value,0.42469048103071183,0x1.b2e20fbbcc33ap-2,float_hex
+/rows[177]/path,/main/per_UT/200/median_e_L_Dp,,str
+/rows[177]/value,0.41885720077440264,0x1.ace8e6ec14a63p-2,float_hex
+/rows[178]/path,/main/per_UT/200/role,,str
+/rows[178]/value,boolean,,str
+/rows[179]/path,/main/per_UT/200/tier,,str
+/rows[179]/value,no Δt effect,,str
+/rows[180]/path,/main/per_UT/5/R,,str
+/rows[180]/value,1.1789815816923002,0x1.2dd1bca7f46c9p+0,float_hex
+/rows[181]/path,/main/per_UT/5/R_C_descriptive,,str
+/rows[181]/value,1.1451014618186204,0x1.25255e911cde5p+0,float_hex
+/rows[182]/path,/main/per_UT/5/R_C_tier_descriptive,,str
+/rows[182]/value,no Δt effect,,str
+/rows[183]/path,/main/per_UT/5/margins/log10R,,str
+/rows[183]/value,0.07150702050485967,0x1.24e48ba80b5c7p-4,float_hex
+/rows[184]/path,/main/per_UT/5/margins/log10R+2delta,,str
+/rows[184]/value,0.3215070205048597,0x1.493922ea02d72p-2,float_hex
+/rows[185]/path,/main/per_UT/5/margins/log10R+delta,,str
+/rows[185]/value,0.1965070205048597,0x1.927245d405ae4p-3,float_hex
+/rows[186]/path,/main/per_UT/5/margins/log10R-delta,,str
+/rows[186]/value,-0.05349297949514033,-0x1.b636e8afe9472p-5,float_hex
+/rows[187]/path,/main/per_UT/5/median_e_C_D,,str
+/rows[187]/value,0.07552769681737571,0x1.355c87bc5d851p-4,float_hex
+/rows[188]/path,/main/per_UT/5/median_e_C_Dp,,str
+/rows[188]/value,0.08648687603337049,0x1.624010018b65ap-4,float_hex
+/rows[189]/path,/main/per_UT/5/median_e_L_D,,str
+/rows[189]/value,0.07059447774204314,0x1.2127acd2e2684p-4,float_hex
+/rows[190]/path,/main/per_UT/5/median_e_L_Dp,,str
+/rows[190]/value,0.08322958902705589,0x1.54e88caee4407p-4,float_hex
+/rows[191]/path,/main/per_UT/5/role,,str
+/rows[191]/value,boolean,,str
+/rows[192]/path,/main/per_UT/5/tier,,str
+/rows[192]/value,no Δt effect,,str
+/rows[193]/path,/main/per_UT/50/R,,str
+/rows[193]/value,1.091317063039188,0x1.17608e1751f0fp+0,float_hex
+/rows[194]/path,/main/per_UT/50/R_C_descriptive,,str
+/rows[194]/value,1.1191689556294515,0x1.1e81db4f20811p+0,float_hex
+/rows[195]/path,/main/per_UT/50/R_C_tier_descriptive,,str
+/rows[195]/value,no Δt effect,,str
+/rows[196]/path,/main/per_UT/50/margins/log10R,,str
+/rows[196]/value,0.03795094556856341,0x1.36e4e6c237585p-5,float_hex
+/rows[197]/path,/main/per_UT/50/margins/log10R+2delta,,str
+/rows[197]/value,0.28795094556856343,0x1.26dc9cd846eb1p-2,float_hex
+/rows[198]/path,/main/per_UT/50/margins/log10R+delta,,str
+/rows[198]/value,0.1629509455685634,0x1.4db939b08dd61p-3,float_hex
+/rows[199]/path,/main/per_UT/50/margins/log10R-delta,,str
+/rows[199]/value,-0.0870490544314366,-0x1.648d8c9ee453ep-4,float_hex
+/rows[200]/path,/main/per_UT/50/median_e_C_D,,str
+/rows[200]/value,0.3441241161930246,0x1.60621283417abp-2,float_hex
+/rows[201]/path,/main/per_UT/50/median_e_C_Dp,,str
+/rows[201]/value,0.3851330277266553,0x1.8a604ffac822fp-2,float_hex
+/rows[202]/path,/main/per_UT/50/median_e_L_D,,str
+/rows[202]/value,0.3410188688882151,0x1.5d340ce4c6726p-2,float_hex
+/rows[203]/path,/main/per_UT/50/median_e_L_Dp,,str
+/rows[203]/value,0.3721597104360328,0x1.7d176f64d8ab4p-2,float_hex
+/rows[204]/path,/main/per_UT/50/role,,str
+/rows[204]/value,boolean,,str
+/rows[205]/path,/main/per_UT/50/tier,,str
+/rows[205]/value,no Δt effect,,str
+/rows[206]/path,/main/rising_D_descriptive/margins/log10ratio_minus_delta,,str
+/rows[206]/value,0.6680592520522225,0x1.560bdcbeb5833p-1,float_hex
+/rows[207]/path,/main/rising_D_descriptive/margins/rho_minus_0p8,,str
+/rows[207]/value,0.19999999999999996,0x1.9999999999998p-3,float_hex
+/rows[208]/path,/main/rising_D_descriptive/ratio,,str
+/rows[208]/value,6.20953746966737,0x1.8d690fd8e0823p+2,float_hex
+/rows[209]/path,/main/rising_D_descriptive/result,,str
+/rows[209]/value,still rising,,str
+/rows[210]/path,/main/rising_D_descriptive/rho,,str
+/rows[210]/value,1.0,0x1.0000000000000p+0,float_hex
+/rows[211]/path,/main/rising_Dp/margins/log10ratio_minus_delta,,str
+/rows[211]/value,0.605969207768562,0x1.364198937f7d5p-1,float_hex
+/rows[212]/path,/main/rising_Dp/margins/rho_minus_0p8,,str
+/rows[212]/value,0.19999999999999996,0x1.9999999999998p-3,float_hex
+/rows[213]/path,/main/rising_Dp/ratio,,str
+/rows[213]/value,5.382316196087626,0x1.5877de59bb5bcp+2,float_hex
+/rows[214]/path,/main/rising_Dp/result,,str
+/rows[214]/value,still rising,,str
+/rows[215]/path,/main/rising_Dp/rho,,str
+/rows[215]/value,1.0,0x1.0000000000000p+0,float_hex
+/rows[216]/path,/notes[0],,str
+/rows[216]/value,Zero/inf/0-0 handling follows SUPP_M3_DT_V1 0.5(A) by author decision 2026-11-07; not in the sealed SUPP_GRU_DT_V1 text.,,str
+/rows[217]/path,/notes[1],,str
+/rows[217]/value,Section 0.8 tau and D are produced in the main-spectrum step (pending main spectrum program).,,str
+/schema,OPENING_D13_TABLE_V1,,str
+/table,TABLE_R7,,str
+/table_rows,325,,int
+/title,"Table R7 SUPP_GRU_DT: R, tier and §0.6 outcome per family and rest",,str

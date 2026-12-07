@@ -1,0 +1,271 @@
+{
+  "study1": {
+    "outputs": [
+      {
+        "file": "R1.csv",
+        "rows": 3594,
+        "sha256": "efb98d39efd3109b6c19bf40cb9f4e2e2889c68b0b30501b5a204ec65807f33d",
+        "source_sha256": "7b4bcc87f4ae268df42f795f25ebac07dec621ba2a672f1fb46d7eb902ea95a2",
+        "text_cells_changed": 3,
+        "type_counts": {
+          "str": 2384,
+          "float_hex": 773,
+          "bool": 288,
+          "int": 149
+        },
+        "source_conversion_checks": {
+          "row_count_matches": true,
+          "all_rows_and_columns_match": true,
+          "all_float_hex_values_match": true,
+          "utf8_without_bom_lf_only": true,
+          "no_cjk_characters": true
+        }
+      },
+      {
+        "file": "R2.csv",
+        "rows": 4738,
+        "sha256": "473499e95c0c378fae82b421f8214d339c78c59fccadeae630588ad4f9f6ebdc",
+        "source_sha256": "8fb17e8a6aca3686ff341db9bd5978a64ba090e1639be5ed8dfe671e3fd7d521",
+        "text_cells_changed": 4,
+        "type_counts": {
+          "str": 1487,
+          "float_hex": 2747,
+          "bool": 25,
+          "int": 479
+        },
+        "source_conversion_checks": {
+          "row_count_matches": true,
+          "all_rows_and_columns_match": true,
+          "all_float_hex_values_match": true,
+          "utf8_without_bom_lf_only": true,
+          "no_cjk_characters": true
+        }
+      },
+      {
+        "file": "R3.csv",
+        "rows": 5069,
+        "sha256": "fa1fcb4490c718bb0b4fb32837e0cd4c07aa0d26b8c9f1ca8e1d47ed9af7c5a2",
+        "type_counts": {
+          "float_hex": 1452,
+          "str": 1951,
+          "bool": 458,
+          "int": 906,
+          "empty_list": 1,
+          "null": 301
+        },
+        "source_conversion_checks": {
+          "row_count_matches": true,
+          "all_rows_and_columns_match": true,
+          "all_float_hex_values_match": true,
+          "utf8_without_bom_lf_only": true,
+          "no_cjk_characters": true
+        }
+      },
+      {
+        "file": "R4.csv",
+        "rows": 6367,
+        "sha256": "601156ac229e4d326df151fc2046902d494ffa79776f930d2ae51735c4aa574a",
+        "type_counts": {
+          "str": 4255,
+          "float_hex": 1584,
+          "bool": 528
+        },
+        "source_conversion_checks": {
+          "row_count_matches": true,
+          "all_rows_and_columns_match": true,
+          "all_float_hex_values_match": true,
+          "utf8_without_bom_lf_only": true,
+          "no_cjk_characters": true
+        }
+      },
+      {
+        "file": "R5.csv",
+        "rows": 1394,
+        "sha256": "1153a6f830dba34f2683282dc0491ae55f68c4cb2a8cbbf7c010835c9b875ffa",
+        "source_sha256": "8379cbb7c5d18e54aa917c254660ea7010536a71391431ec34a1880292c50131",
+        "text_cells_changed": 19,
+        "type_counts": {
+          "str": 1002,
+          "int": 392
+        },
+        "source_conversion_checks": {
+          "row_count_matches": true,
+          "all_rows_and_columns_match": true,
+          "all_float_hex_values_match": true,
+          "utf8_without_bom_lf_only": true,
+          "no_cjk_characters": true
+        }
+      },
+      {
+        "file": "R6.csv",
+        "rows": 160,
+        "sha256": "57e248e5833affa53b827160f7754283fbb5393652f243f8db0ef1020ea61ebb",
+        "source_sha256": "57b5fc64f8722e1c4f645fbc7d3665773df8133fe36e86b6d4ecae77a4d4fda9",
+        "text_cells_changed": 17,
+        "type_counts": {
+          "str": 130,
+          "float_hex": 30
+        },
+        "source_conversion_checks": {
+          "row_count_matches": true,
+          "all_rows_and_columns_match": true,
+          "all_float_hex_values_match": true,
+          "utf8_without_bom_lf_only": true,
+          "no_cjk_characters": true
+        }
+      },
+      {
+        "file": "R7.csv",
+        "rows": 446,
+        "sha256": "e923bb56c6a25529337077a83431aa3a1316304fea6ae5169265fdeb4ca6387d",
+        "type_counts": {
+          "empty_list": 2,
+          "str": 287,
+          "float_hex": 149,
+          "int": 7,
+          "null": 1
+        },
+        "source_conversion_checks": {
+          "row_count_matches": true,
+          "all_rows_and_columns_match": true,
+          "all_float_hex_values_match": true,
+          "utf8_without_bom_lf_only": true,
+          "no_cjk_characters": true
+        }
+      },
+      {
+        "file": "R8.csv",
+        "rows": 2114,
+        "sha256": "b04cb35290e0d9a991f43a568cfcb2ab71dbe686ec98f2f0dcea7751b23610d4",
+        "type_counts": {
+          "empty_list": 2,
+          "str": 1158,
+          "float_hex": 519,
+          "int": 431,
+          "bool": 4
+        },
+        "source_conversion_checks": {
+          "row_count_matches": true,
+          "all_rows_and_columns_match": true,
+          "all_float_hex_values_match": true,
+          "utf8_without_bom_lf_only": true,
+          "no_cjk_characters": true
+        }
+      },
+      {
+        "file": "R9.csv",
+        "rows": 2329,
+        "sha256": "e917fce58dbcf05b0a8668057d72bb1a588e31e753441e3d0b9096437b332f2f",
+        "type_counts": {
+          "empty_list": 2,
+          "str": 1916,
+          "int": 347,
+          "float_hex": 64
+        },
+        "source_conversion_checks": {
+          "row_count_matches": true,
+          "all_rows_and_columns_match": true,
+          "all_float_hex_values_match": true,
+          "utf8_without_bom_lf_only": true,
+          "no_cjk_characters": true
+        }
+      }
+    ],
+    "source_conversion": {
+      "utc_time": "2026-11-20T03:46:11Z",
+      "script_sha256": "6393377d57ecd81976a3caf0b42986556b3fbaee5363b93cd9873f82851e66e5",
+      "terms_sha256": "9b8231635e4b9fe1d97f9539c8d880ccca1ca795a5f3fb62aa1fc1d786ced05e",
+      "inputs": [
+        {
+          "table": "R1",
+          "sha256": "69cb318a9b9e20e962a424e52970773eda643d020e8eee120c1b490facc634da"
+        },
+        {
+          "table": "R2",
+          "sha256": "795a5907bd9f979cca1c64567eed6679f88731f1156d40360cfa52bfe559425b"
+        },
+        {
+          "table": "R3",
+          "sha256": "34a8e547b6376c645ddcbcd485afb21dfe410f565beb02f9f4e1fbc79a1e886d"
+        },
+        {
+          "table": "R4",
+          "sha256": "4c9356f045b5be20a8584a0f62ec24af705ef27bfe8c30578abc4d689fbd8356"
+        },
+        {
+          "table": "R5",
+          "sha256": "43c4d736ff225a212ac4e7e2301cab5f0744435f764663f1bb80b8746eb4b3c1"
+        },
+        {
+          "table": "R6",
+          "sha256": "0459aa8bb047984ee2605de46a53bf99950321228df9dc18afc983b09e636f8c"
+        },
+        {
+          "table": "R7",
+          "sha256": "908d7383c1b90e028e7df16234f5d2cd537ee84c5d8f6bc84705d13b3ff9a955"
+        },
+        {
+          "table": "R8",
+          "sha256": "6a4ffd608426294269efcad517178c8b560d4e663ca53d6c15fea2d31e7872cc"
+        },
+        {
+          "table": "R9",
+          "sha256": "bbf39955fa4efc989a1734698f6d49a474476ece53b860e4ff14b5ff27a23ee9"
+        }
+      ],
+      "all_checks_passed": true
+    },
+    "text_edits": "Internal filenames and run paths were replaced with descriptive references."
+  },
+  "study2": {
+    "outputs": [
+      {
+        "file": "S2_ERRORS.csv",
+        "rows": 22960,
+        "sha256": "47b6a02974fe5a9c37f96ac82155b7bc53bd0c1751df4bed51fd460d52539676"
+      },
+      {
+        "file": "S2_PERN.csv",
+        "rows": 300,
+        "sha256": "038472ac47c4c21fee2d4fe1159342563aea3e19dc9c20a213075a09fafa4d54"
+      },
+      {
+        "file": "S2_R3_UNITS.csv",
+        "rows": 600,
+        "sha256": "6c77930c7f5232c7d6d21a31888340c72b84cfa7a8d9301bd8f905c0b350afdc"
+      },
+      {
+        "file": "S2_TSTAR_RESTS.csv",
+        "rows": 4480,
+        "sha256": "7647ba02898a9688c839536b855a42de02b9c9891fb695a638ba83ce50c6709a"
+      }
+    ]
+  },
+  "study3": {
+    "outputs": [
+      {
+        "file": "S3_ABLATION.csv",
+        "rows": 120,
+        "sha256": "d680f3679c162dfe466d4062b0f74ad001581ed54ab9941ec99e550760525a6e"
+      },
+      {
+        "file": "S3_MARGINS.csv",
+        "rows": 340,
+        "sha256": "56e253d6f7e27a38c7a13490ebd79f3656308d5b9f1ce61f7085be502b45670a",
+        "source_sha256": "ea85a1388d4b39bcaf604f892338e9b2e543781a1c0a1f34866b7a5f7138fe0a",
+        "text_cells_changed": 340
+      },
+      {
+        "file": "S3_READOUTS.csv",
+        "rows": 36688,
+        "sha256": "0fc5583b108f2eda8538f750187d658970f9dd27ceafbf819f73a1272882556f"
+      },
+      {
+        "file": "S3_RECOVERY.csv",
+        "rows": 120,
+        "sha256": "f5d79133efae498035d465e6f50da425c0b6c6935c2b7875691459bc6dd17f24"
+      }
+    ],
+    "text_edits": "The item labels in S3_MARGINS.csv use short and cross for the training families."
+  }
+}
