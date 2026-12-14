@@ -2,7 +2,7 @@
 
 Public release package accompanying the manuscript:
 
-> **A benchmark for long-rest extrapolation in learned viscoplastic constitutive models**
+> **Long-rest extrapolation in neural viscoplasticity: training data design and numerical verification**
 > Yanfei Dou, Dongsheng Wang, Dayong Jiang, Junyan Yi, Decheng Feng
 > School of Transportation Science and Engineering, Harbin Institute of Technology
 
