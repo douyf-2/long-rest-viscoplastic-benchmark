@@ -12,15 +12,15 @@
   "files": [
     {
       "path": ".gitignore",
-      "sha256": "a417c5dd75faf4ec7f4a010cc62422b8feca7e0169f9a1831bbf77f05593fefb",
-      "bytes": 83,
+      "sha256": "7858fb153a25444c27ecfaef78ca203f3c71872c1e9bddede78efeddb1817140",
+      "bytes": 106,
       "kind": "new for package",
       "scope": "reader"
     },
     {
       "path": "README.md",
-      "sha256": "b080ab9f4c3cba863af1856a925dc5e793ea923a226d858bbbd59463316c5144",
-      "bytes": 3899,
+      "sha256": "08fb7f04011191528e4a3b55e3f023064ebb1148b2e3d17aaa207658fd192e5e",
+      "bytes": 5045,
       "kind": "new for package",
       "scope": "reader"
     },
@@ -391,6 +391,13 @@
       "sha256": "c142207219f808896dc0715e08c842fd9b907b1af3780b1af0c6e0bb96dd3e09",
       "bytes": 34496,
       "kind": "extracted"
+    },
+    {
+      "path": "precision_gate_case.py",
+      "sha256": "56ef048bae7ea1a91fb5dabb58c95f86b0feb8a9d9eaf192395c128850da0a1f",
+      "bytes": 3946,
+      "kind": "new for package",
+      "scope": "reader"
     },
     {
       "path": "regen_truth.py",

@@ -8,7 +8,7 @@ Public release package accompanying the manuscript:
 
 ## What is included
 
-This repository provides a self-contained, hash-verified release of the benchmark CSV tables, the verified reference constitutive integrator, a standalone reproduction package for Study 1 prediction **P4**, and a post hoc analysis script:
+This repository provides a self-contained, hash-verified release of the benchmark CSV tables, the verified reference constitutive integrator, standalone reproduction packages for Study 1 prediction **P4** and Study 2 prediction **E2**, a minimal case of the numerical precision gate, and a post hoc analysis script:
 
 - `supplementary_data/` — Machine-readable CSV tables providing the decision, training, error, and readout records across Studies 1–3, together with `MANIFEST.json` (SHA-256 hashes and row counts):
   - `study1/R1.csv`–`R9.csv`: Study 1 decision, training, and supplementary-test tables.
@@ -17,6 +17,8 @@ This repository provides a self-contained, hash-verified release of the benchmar
 - `repro/` — Verified truth-generation code, archived model evaluators, 50 saved checkpoints (25 fixed-spectrum `D3` + 25 recurrent neural operator `RNO`), 4 compact use-level reference truths (`20, 50, 200, 1000 s` rests), and standalone scripts to:
   1. Reproduce Study 1 prediction **P4** (`P-S3.1`) and check every paired-seed margin against the locked record (`repro/reproduce_p4.py`).
   2. Regenerate and SHA-256-verify the full-resolution reference solutions for the four Study 1 P4 test paths from scratch using the exact verified reference integrator (`repro/regen_truth.py`).
+  3. Show the precision gate failing on the one Study 1 in-distribution path whose truth error estimate exceeds `G` (`repro/precision_gate_case.py`, about 20 CPU seconds).
+- `repro_e2/` — End-to-end reproduction of Study 2 prediction **E2** on material B: the locked Study 2 generator and evaluation kernels, the 100 E2 checkpoints, the 40 U+ path specifications, a script regenerating and hash-checking the 40 reference solutions (`regen_truth_e2.py`, about 140 CPU-hours) and a script recomputing all 4000 per-path errors and both E2 categories (`score_e2.py`, about 30 min). See `repro_e2/README.md`.
 - `analysis/reproduce_posthoc.py` — Standalone script reading the public Study 2 CSV tables to reproduce the post hoc 2000 s extrapolation comparison (Section 5.2) and the rank-correlation sensitivity checks (Section 6.4).
 - `SHA256SUMS.txt` — SHA-256 checksums for every distributed file except `SHA256SUMS.txt` itself.
 - `.gitattributes` — Configures `* -text` so Git checkouts preserve exact file bytes (including LF line endings on Windows) for strict SHA-256 verification.
@@ -53,6 +55,25 @@ To regenerate the full-resolution reference solutions for the four Study 1 P4 te
 python -X utf8 -B repro/regen_truth.py --workers 4
 ```
 
+To run the minimal precision-gate case (expected: `E_use/G = 1.33`, gate fails):
+
+```bash
+python -X utf8 -B repro/precision_gate_case.py
+```
+
+## Reproduce Study 2 E2
+
+Scoring additionally needs `torch==2.14.1` (CPU) for the archived Study 2 kernels. Regenerate the 40 reference solutions (about 140 CPU-hours; paths run longest first, and the eight 2000 s paths take about 8.5 h each), then score:
+
+```bash
+python -X utf8 -B repro_e2/regen_truth_e2.py --out repro_e2/src/runs/TRUTH --workers 12
+python -X utf8 -B repro_e2/score_e2.py --truth repro_e2/src/runs/TRUTH
+```
+
+Expected: all 4000 per-path errors within `1e-10` relative of `S2_ERRORS.csv`; **pass** for the recurrent network and **insufficient effect** for the operator.
+
+## Post hoc analyses
+
 To reproduce the post hoc 2000 s comparison and rank-correlation sensitivity checks from the public Study 2 CSV tables:
 
 ```bash
@@ -64,9 +85,11 @@ python -X utf8 -B analysis/reproduce_posthoc.py
 This release supports:
 1. Bitwise reproduction of Study 1 prediction **P4** from the 50 archived checkpoints and 4 compact reference truths (`repro/reproduce_p4.py`);
 2. Independent regeneration and SHA-256 verification of the full-resolution reference solutions for those four Study 1 P4 test paths (`repro/regen_truth.py`);
-3. Machine-readable tables for Studies 1–3 under `supplementary_data/` and independent reproduction of the two post hoc analyses of Study 2 (`analysis/reproduce_posthoc.py`).
+3. A minimal case of the Study 1 precision gate (`repro/precision_gate_case.py`);
+4. End-to-end reproduction of Study 2 prediction **E2**, from regeneration of the 40 reference solutions to both categories (`repro_e2/`);
+5. Machine-readable tables for Studies 1–3 under `supplementary_data/` and independent reproduction of the two post hoc analyses of Study 2 (`analysis/reproduce_posthoc.py`).
 
-This release does **not** include from-scratch training pipelines for all model families, full evaluation harnesses for every Study 1–3 prediction, or the raw archived dense-grid test paths of Studies 1–3 (Study 2 paths were not archived and are regenerated from scripts, seeds, and parameter cards).
+This release does **not** include from-scratch training pipelines for all model families, full evaluation harnesses for every other Study 1–3 prediction, or the raw archived dense-grid test paths of Studies 1–3 (Study 2 paths were not archived and are regenerated from scripts, seeds, and parameter cards).
 
 ## Provenance and archived records
 

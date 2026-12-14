@@ -6,3 +6,4 @@ P4_RESULT*.json
 *_REPRO_P4/
 .DS_Store
 Thumbs.db
+*_PRECISION_GATE_CASE/

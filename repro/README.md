@@ -51,3 +51,11 @@ Regeneration is optional because the verified compact extracts are already shipp
 | 10 | 50 | 2655.219 | 3104.921 | 3820572672 |
 | 11 | 200 | 8387.422 | 9499.195 | 4131659776 |
 | 12 | 1000 | 37436.141 | 39749.504 | 5869875200 |
+
+## Minimal precision-gate case
+
+```bash
+python -X utf8 -B repro/precision_gate_case.py
+```
+
+The Study 1 decisions require the reference solution to be accurate to `G = min(1e-4, 0.01 e_min)`, where `e_min` is the smallest model error entering any decision (`e_min = 0x1.641c5dfca8c8dp-10 = 1.358e-3` in the locked record, so `G = 1.358e-5`). This script regenerates in-distribution test path `M1/main/ID/08` of the second evaluation with the verified integrator (about 20 CPU seconds, numpy only), checks its `truth.npz` and `ACCURACY.csv` against the SHA-256 digests in the V2 test lock, reads the use-level error estimate of the total strain, `E_use = 1.807e-5`, and applies the gate. Expected output: `E_use_over_G: 1.33`, `gate: FAIL: insufficiently precise`, `gate_with_fixed_1e_4: pass`; the result is written to `PRECISION_GATE_RESULT.json` in a new UTC-stamped directory (or `--out PATH`). The script exits with status 0 when the hashes match and the gate fails as recorded. This is why the five comparisons of Study 1 that use this path (Q1.1, the three parts of Q1.2 and the first-failure rest) are reported as insufficiently precise.
